@@ -93,6 +93,7 @@ Read the official [Privacy Policy](https://aimodeltester.com/privacy) and [Terms
 - [Quick start](docs/quick-start.md)
 - [How it works](docs/how-it-works.md)
 - [Benchmark and verification](docs/evaluation.md)
+- [Claude Opus 5.6 vs. Sonnet 5.6 — fingerprint comparison and test results](docs/claude-5-6/README.md)
 - [FAQ](docs/faq.md)
 - [Privacy and data handling](docs/privacy-and-data.md)
 - [Official documentation](https://aimodeltester.com/docs)
