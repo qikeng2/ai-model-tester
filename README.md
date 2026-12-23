@@ -18,7 +18,7 @@ Free to use. No login required. The chat-reply detector needs no API key.
 
 ## Highlights
 
-- **91.6% Top-1 and 98.2% Top-3 accuracy** on [166 completed three-reply tests](#detection-accuracy) covering 82 model versions. [Check every result](docs/benchmark-2026-12-14.csv).
+- **93.2% Top-1 and 98.3% Top-3 accuracy** on [176 completed three-reply tests](#detection-accuracy) covering 87 model versions. [Check every result](docs/benchmark-2026-12-22.csv).
 - **Free, no login, no API key needed** for the chat-reply detector. Copy the prompts, send them in a fresh chat, and paste the replies.
 - **Three replies are enough** for a full test. One or two replies can produce a partial ranking with **Force detection**.
 - **More than a model-name check.** Reply patterns are scored for number frequency, position, and order rather than trusting the advertised model ID.
@@ -30,6 +30,7 @@ Free to use. No login required. The chat-reply detector needs no API key.
 | Tool | What it does | Link |
 | --- | --- | --- |
 | Model fingerprint detector | Compare chat replies with known model fingerprints | [Open detector](https://aimodeltester.com/) |
+| AI content detector | Check Chinese and English text for AI writing patterns | [Open content detector](https://aimodeltester.com/ai-content-detector) |
 | API endpoint tester | Collect replies from an endpoint and rank the closest model match | [Open API tester](https://aimodeltester.com/api-key-tester) |
 | API connection check | Check an API key and list the models an endpoint reports | [Open API check](https://aimodeltester.com/api-key-check) |
 | API Playground | Send messages and compare model responses | [Open Playground](https://aimodeltester.com/api-playground) |
@@ -62,23 +63,27 @@ Each test prompt asks a model to choose roughly 300 integers from 1 to 355. Diff
 
 The detector compares those features with reference replies from known model versions and ranks the closest matches. With three usable replies and compatible calibration, it can also show relative confidence among the candidates in the current reference bank.
 
-The reference library contained **83 model versions across 16 families and 3,565 reference replies** when this document was prepared. Coverage changes as new models are added. See the [Sample Library](https://aimodeltester.com/models) for the live list.
+The reference library contained **88 model versions across 17 families and 4,213 reference replies** on December 22, 2026. Coverage changes as new models are added. See the [Sample Library](https://aimodeltester.com/models) for the live list.
 
 ## Detection accuracy
 
-In the December 14, 2026 benchmark, the detector ranked the recorded model version first in **152 of 166 completed tests (91.6%)**. It placed that version in the first three in **163 of 166 (98.2%)**.
+In the December 22, 2026 benchmark, the detector ranked the recorded model version first in **164 of 176 completed tests (93.2%)**. It placed that version in the first three in **173 of 176 (98.3%)**.
 
-We replayed the same 166 groups with one, two and three accepted replies. Each test compared 83 candidates. A rejected sequence counted as a miss.
+We replayed the same 176 groups with one, two and three accepted replies. Each test compared 88 candidates. A rejected sequence counted as a miss.
 
 | Replies used | Correct first choice (Top 1) | Correct within first three (Top 3) |
 | --- | ---: | ---: |
-| First | 132/166 (79.5%) | 153/166 (92.2%) |
-| First two | 146/166 (88.0%) | 159/166 (95.8%) |
-| All three | 152/166 (91.6%) | 163/166 (98.2%) |
+| First | 141/176 (80.1%) | 162/176 (92.0%) |
+| First two | 156/176 (88.6%) | 169/176 (96.0%) |
+| All three | 164/176 (93.2%) | 173/176 (98.3%) |
 
-The benchmark allowed retries. Two of the 168 planned groups never produced three usable replies. Including both as misses gives **152/168 (90.5%)** for Top 1. On first attempts alone, 101 groups had three usable replies and 88 of the 168 planned groups returned a correct first choice.
+The benchmark allowed retries. Two of the 178 planned groups never produced three usable replies. Including both as misses gives **164/178 (92.1%)** for Top 1. On first attempts alone, 108 groups had three usable replies and 100 of the 178 planned groups returned a correct first choice.
 
-[Review the evaluation method](docs/evaluation.md) · [Inspect all 168 groups](docs/benchmark-2026-12-14.csv)
+[Review the evaluation method](docs/evaluation.md) · [Inspect all 178 groups](docs/benchmark-2026-12-22.csv)
+
+## AI content detection
+
+In a separate test of 160 Chinese and English texts, Mike v3 flagged **46/80 AI-labeled inputs (57.5%)** and **6/80 historical human comparisons (7.5%)**. Results varied by source and genre. [Read the content detection report](docs/content-2026-12-22.md) · [Inspect individual scores](docs/content-2026-12-22.csv)
 
 ## Privacy
 

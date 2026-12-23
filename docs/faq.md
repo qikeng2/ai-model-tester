@@ -16,7 +16,7 @@ The API endpoint tester and API connection check are for developers who want to 
 
 ### How accurate is the detector?
 
-In the December 2026 benchmark, the correct model ranked first in **152 of 166 completed three-reply tests (91.6%)** and in the top three in **163 of 166 (98.2%)**. The evaluation allowed retries. [See the results, including incomplete tests and first attempts](evaluation.md).
+In the December 22, 2026 fingerprint benchmark, the correct model ranked first in **164 of 176 completed three-reply tests (93.2%)** and in the top three in **173 of 176 (98.3%)**. The evaluation allowed retries. [See the results, including incomplete tests and first attempts](evaluation.md).
 
 ### Can it tell if a reseller or aggregator API is substituting a model?
 

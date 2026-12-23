@@ -30,13 +30,13 @@ Before ranking, the detector checks whether the sequence looks like a model's ow
 
 The reference library contains replies from known model versions to the standardized prompts. Each enrolled version can have multiple reference replies, capturing patterns that recur across runs and variation within the same model.
 
-At the time of writing, the [Sample Library](https://aimodeltester.com/models) listed **83 model versions across 16 families and 3,565 reference replies**. The library changes as new models are added. Always compare results alongside the reference bank date shown on the site.
+At the time of writing, the [Sample Library](https://aimodeltester.com/models) listed **88 model versions across 17 families and 4,213 reference replies**. The library changes as new models are added. Always compare results alongside the reference bank date shown on the site.
 
 ## Detection accuracy
 
-On the same 166 completed test groups, the detector ranked the recorded version first in **132 tests with one reply**, **146 with two** and **152 with three**. The last figure gives a Top-1 accuracy of **91.6%**. The correct model appeared among the first three candidates in **163 tests (98.2%)**.
+On the same 176 completed test groups, the detector ranked the recorded version first in **141 tests with one reply**, **156 with two** and **164 with three**. The last figure gives a Top-1 accuracy of **93.2%**. The correct model appeared among the first three candidates in **173 tests (98.3%)**.
 
-A confidence percentage describes one ranking. Accuracy counts correct results across a test set with recorded model labels. The [benchmark report](evaluation.md) separates completed tests, retries and first attempts. The [group results](benchmark-2026-12-14.csv) include all 168 planned tests.
+A confidence percentage describes one ranking. Accuracy counts correct results across a test set with recorded model labels. The [benchmark report](evaluation.md) separates completed tests, retries and first attempts. The [group results](benchmark-2026-12-22.csv) include all 178 planned tests.
 
 ## Provenance and credits
 
