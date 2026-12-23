@@ -2,11 +2,11 @@
 
 **AI Model Tester · December 22, 2026 data**
 
+[Explore the Claude Opus 5.6 fingerprint analysis](https://aimodeltester.com/models/claude-opus-5-6) · [Test your chatbot](https://aimodeltester.com/) · [Test an API endpoint](https://aimodeltester.com/api-key-tester)
+
 Ask both models for 329 integers. In [prompt 12](lengths.csv), Opus returned 349 and Sonnet returned 302. That 47-number gap was the largest in this sample. How often did the difference go the same way?
 
 We paired the replies by prompt and counted the integers in each. **Opus returned more numbers on 31 of 36 prompts.** Sonnet returned more on three, and the models tied on two. Across all 36 pairs, the median difference was 9.5 numbers in favor of Opus.
-
-[Check chat replies](https://aimodeltester.com/) · [Test an API endpoint](https://aimodeltester.com/api-key-tester) · [Browse model versions](https://aimodeltester.com/models)
 
 ## Which model followed the requested length?
 
@@ -66,4 +66,4 @@ python docs/claude-5-6/verify.py
 
 AI Model Tester paired the prompts, calculated the distributions and replayed the rankings for this study. The reference and evaluation replies come from the December 22 Dubias snapshot. Its reference set contains 36 replies per model collected through OpenRouter’s Anthropic route. The four evaluation groups contain 12 separate replies.
 
-The replay used the AI Model Tester detector with SHA-256 `5c4d26ea355a49dc4833cd3ad6054e5d1007be6bb1c86fc9f498d0ab064d5457`. The tables contain aggregate measurements and ranks. See the [evaluation protocol](https://aimodeltester.com/docs/accuracy) and [reference library notes](https://aimodeltester.com/docs/sources).
+The replay used the AI Model Tester detector with SHA-256 `5c4d26ea355a49dc4833cd3ad6054e5d1007be6bb1c86fc9f498d0ab064d5457`. The tables contain aggregate measurements and ranks. See the [evaluation protocol](https://aimodeltester.com/docs/accuracy) and [reference library notes](https://aimodeltester.com/docs/sources). [Browse model versions](https://aimodeltester.com/models).

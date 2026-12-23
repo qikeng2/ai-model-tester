@@ -18,6 +18,7 @@ Free to use. No login required. The chat-reply detector needs no API key.
 
 ## Highlights
 
+- [Claude Opus 5.6 fingerprint analysis](https://aimodeltester.com/models/claude-opus-5-6). Compare Opus and Sonnet on 36 identical prompts and explore how the top match changes across 16 combinations of replies.
 - **93.2% Top-1 and 98.3% Top-3 accuracy** on [176 completed three-reply tests](#detection-accuracy) covering 87 model versions. [Check every result](docs/benchmark-2026-12-22.csv).
 - **Free, no login, no API key needed** for the chat-reply detector. Copy the prompts, send them in a fresh chat, and paste the replies.
 - **Three replies are enough** for a full test. One or two replies can produce a partial ranking with **Force detection**.
