@@ -1,0 +1,13 @@
+model,group,replies,last_requested,gpt63_rank,gpt62_rank,runner_up
+gpt-6.3-astra,1,1,322,1,2,gpt-6.2-astra
+gpt-6.3-astra,1,2,303,1,2,gpt-6.2-astra
+gpt-6.3-astra,1,3,312,1,2,gpt-6.2-astra
+gpt-6.2-astra,1,1,322,2,1,gpt-6.3-astra
+gpt-6.2-astra,1,2,303,2,1,gpt-6.3-astra
+gpt-6.2-astra,1,3,312,2,1,gpt-6.3-astra
+gpt-6.3-astra,2,1,294,1,4,gpt-6-astra
+gpt-6.3-astra,2,2,325,1,2,gpt-6.2-astra
+gpt-6.3-astra,2,3,297,1,3,gpt-6-astra
+gpt-6.2-astra,2,1,294,2,1,gpt-6.3-astra
+gpt-6.2-astra,2,2,325,2,1,gpt-6.3-astra
+gpt-6.2-astra,2,3,297,2,1,gpt-6.3-astra

@@ -18,6 +18,7 @@ Free to use. No login required. The chat-reply detector needs no API key.
 
 ## Highlights
 
+- [GPT-6.3 Astra fingerprint study](docs/gpt-6-3-astra/README.md). Compare three reasoning settings across 108 replies per version and inspect the results of 16 reply combinations.
 - [Claude Opus 5.6 fingerprint analysis](https://aimodeltester.com/models/claude-opus-5-6). Compare Opus and Sonnet on 36 identical prompts and explore how the top match changes across 16 combinations of replies.
 - **93.2% Top-1 and 98.3% Top-3 accuracy** on [176 completed three-reply tests](#detection-accuracy) covering 87 model versions. [Check every result](docs/benchmark-2026-12-22.csv).
 - **Free, no login, no API key needed** for the chat-reply detector. Copy the prompts, send them in a fresh chat, and paste the replies.
@@ -99,6 +100,7 @@ Read the official [Privacy Policy](https://aimodeltester.com/privacy) and [Terms
 - [Quick start](docs/quick-start.md)
 - [How it works](docs/how-it-works.md)
 - [Benchmark and verification](docs/evaluation.md)
+- [GPT-6.3 Astra vs. GPT-6.2 Astra — data and verification](docs/gpt-6-3-astra/README.md)
 - [Claude Opus 5.6 vs. Sonnet 5.6 — fingerprint comparison and test results](docs/claude-5-6/README.md)
 - [FAQ](docs/faq.md)
 - [Privacy and data handling](docs/privacy-and-data.md)
