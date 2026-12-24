@@ -27,6 +27,14 @@ def references():
     check([(int(r["number"]), int(r["step"])) for r in hist],
           list(zip(range(1, 356), range(355))), "Histogram bins")
     check(sum(r["gpt63_returned"] == r["gpt62_returned"] for r in rows), 98, "Ties")
+    paired = {(r["effort"], r["prompt"]): r for r in rows}
+    for model, expected in [("gpt63", (19, 6, 11)), ("gpt62", (24, 9, 3))]:
+        field = model + "_gap_0_20"
+        delta = [int(paired["max", str(i)][field]) - int(paired["xhigh", str(i)][field])
+                 for i in range(1, 37)]
+        counts = (sum(d > 0 for d in delta), sum(d < 0 for d in delta), delta.count(0))
+        check(counts, expected, model + " prompt comparisons")
+        print(model, "more at max, more at xhigh, equal", counts)
     for model, expected in [
         ("gpt63", [(1, 10545), (180, 10546), (319, 10548)]),
         ("gpt62", [(57, 10536), (361, 10547), (473, 10547)]),

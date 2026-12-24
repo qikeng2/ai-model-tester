@@ -15,13 +15,24 @@ Dubias collected 108 replies per version through OpenAI on OpenRouter. Both vers
 
 [replies.csv](replies.csv) pairs answers by prompt and effort. Each prompt requested 218–333 integers from 1 to 355. Take the smaller of the requested and returned counts, then subtract one to get the number of consecutive pairs. Count the absolute differences within each reply, including zero for repeated neighbors. [distributions.csv](distributions.csv) gives counts for all 355 numbers and all steps from 0 to 354.
 
-Prompt 26 shows why a single reply can be misleading. At xhigh, GPT-6.3 produced 24 short steps and GPT-6.2 produced seven. At max they tied at 15. All four replies contained 317 numbers.
+## How often did max produce more short steps?
+
+Match the xhigh and max rows in [replies.csv](replies.csv) by prompt number and compare each version’s count of gaps from 0 through 20.
+
+| Version | More at max | More at xhigh | Equal counts |
+| --- | ---: | ---: | ---: |
+| GPT-6.3 Astra | 19 | 6 | 11 |
+| GPT-6.2 Astra | 24 | 9 | 3 |
+
+On [prompt 26](https://aimodeltester.com/models/gpt-6-3-astra#effort), GPT-6.3 produced 24 short steps at xhigh and GPT-6.2 produced seven. At max they tied at 15. All four replies contained 317 numbers.
 
 ## Independent tests and mixed replies
 
 Each version ranked first in both of its independent three-reply tests against 87 other candidates. The 12 replies came from separate low-effort runs held out of the reference data. [ranks.csv](ranks.csv) tracks each group after one, two and three replies. The [December 22 evaluation](../benchmark-2026-12-22.csv) includes the final rankings.
 
 [replay.csv](replay.csv) uses the same 12 replies. Each of the two prompt sets has eight combinations, with each answer kept in its original slot. Four combinations reproduce the original tests. In all 12 mixed combinations the version supplying two replies ranked first. In set 2, GPT-6.3 scored 55.4% when GPT-6.2 supplied the third reply and 91.2% when it supplied the first. These replays add no independent tests.
+
+In the December 22 benchmark, GPT-6.3 Astra ranked first in both of its own tests and in 0 of the 174 other completed tests.
 
 ## Verify the tables
 

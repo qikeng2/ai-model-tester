@@ -37,6 +37,13 @@ def fingerprint():
         counts = Counter(r[col] for r in done)
         print(n, counts["1"], sum(counts[k] for k in ("1", "2", "3")), counts["rejected"])
     print("Family matches", sum(int(r["family_match"]) for r in done))
+    for model in ("claude-sonnet-5.6", "claude-opus-5.6", "gpt-6.3-astra", "deepseek-v4.1-flash-1214"):
+        own = [r for r in done if r["expected_model"] == model]
+        others = [r for r in done if r["expected_model"] != model]
+        counts = [(sum(r["first_choice"] == model for r in group), len(group))
+                  for group in (own, others)]
+        check(counts == [(2, 2), (0, 174)], model + " first-place counts")
+        print(model, "first in own tests, first in other tests", counts)
     print("First attempt: complete, correct",
           sum(r["first_pass_usable"] == "3" for r in rows),
           sum(r["first_pass_rank"] == "1" for r in rows))

@@ -18,6 +18,17 @@ Each planned test used three prompts. For retried prompts, the replay uses the a
 
 On first attempts, 108 groups supplied three usable replies. The last row measures how often this collection produced a complete, correct result without retries.
 
+## First-place matches for the four model studies
+
+For each fingerprint, split the 176 completed groups by the recorded model in `expected_model`. Count how often that fingerprint appears in `first_choice` after all three replies. Each row uses the same benchmark. Mixed replays and shortened replies are separate experiments.
+
+| Study | First in tests of this model | First in tests of other models |
+| --- | ---: | ---: |
+| [Claude Sonnet 5.6](claude-sonnet-5-6/README.md) | 2 / 2 | 0 / 174 |
+| [Claude Opus 5.6](claude-5-6/README.md) | 2 / 2 | 0 / 174 |
+| [GPT-6.3 Astra](gpt-6-3-astra/README.md) | 2 / 2 | 0 / 174 |
+| [DeepSeek V4.1 Flash 1214](deepseek-v4-1-flash-1214/README.md) | 2 / 2 | 0 / 174 |
+
 ## How much did the third reply help?
 
 We scored each completed group in recorded prompt order against the same 88 candidates. The one-reply test uses the first selected reply, even if collecting it took a retry. A rejected sequence counts as a miss.

@@ -49,9 +49,24 @@ We replayed four groups of previously recorded replies held out of the reference
 
 We also scored the first reply and the first two replies from each group. In the first Opus group, Sonnet moved from 13th to second when we added the second reply. Opus stayed first throughout. The [rank table](ranks.csv) contains 12 readings from the same four groups. The [full evaluation](https://aimodeltester.com/docs/accuracy) covers 176 completed groups across 87 model versions.
 
+## Mixed Opus and Sonnet replies
+
+In Set 2, Opus scored **58.5%** with Sonnet answering the third prompt. When Sonnet answered the second prompt instead, Opus scored **99.6%**. In Set 1, Opus won 46.0% to 37.7% when it supplied only the first reply.
+
+[Replay the experiment](https://aimodeltester.com/models/claude-opus-5-6#mixed-replies) · [Download the 16 combinations](replay.csv)
+
+| Opus replies per group | Opus first | Sonnet first |
+| --- | ---: | ---: |
+| 3 | 2 | 0 |
+| 2 | 6 | 0 |
+| 1 | 1 | 5 |
+| 0 | 0 | 2 |
+
+We kept each recorded reply with its original prompt and scored all eight combinations in each set. Four reproduce the independent tests and 12 mix their replies. The [December 22 benchmark](../benchmark-2026-12-22.csv) ranked Opus 5.6 first in both of its own tests and in 0 of the 174 other completed tests.
+
 ## Recheck the numbers
 
-Run this from the repository root with Python 3. The script uses the standard library and reads only the three CSV files in this directory.
+Run this from the repository root with Python 3. The script uses the standard library and reads the four CSV files in this directory.
 
 ```sh
 python docs/claude-5-6/verify.py
@@ -60,7 +75,8 @@ python docs/claude-5-6/verify.py
 - [lengths.csv](lengths.csv) pairs the requested length with both observed counts for each prompt.
 - [distributions.csv](distributions.csv) holds two histograms side by side. The first three columns cover values 1–355. The last three cover absolute steps 0–354. Each reply starts a new sequence.
 - [ranks.csv](ranks.csv) records both models’ positions after one, two and three replies. Rank 1 is the closest match.
-- [verify.py](verify.py) recomputes the paired comparison, checks the histogram totals and summarizes the recorded ranks.
+- [replay.csv](replay.csv) records both ranks and confidence scores for each ordered combination.
+- [verify.py](verify.py) checks the paired counts, histograms, recorded ranks and replay outcomes.
 
 ## Data and analysis
 
