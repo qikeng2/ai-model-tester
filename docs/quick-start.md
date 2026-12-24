@@ -17,12 +17,10 @@ Use this when you can chat with a model in a web app, desktop client, or interna
 4. **Repeat for the remaining prompts** in separate fresh chats with the same model selected.
 5. **Select Detect** after filling all three cards. With one or two usable replies, select **Force detection** to run a partial check.
 
-The result lists the model versions from the reference library that most closely match the reply patterns. The first candidate is the closest match among the models in the library.
+The detector ranks the models in the reference library by how closely their fingerprints match your replies.
 
 ### Keep the test consistent
 
-- Use a fresh chat for each prompt so earlier instructions and answers do not affect the reply.
-- Keep the same model selected for all three prompts.
 - If you test an assistant inside a project or app, note any custom instructions, presets, or settings that stay active.
 - To compare two chat products, reuse the same prompts with **Edit replies** and replace the replies with the second product's answers.
 - Use **Start over** to generate a new prompt set and clear old replies.
@@ -50,14 +48,13 @@ To check only the connection and list available models without running a fingerp
 | Usable replies | How to read it |
 | --- | --- |
 | Zero | Collect complete replies that meet each card's minimum count. |
-| One or two | The detector can show an early ranking. Repeat the test or add the remaining reply to check stability. |
-| Three | The detector can show a ranking and, when compatible calibration is available, relative confidence among the candidates in the reference bank. |
+| One or two | Select **Force detection** for an early ranking or add the remaining replies for a full test. |
+| Three | The detector ranks the candidates and shows relative confidence when calibration is available. |
 
-If the ranking differs from the model name you expected:
+### Checking an unexpected result
 
 - Check whether that exact version is in the [Sample Library](https://aimodeltester.com/models).
 - Repeat the test with three complete replies and the same settings.
-- Remember that related versions can look alike. A family-level match can still be useful, but it is not proof of the exact deployment.
 - If the result says **Insufficient evidence**, collect a fresh set of complete replies and try again.
 
 ## Next steps

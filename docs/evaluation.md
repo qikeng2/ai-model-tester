@@ -8,7 +8,7 @@ AI Model Tester ranked the recorded version first in **164 of 176 completed test
 
 We replayed the [Dubias evaluation set](https://github.com/Ikaleio/dubias/blob/0acc4f08693ec4d8b522166727c771858f184a26/holdout/report/latest.json) with its matching detector. The labels come from API collection records. The reference library contained 88 candidate versions across 17 families and 4,213 reference replies. Confidence calibration used 1,056 groups across 12 prompt settings. The evaluation used separate replies. The overlap check found no identical prompts or reply texts shared with the reference set.
 
-Each planned test used three prompts. For retried prompts, the replay uses the accepted attempt selected in the source report. Two Kimi K2.8 Preview groups remained incomplete, leaving 176 complete groups covering 87 target versions. These results describe a fixed test with known candidates. Performance can differ when a provider serves an unlisted model.
+Each of the 178 planned tests used three prompts. For retried prompts, we scored the accepted attempt selected in the source report. Two Kimi K2.8 Preview groups remained incomplete. The 176 completed tests covered 87 of the 88 versions in the reference library.
 
 | Counting rule | Correct first choices | Rate |
 | --- | ---: | ---: |
@@ -20,7 +20,7 @@ On first attempts, 108 groups supplied three usable replies. The last row measur
 
 ## First-place matches for the four model studies
 
-For each fingerprint, split the 176 completed groups by the recorded model in `expected_model`. Count how often that fingerprint appears in `first_choice` after all three replies. Each row uses the same benchmark. Mixed replays and shortened replies are separate experiments.
+For each fingerprint, split the 176 completed groups by the recorded model in `expected_model`. Count how often that fingerprint appears in `first_choice` after all three replies.
 
 | Study | First in tests of this model | First in tests of other models |
 | --- | ---: | ---: |

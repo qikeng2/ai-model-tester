@@ -10,25 +10,25 @@ No login is required for the chat-reply detector. Open the detector, copy the pr
 
 ### Do I need an API key?
 
-No for the chat-reply detector. You can test a model in any chat interface by pasting its replies, even if you do not have API access.
+The chat detector works without an API key. Send each prompt in a fresh chat and paste the three replies into the detector.
 
-The API endpoint tester and API connection check are for developers who want to test an endpoint. Both use the site proxy to forward your key to your chosen endpoint. A fingerprint test also sends the requested model ID and test prompts. [See what each tool sends and saves](privacy-and-data.md).
+The API endpoint tester and API connection check both use the site proxy to forward your key to your chosen endpoint. A fingerprint test also sends the requested model ID and test prompts. [See what each tool sends and saves](privacy-and-data.md).
 
 ### How accurate is the detector?
 
 In the December 22, 2026 fingerprint benchmark, the correct model ranked first in **164 of 176 completed three-reply tests (93.2%)** and in the top three in **173 of 176 (98.3%)**. The evaluation allowed retries. [See the results, including incomplete tests and first attempts](evaluation.md).
 
-### Can it tell if a reseller or aggregator API is substituting a model?
+### How do I check which model a reseller or aggregator API serves?
 
-AI Model Tester helps you check. If a reseller or aggregator claims to serve a particular model, the detector compares the replies with known model fingerprints and ranks the closest matches in its library. It can surface a mismatch, but it cannot prove a provider's intent or internal routing.
+Open [API Model Check](https://aimodeltester.com/api-key-tester), enter the base URL, API key and model ID your app uses, then select **Check model fingerprint**. The results show the model you requested alongside the closest fingerprint match across all three replies.
 
 ### Can it show which model an app uses when the app hides the model name?
 
-Yes. If you can send the test prompts in the app and get replies, you can paste those replies into the detector. The ranking gives an estimate of the closest known model match without relying on the app's displayed model name.
+Send each prompt in a separate chat in the app. Paste the replies into the [detector](https://aimodeltester.com/) and select **Detect** to see which model fingerprints match most closely.
 
 ### Why do I need three replies?
 
-Three complete replies give the detector more evidence and allow relative confidence when calibration is available. You can still run an early ranking with one or two usable replies using **Force detection**.
+In the [December 22 benchmark](evaluation.md), the correct version ranked first in 141 of 176 tests with one reply, 156 with two and 164 with three. Select **Force detection** for an early ranking with one or two replies.
 
 ### Why does a reply fail the count check?
 
@@ -40,7 +40,7 @@ For chat-reply tests, the reference data is downloaded and scoring happens in yo
 
 ### Which models are supported?
 
-See the live [Sample Library](https://aimodeltester.com/models) for the current list of model versions and families. The library is updated as new reference material is added.
+The [Sample Library](https://aimodeltester.com/models) lists the supported model versions and families.
 
 ### Is the application source code in this repository?
 

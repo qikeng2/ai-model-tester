@@ -25,8 +25,8 @@ Free to use. No login required. The chat-reply detector needs no API key.
 - **93.2% Top-1 and 98.3% Top-3 accuracy** on [176 completed three-reply tests](#detection-accuracy) covering 87 model versions. [Check every result](docs/benchmark-2026-12-22.csv).
 - **Free, no login, no API key needed** for the chat-reply detector. Copy the prompts, send them in a fresh chat, and paste the replies.
 - **Three replies are enough** for a full test. One or two replies can produce a partial ranking with **Force detection**.
-- **More than a model-name check.** Reply patterns are scored for number frequency, position, and order rather than trusting the advertised model ID.
-- **Private by design for chat tests.** Reference data is downloaded and replies are scored in your browser; replies remain in the current tab's temporary state and are cleared on reload.
+- **Behavioral fingerprints.** The detector compares how often each number appears, where it appears and which numbers follow it.
+- **Chat tests run in your browser.** The browser downloads the reference data and scores your replies locally. Reloading the tab clears the replies.
 - **API testing** uses the site proxy to collect replies. Your browser scores them locally.
 
 ## Tools
@@ -67,7 +67,7 @@ Each test prompt asks a model to choose roughly 300 integers from 1 to 355. Diff
 
 The detector compares those features with reference replies from known model versions and ranks the closest matches. With three usable replies and compatible calibration, it can also show relative confidence among the candidates in the current reference bank.
 
-The reference library contained **88 model versions across 17 families and 4,213 reference replies** on December 22, 2026. Coverage changes as new models are added. See the [Sample Library](https://aimodeltester.com/models) for the live list.
+The reference library contained **88 model versions across 17 families and 4,213 reference replies** on December 22, 2026. See the [Sample Library](https://aimodeltester.com/models) for the live list.
 
 ## Detection accuracy
 
@@ -87,7 +87,7 @@ The benchmark allowed retries. Two of the 178 planned groups never produced thre
 
 ## AI content detection
 
-In a separate test of 160 Chinese and English texts, Mike v3 flagged **46/80 AI-labeled inputs (57.5%)** and **6/80 historical human comparisons (7.5%)**. Results varied by source and genre. [Read the content detection report](docs/content-2026-12-22.md) · [Inspect individual scores](docs/content-2026-12-22.csv)
+In a separate test of 160 Chinese and English texts, Mike v3 flagged **46/80 AI-labeled inputs (57.5%)** and **6/80 historical human comparisons (7.5%)**. All six false positives came from the 20 English web articles published before 2018. [Read the content detection report](docs/content-2026-12-22.md) · [Inspect individual scores](docs/content-2026-12-22.csv)
 
 ## Privacy
 

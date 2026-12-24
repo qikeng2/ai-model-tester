@@ -21,8 +21,7 @@ Two replies can contain the same numbers in a different order and still produce 
 The detector standardizes and combines the frequency score with the position-and-order score, then ranks the known model versions in the reference bank.
 
 - One or two usable replies can produce an early ranking.
-- Three usable replies, with compatible calibration, can also show **relative confidence** among the candidates in the current library.
-- Relative confidence is not a claim about a model's general ability. It describes how strongly the replies match the listed reference candidates.
+- With three usable replies and matching calibration, the detector also shows **relative confidence**. Each percentage shows how strongly the replies favor that candidate in the reference library.
 
 Before ranking, the detector checks whether the sequence looks like a model's own choices. A random-number program, a sorted list, or a rearranged sequence can fail these checks even when it has enough numbers.
 
@@ -30,13 +29,13 @@ Before ranking, the detector checks whether the sequence looks like a model's ow
 
 The reference library contains replies from known model versions to the standardized prompts. Each enrolled version can have multiple reference replies, capturing patterns that recur across runs and variation within the same model.
 
-At the time of writing, the [Sample Library](https://aimodeltester.com/models) listed **88 model versions across 17 families and 4,213 reference replies**. The library changes as new models are added. Always compare results alongside the reference bank date shown on the site.
+The [December 22, 2026 benchmark](evaluation.md) used **4,213 reference replies from 88 model versions across 17 families**. See the [Sample Library](https://aimodeltester.com/models) for the current list.
 
 ## Detection accuracy
 
 On the same 176 completed test groups, the detector ranked the recorded version first in **141 tests with one reply**, **156 with two** and **164 with three**. The last figure gives a Top-1 accuracy of **93.2%**. The correct model appeared among the first three candidates in **173 tests (98.3%)**.
 
-A confidence percentage describes one ranking. Accuracy counts correct results across a test set with recorded model labels. The [benchmark report](evaluation.md) separates completed tests, retries and first attempts. The [group results](benchmark-2026-12-22.csv) include all 178 planned tests.
+The [benchmark report](evaluation.md) separates completed tests, retries and first attempts. The [group results](benchmark-2026-12-22.csv) include all 178 planned tests.
 
 ## Provenance and credits
 
