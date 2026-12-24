@@ -30,7 +30,7 @@ On [prompt 26](https://aimodeltester.com/models/gpt-6-3-astra#effort), GPT-6.3 p
 
 Each version ranked first in both of its independent three-reply tests against 87 other candidates. The 12 replies came from separate low-effort runs held out of the reference data. [ranks.csv](ranks.csv) tracks each group after one, two and three replies. The [December 22 evaluation](../benchmark-2026-12-22.csv) includes the final rankings.
 
-[replay.csv](replay.csv) uses the same 12 replies. Each of the two prompt sets has eight combinations, with each answer kept in its original slot. Four combinations reproduce the original tests. In all 12 mixed combinations the version supplying two replies ranked first. In set 2, GPT-6.3 scored 55.4% when GPT-6.2 supplied the third reply and 91.2% when it supplied the first. These replays add no independent tests.
+[replay.csv](replay.csv) uses the same 12 replies. Each of the two prompt sets has eight combinations, with each answer kept in its original slot. Four combinations reproduce the original tests. In all 12 mixed combinations the version supplying two replies ranked first. In set 2, GPT-6.3 scored 55.4% when GPT-6.2 supplied the third reply and 91.2% when it supplied the first.
 
 In the December 22 benchmark, GPT-6.3 Astra ranked first in both of its own tests and in 0 of the 174 other completed tests.
 
