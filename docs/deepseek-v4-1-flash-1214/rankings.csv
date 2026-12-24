@@ -1,0 +1,13 @@
+bank_id,group,replies_used,latest_reply_length,latest_reply_repeats,first_choice,rank_1214,rank_1017,requested_model,response_model
+deepseek-v4.1-flash-1214,1,1,322,10,deepseek-v4.1-flash-1214,1,5,deepseek/deepseek-v4.1-flash-1017,deepseek/deepseek-v4.1-flash-1017
+deepseek-v4.1-flash-1214,1,2,303,0,deepseek-v4.1-flash-1214,1,2,deepseek/deepseek-v4.1-flash-1017,deepseek/deepseek-v4.1-flash-1017
+deepseek-v4.1-flash-1214,1,3,312,0,deepseek-v4.1-flash-1214,1,3,deepseek/deepseek-v4.1-flash-1017,deepseek/deepseek-v4.1-flash-1017
+deepseek-v4.1-flash-1017,1,1,322,18,deepseek-v4.1-flash-1017,2,1,deepseek/deepseek-v4.1-flash,deepseek/deepseek-v4.1-flash
+deepseek-v4.1-flash-1017,1,2,303,0,deepseek-v4.1-flash-1017,2,1,deepseek/deepseek-v4.1-flash,deepseek/deepseek-v4.1-flash
+deepseek-v4.1-flash-1017,1,3,312,52,deepseek-v4.1-flash-1017,2,1,deepseek/deepseek-v4.1-flash,deepseek/deepseek-v4.1-flash
+deepseek-v4.1-flash-1214,2,1,294,0,deepseek-v4.1-flash-1017,3,1,deepseek/deepseek-v4.1-flash-1017,deepseek/deepseek-v4.1-flash-1017
+deepseek-v4.1-flash-1214,2,2,325,0,deepseek-v4.1-flash-1214,1,2,deepseek/deepseek-v4.1-flash-1017,deepseek/deepseek-v4.1-flash-1017
+deepseek-v4.1-flash-1214,2,3,297,4,deepseek-v4.1-flash-1214,1,2,deepseek/deepseek-v4.1-flash-1017,deepseek/deepseek-v4.1-flash-1017
+deepseek-v4.1-flash-1017,2,1,294,0,deepseek-v4.1-flash-1017,2,1,deepseek/deepseek-v4.1-flash,deepseek/deepseek-v4.1-flash
+deepseek-v4.1-flash-1017,2,2,325,55,deepseek-v4.1-flash-1017,2,1,deepseek/deepseek-v4.1-flash,deepseek/deepseek-v4.1-flash
+deepseek-v4.1-flash-1017,2,3,297,1,deepseek-v4.1-flash-1017,2,1,deepseek/deepseek-v4.1-flash,deepseek/deepseek-v4.1-flash
