@@ -29,3 +29,38 @@ We selected one recorded answer per prompt in the original order. Each set gives
 Set 1 with M4, Flash, Flash ranked Mistral 5 Nano first at 46.5%. Changing only the second reply to M4 put M4 first at 99.9%. Both answers to that prompt contained 303 picks. M4 had two gaps of 20 or less and Flash had 272.
 
 Run `python verify.py` from this directory to check the counts, match the independent results to the benchmark and compare all 32 replay states with the chart data.
+
+## Measurements by prompt
+
+### How we counted picks
+
+The 36 prompts requested 10,584 numbers in total. For each row in [replies.csv](replies.csv), take the smaller of `requested` and `returned`. Sum those values to reproduce the number of picks analyzed. Each reply contributes one fewer adjacent pair than its number of picks.
+
+| Count | M4 | M3.1 Flash |
+| --- | ---: | ---: |
+| Returned | 10,594 | 13,626 |
+| Above the requested count | 14 | 3,113 |
+| Missing from short replies | 4 | 71 |
+| Analyzed | 10,580 | 10,513 |
+| Adjacent pairs | 10,544 | 10,477 |
+| Gaps of 21 to 50 | 145 | 290 |
+| Multiples of ten | 881 | 743 |
+
+M4 went over by 14 picks across four replies and fell short by one in four others. Prompt 27 accounts for 67 of Flash’s 71 missing picks. It returned 265 of the requested 332.
+
+### Where the first repeat occurred
+
+Prompt 18 was the only matched prompt where the two models started with the same number. M4 followed 47 with 312 and Flash followed it with 193. After the cutoff, the two replies had the same length.
+
+| Prompt 18 | M4 | M3.1 Flash |
+| --- | ---: | ---: |
+| Returned | 327 | 328 |
+| Analyzed | 327 | 327 |
+| First repeat at position | 310 | 131 |
+| Repeated picks | 1 | 68 |
+
+M4 opened prompts 5, 9 and 28 with 17, 304, 88. It made no repeats on prompts 5 and 28 and 36 repeats on prompt 9. Check the first three columns of picks alongside `repeats`. For 352, count rows with a positive `count_352` for reply coverage and sum that column for total occurrences.
+
+### How to reproduce a mixed result
+
+In [holdout.csv](holdout.csv), choose a group and a model for each of the three reply positions. Find those three IDs in order in [replay.csv](replay.csv) and [without-first.csv](without-first.csv). The first-choice columns identify the winning model and its score, even when both MiniMax models ranked lower. The second prompt of Set 1 used Flash’s second attempt. Its first stopped after 144 numbers.
