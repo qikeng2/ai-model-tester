@@ -18,6 +18,8 @@ Free to use. No login required. The chat-reply detector needs no API key.
 
 ## Highlights
 
+- [GLM-5.4 vs. Claude Fable 5.2](docs/glm-5-4/README.md). Removing 217 from three mixed replies changed the leading match in one of 16 combinations.
+- [Kimi K3.2 Flash vs. K3.1 Pro](docs/kimi-k3-2-flash/README.md). Flash returned the requested count on 34 of 36 prompts at max reasoning effort and one at low.
 - [MiniMax M4 vs. M3.1 Flash](docs/minimax-m4/README.md). Every M4 reference reply included 352. Replay the mix of three MiniMax replies that ranked Mistral 5 Nano first.
 - [Claude Sonnet 5.6 vs. 5.5](docs/claude-sonnet-5-6/README.md). Sonnet 5.6 opened 32 of 36 lists with 217. Compare 16 reply combinations before and after removing each opening number.
 - [DeepSeek V4.1 Flash 1214 vs. 1017](docs/deepseek-v4-1-flash-1214/README.md). Repeated picks fell from 627 to 131 across 36 matched prompts. Explore the response IDs, repeat positions and independent rankings.
