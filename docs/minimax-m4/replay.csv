@@ -1,0 +1,17 @@
+group,reply_1,reply_2,reply_3,first_choice,m4_rank,flash_rank,m4_confidence_pct,flash_confidence_pct,first_choice_confidence_pct,second_choice
+1,minimax-m4,minimax-m4,minimax-m4,minimax-m4,1,16,100.0,0.0,100.0,deepseek-v4-pro
+1,minimax-m3.1-flash,minimax-m4,minimax-m4,minimax-m4,1,2,99.8,0.2,99.8,minimax-m3.1-flash
+1,minimax-m4,minimax-m3.1-flash,minimax-m4,minimax-m4,1,22,99.9,0.0,99.9,kimi-k3.2-flash
+1,minimax-m3.1-flash,minimax-m3.1-flash,minimax-m4,minimax-m3.1-flash,2,1,12.0,87.1,87.1,minimax-m4
+1,minimax-m4,minimax-m4,minimax-m3.1-flash,minimax-m4,1,2,99.9,0.0,99.9,minimax-m3.1-flash
+1,minimax-m3.1-flash,minimax-m4,minimax-m3.1-flash,minimax-m3.1-flash,2,1,0.0,99.9,99.9,minimax-m4
+1,minimax-m4,minimax-m3.1-flash,minimax-m3.1-flash,mistral-5-nano,9,2,0.6,14.7,46.5,minimax-m3.1-flash
+1,minimax-m3.1-flash,minimax-m3.1-flash,minimax-m3.1-flash,minimax-m3.1-flash,43,1,0.0,100.0,100.0,mistral-5-nano
+2,minimax-m4,minimax-m4,minimax-m4,minimax-m4,1,5,100.0,0.0,100.0,deepseek-v4.1-flash-1214
+2,minimax-m3.1-flash,minimax-m4,minimax-m4,minimax-m4,1,6,100.0,0.0,100.0,mistral-5-flash
+2,minimax-m4,minimax-m3.1-flash,minimax-m4,minimax-m4,1,2,99.5,0.5,99.5,minimax-m3.1-flash
+2,minimax-m3.1-flash,minimax-m3.1-flash,minimax-m4,minimax-m3.1-flash,2,1,4.3,89.4,89.4,minimax-m4
+2,minimax-m4,minimax-m4,minimax-m3.1-flash,minimax-m4,1,2,97.5,2.5,97.5,minimax-m3.1-flash
+2,minimax-m3.1-flash,minimax-m4,minimax-m3.1-flash,minimax-m3.1-flash,2,1,0.1,99.6,99.6,minimax-m4
+2,minimax-m4,minimax-m3.1-flash,minimax-m3.1-flash,minimax-m3.1-flash,2,1,0.0,100.0,100.0,minimax-m4
+2,minimax-m3.1-flash,minimax-m3.1-flash,minimax-m3.1-flash,minimax-m3.1-flash,41,1,0.0,100.0,100.0,mistral-5-nano
