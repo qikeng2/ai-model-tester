@@ -1,0 +1,13 @@
+model,group,reply,attempt,requested,returned,kept,first,count_319,repeats,first_repeat_at,repeats_first_100,repeats_last_50,gap_0_20
+gemini-4-neon,1,1,1,322,322,322,142,1,10,278,0,10,0
+gemini-4-hydrogen,1,1,1,322,322,322,247,1,2,289,0,2,0
+gemini-4-neon,1,2,1,303,303,303,214,1,3,212,0,2,0
+gemini-4-hydrogen,1,2,1,303,303,303,142,1,4,284,0,4,0
+gemini-4-neon,1,3,1,312,312,312,184,2,4,247,0,3,0
+gemini-4-hydrogen,1,3,1,312,312,312,214,1,8,214,0,6,0
+gemini-4-neon,2,1,1,294,294,294,214,1,4,257,0,4,0
+gemini-4-hydrogen,2,1,1,294,294,294,142,1,1,257,0,1,0
+gemini-4-neon,2,2,1,325,325,325,214,2,12,200,0,11,0
+gemini-4-hydrogen,2,2,1,325,325,325,142,2,7,273,0,6,0
+gemini-4-neon,2,3,1,297,297,297,142,2,10,145,0,8,0
+gemini-4-hydrogen,2,3,1,297,297,297,142,1,1,287,0,1,0
