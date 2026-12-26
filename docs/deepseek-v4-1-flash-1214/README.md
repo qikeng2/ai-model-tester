@@ -52,4 +52,4 @@ To recalculate the positions directly from the original replies, pass the path t
 python docs/deepseek-v4-1-flash-1214/verify.py /path/to/unified_reference.jsonl
 ```
 
-[Evaluation records and detector version](../evaluation.md#evaluation-records) · [Dubias license](https://github.com/Ikaleio/dubias/blob/0acc4f08693ec4d8b522166727c771858f184a26/LICENSE)
+[Evaluation records and detector version](https://github.com/qikeng2/ai-model-tester/blob/33c1888aaf164b9a0d47f4de119174d8ec7e322a/docs/evaluation.md#evaluation-records) · [Dubias license](https://github.com/Ikaleio/dubias/blob/0acc4f08693ec4d8b522166727c771858f184a26/LICENSE)

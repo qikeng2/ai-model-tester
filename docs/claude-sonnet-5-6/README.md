@@ -50,4 +50,4 @@ Run [verify.py](verify.py) from the repository root with Python 3. It checks the
 python docs/claude-sonnet-5-6/verify.py
 ```
 
-[Evaluation records, Dubias source snapshot and detector checksum](../evaluation.md#evaluation-records)
+[Evaluation records, Dubias source snapshot and detector checksum](https://github.com/qikeng2/ai-model-tester/blob/33c1888aaf164b9a0d47f4de119174d8ec7e322a/docs/evaluation.md#evaluation-records)

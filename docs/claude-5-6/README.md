@@ -47,7 +47,7 @@ We replayed four groups of previously recorded replies held out of the reference
 | Sonnet 5.6 | 1 | 3 | **1** |
 | Sonnet 5.6 | 2 | 4 | **1** |
 
-We also scored the first reply and the first two replies from each group. In the first Opus group, Sonnet moved from 13th to second when we added the second reply. Opus stayed first throughout. The [rank table](ranks.csv) contains 12 readings from the same four groups. The [full evaluation](https://aimodeltester.com/docs/accuracy) covers 176 completed groups across 87 model versions.
+We also scored the first reply and the first two replies from each group. In the first Opus group, Sonnet moved from 13th to second when we added the second reply. Opus stayed first throughout. The [rank table](ranks.csv) contains 12 readings from the same four groups. The [88-candidate evaluation](https://github.com/qikeng2/ai-model-tester/blob/33c1888aaf164b9a0d47f4de119174d8ec7e322a/docs/evaluation.md) covers 176 completed groups across 87 model versions.
 
 ## Mixed Opus and Sonnet replies
 

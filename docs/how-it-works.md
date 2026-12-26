@@ -29,13 +29,13 @@ Before ranking, the detector checks whether the sequence looks like a model's ow
 
 The reference library contains replies from known model versions to the standardized prompts. Each enrolled version can have multiple reference replies, capturing patterns that recur across runs and variation within the same model.
 
-The [December 22, 2026 benchmark](evaluation.md) used **4,213 reference replies from 88 model versions across 17 families**. See the [Sample Library](https://aimodeltester.com/models) for the current list.
+The [December 22, 2026 benchmark](evaluation.md) used **4,285 reference replies from 89 model versions across 17 families**. See the [Sample Library](https://aimodeltester.com/models) for the current list.
 
 ## Detection accuracy
 
-On the same 176 completed test groups, the detector ranked the recorded version first in **141 tests with one reply**, **156 with two** and **164 with three**. The last figure gives a Top-1 accuracy of **93.2%**. The correct model appeared among the first three candidates in **173 tests (98.3%)**.
+On the same 178 completed test groups, the detector ranked the recorded version first in **143 tests with one reply**, **158 with two** and **166 with three**. The last figure gives a Top-1 accuracy of **93.3%**. The correct model appeared among the first three candidates in **174 tests (97.8%)**.
 
-The [benchmark report](evaluation.md) separates completed tests, retries and first attempts. The [group results](benchmark-2026-12-22.csv) include all 178 planned tests.
+The [benchmark report](evaluation.md) separates completed tests, retries and first attempts. The [group results](benchmark-2026-12-22-89-models.csv) include all 180 planned tests.
 
 ## Provenance and credits
 

@@ -16,7 +16,7 @@ The API endpoint tester and API connection check both use the site proxy to forw
 
 ### How accurate is the detector?
 
-In the December 22, 2026 fingerprint benchmark, the correct model ranked first in **164 of 176 completed three-reply tests (93.2%)** and in the top three in **173 of 176 (98.3%)**. The evaluation allowed retries. [See the results, including incomplete tests and first attempts](evaluation.md).
+In the December 22, 2026 fingerprint benchmark, the correct model ranked first in **166 of 178 completed three-reply tests (93.3%)** and in the top three in **174 of 178 (97.8%)**. The evaluation allowed retries. [See the results, including incomplete tests and first attempts](evaluation.md).
 
 ### How do I check which model a reseller or aggregator API serves?
 
@@ -28,7 +28,7 @@ Send each prompt in a separate chat in the app. Paste the replies into the [dete
 
 ### Why do I need three replies?
 
-In the [December 22 benchmark](evaluation.md), the correct version ranked first in 141 of 176 tests with one reply, 156 with two and 164 with three. Select **Force detection** for an early ranking with one or two replies.
+In the [December 22 benchmark](evaluation.md), the correct version ranked first in 143 of 178 tests with one reply, 158 with two and 166 with three. Select **Force detection** for an early ranking with one or two replies.
 
 ### Why does a reply fail the count check?
 

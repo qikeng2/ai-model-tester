@@ -25,7 +25,7 @@ Free to use. No login required. The chat-reply detector needs no API key.
 - [DeepSeek V4.1 Flash 1214 vs. 1017](docs/deepseek-v4-1-flash-1214/README.md). Repeated picks fell from 627 to 131 across 36 matched prompts. Explore the response IDs, repeat positions and independent rankings.
 - [GPT-6.3 Astra fingerprint study](docs/gpt-6-3-astra/README.md). Compare three reasoning settings across 108 replies per version and inspect the results of 16 reply combinations.
 - [Claude Opus 5.6 fingerprint analysis](https://aimodeltester.com/models/claude-opus-5-6). Compare Opus and Sonnet on 36 identical prompts and explore how the top match changes across 16 combinations of replies.
-- **93.2% Top-1 and 98.3% Top-3 accuracy** on [176 completed three-reply tests](#detection-accuracy) covering 87 model versions. [Check every result](docs/benchmark-2026-12-22.csv).
+- **93.3% Top-1 and 97.8% Top-3 accuracy** on [178 completed three-reply tests](#detection-accuracy) covering 88 model versions. [Check every result](docs/benchmark-2026-12-22-89-models.csv).
 - **Free, no login, no API key needed** for the chat-reply detector. Copy the prompts, send them in a fresh chat, and paste the replies.
 - **Three replies are enough** for a full test. One or two replies can produce a partial ranking with **Force detection**.
 - **Behavioral fingerprints.** The detector compares how often each number appears, where it appears and which numbers follow it.
@@ -70,23 +70,23 @@ Each test prompt asks a model to choose roughly 300 integers from 1 to 355. Diff
 
 The detector compares those features with reference replies from known model versions and ranks the closest matches. With three usable replies and compatible calibration, it can also show relative confidence among the candidates in the current reference bank.
 
-The reference library contained **88 model versions across 17 families and 4,213 reference replies** on December 22, 2026. See the [Sample Library](https://aimodeltester.com/models) for the live list.
+The reference library contained **89 model versions across 17 families and 4,285 reference replies** on December 22, 2026. See the [Sample Library](https://aimodeltester.com/models) for the live list.
 
 ## Detection accuracy
 
-In the December 22, 2026 benchmark, the detector ranked the recorded model version first in **164 of 176 completed tests (93.2%)**. It placed that version in the first three in **173 of 176 (98.3%)**.
+In the December 22, 2026 benchmark, the detector ranked the recorded model version first in **166 of 178 completed tests (93.3%)**. It placed that version in the first three in **174 of 178 (97.8%)**.
 
-We replayed the same 176 groups with one, two and three accepted replies. Each test compared 88 candidates. A rejected sequence counted as a miss.
+We replayed the same 178 groups with one, two and three accepted replies. Each test compared 89 candidates. A rejected sequence counted as a miss.
 
 | Replies used | Correct first choice (Top 1) | Correct within first three (Top 3) |
 | --- | ---: | ---: |
-| First | 141/176 (80.1%) | 162/176 (92.0%) |
-| First two | 156/176 (88.6%) | 169/176 (96.0%) |
-| All three | 164/176 (93.2%) | 173/176 (98.3%) |
+| First | 143/178 (80.3%) | 164/178 (92.1%) |
+| First two | 158/178 (88.8%) | 171/178 (96.1%) |
+| All three | 166/178 (93.3%) | 174/178 (97.8%) |
 
-The benchmark allowed retries. Two of the 178 planned groups never produced three usable replies. Including both as misses gives **164/178 (92.1%)** for Top 1. On first attempts alone, 108 groups had three usable replies and 100 of the 178 planned groups returned a correct first choice.
+The benchmark allowed retries. Two of the 180 planned groups never produced three usable replies. Including both as misses gives **166/180 (92.2%)** for Top 1. On first attempts alone, 109 groups had three usable replies and 101 of the 180 planned groups returned a correct first choice (56.1%).
 
-[Review the evaluation method](docs/evaluation.md) · [Inspect all 178 groups](docs/benchmark-2026-12-22.csv)
+[Review the evaluation method](docs/evaluation.md) · [Inspect all 180 groups](docs/benchmark-2026-12-22-89-models.csv) · [Verify with Python](docs/evaluation.md#verify-the-figures)
 
 ## AI content detection
 
