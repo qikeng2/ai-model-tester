@@ -1,0 +1,17 @@
+group,reply_1,reply_2,reply_3,first_choice,helium_rank,neon_rank,helium_confidence_pct,neon_confidence_pct,first_choice_confidence_pct,second_choice
+1,gemini-helium,gemini-helium,gemini-helium,gemini-helium,1,2,98.3,1.0,98.3,gemini-4-neon
+1,gemini-4-neon,gemini-helium,gemini-helium,gemini-helium,1,2,94.7,4.1,94.7,gemini-4-neon
+1,gemini-helium,gemini-4-neon,gemini-helium,gemini-helium,1,2,93.0,6.1,93.0,gemini-4-neon
+1,gemini-4-neon,gemini-4-neon,gemini-helium,gemini-helium,1,2,75.7,23.0,75.7,gemini-4-neon
+1,gemini-helium,gemini-helium,gemini-4-neon,gemini-helium,1,2,48.6,40.0,48.6,gemini-4-neon
+1,gemini-4-neon,gemini-helium,gemini-4-neon,gemini-4-neon,2,1,29.2,61.9,61.9,gemini-helium
+1,gemini-helium,gemini-4-neon,gemini-4-neon,gemini-4-neon,2,1,23.2,73.2,73.2,gemini-helium
+1,gemini-4-neon,gemini-4-neon,gemini-4-neon,gemini-4-neon,2,1,4.7,94.0,94.0,gemini-helium
+2,gemini-helium,gemini-helium,gemini-helium,gemini-helium,1,2,99.5,0.3,99.5,gemini-4-neon
+2,gemini-4-neon,gemini-helium,gemini-helium,gemini-helium,1,2,92.7,5.0,92.7,gemini-4-neon
+2,gemini-helium,gemini-4-neon,gemini-helium,gemini-helium,1,2,84.8,12.2,84.8,gemini-4-neon
+2,gemini-4-neon,gemini-4-neon,gemini-helium,gemini-4-neon,2,1,22.0,70.9,70.9,gemini-helium
+2,gemini-helium,gemini-helium,gemini-4-neon,gemini-helium,1,2,93.2,6.3,93.2,gemini-4-neon
+2,gemini-4-neon,gemini-helium,gemini-4-neon,gemini-4-neon,2,1,23.4,74.5,74.5,gemini-helium
+2,gemini-helium,gemini-4-neon,gemini-4-neon,gemini-4-neon,2,1,15.1,82.8,82.8,gemini-helium
+2,gemini-4-neon,gemini-4-neon,gemini-4-neon,gemini-4-neon,2,1,0.6,98.6,98.6,gemini-helium
