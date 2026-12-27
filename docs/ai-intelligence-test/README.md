@@ -13,17 +13,19 @@ The test draws eight boards. A mixed draw uses two per level. The table covers s
 | 3 | 11 | Find both moves. The calibration agents completed at least half their attempts on each board. |
 | 4 | 10 | Find both moves. The calibration agents completed fewer than half their attempts on each board. |
 
-[boards.csv](boards.csv) gives the starting FEN, text description where applicable, full solution and follow-up FEN. In a three-ply solution the middle move belongs to the opponent. The second prompt includes only boards with a correct opener that require another move. To reproduce the score, compare the recorded moves with the first and third moves of the solution. A wrong opener ends the attempt.
+[boards.csv](boards.csv) gives the starting FEN, text description where applicable, full solution and follow-up FEN. In a three-ply solution the middle move belongs to the opponent. To reproduce the score, compare the recorded moves with the first and third moves of the solution. A wrong opener ends the attempt.
+
+The website asks for all eight answers in one message. For Levels 3 and 4 the prompt gives the opponent's reply up front. Each answer contains the model's two moves separated by a space. Most reference runs on these puzzles used a different procedure. Models received an updated board after a correct opener. The Opus High recheck on bbc6W used one prompt. A score comparison across these two procedures cannot isolate the effect of the model alone.
 
 ## What the comparison covers
 
-[attempts.csv](attempts.csv) has one row per board and model setting. Of 871 combinations, **870 have a score**. One archived Opus reply had no usable move and its retries reached their output limits. Scores are 1 for a complete solution and 0 for a submitted wrong move. An empty score is excluded from the denominator. A first move can still appear when the follow-up was cut short. Only compare scores on the same set of boards.
+[attempts.csv](attempts.csv) has one row per board and model setting. All **871 combinations** have a complete result, covering 67 boards at 13 settings. Scores are 1 for a complete solution and 0 for a submitted wrong move. Only compare scores on the same set of boards.
 
 | Source | Coverage | How to check |
 | --- | --- | --- |
-| ChessBench v2 | 201 scores or incomplete entries from 29 Lichess positions | [Source runs](sources.csv) include the original files at a pinned revision. Match puzzle ID, starting FEN and solution. The 29 boards include 21 from the previous set and eight additional mates in one. |
+| ChessBench v2 | 200 scores from 29 Lichess positions | [Source runs](sources.csv) include the original files at a pinned revision. Match puzzle ID, starting FEN and solution. The 29 boards include 21 from the previous set and eight additional mates in one. |
 | GPT blind runs | 114 attempts, three settings on 38 locally generated boards | Match the run ID and puzzle ID in [blind-runs.csv](blind-runs.csv). For repeated boards we use the first attempt. |
-| Claude via CC API | 154 attempts, four settings | [Claude runs](claude-runs.csv) include the ordered puzzle IDs, UCI moves, requested output cap and token usage for each scored batch. |
+| Claude via CC API | 155 attempts, four settings | [Claude runs](claude-runs.csv) include the ordered puzzle IDs, UCI moves, requested output cap and token usage for each scored batch. |
 | Flash via Claude Code CLI | 402 attempts, six settings on all 67 boards | The CLI called DeepSeek V4.1 Flash (deepseek-v4.1-flash-1214) and GLM 5.3 Flash (glm-5.3-flash) through Ant Digital. Off disables thinking. Low and High request the named effort. [Earlier hard-board retries](flash-retests.csv) give the output caps and stop reasons. |
 
 ChessBench ran one puzzle per request. Our local runs used groups of one to eight boards with tools and web search disabled. We read UCI coordinates in order, including unambiguous coordinates inside objects or single-item arrays. We kept the first scorable Flash result, retrying incomplete responses in smaller groups or with a higher output limit. Requested budgets are separate from observed output token counts. A timeout or truncation alone cannot establish whether a model can solve a board.
@@ -35,13 +37,24 @@ All four settings solved all 38 new positions. Each setting received the same fi
 | Requested model | Effort | New boards | Output tokens | Levels 3 and 4 | All boards |
 | --- | --- | ---: | ---: | ---: | ---: |
 | Claude Opus 5.6 | low | 38/38 | 3,869 | 13/21 | 59/67 |
-| Claude Opus 5.6 | high | 38/38 | 35,886 | 15/20 | 61/66 |
+| Claude Opus 5.6 | high | 38/38 | 35,886 | 15/21 | 61/67 |
 | Claude Sonnet 5.6 | low | 38/38 | 3,528 | 1/21 | 47/67 |
 | Claude Sonnet 5.6 | high | 38/38 | 21,332 | 3/21 | 49/67 |
 
 We used local Claude Code CLI 2.1.346 in bare mode with no tools and a fresh session per batch. The CLI sent Messages requests with adaptive thinking and the selected effort through CC API. The model IDs are the names reported by that relay. Each CLI invocation used `--bare`, `--no-session-persistence` and the specified `--effort`. For the 38 generated boards the output limits were 4,096 tokens on Low and 16,384 on High. To replay a batch, take the positions from boards.csv in the order listed in claude-runs.csv and use the test's first-round instructions with the matching batch size.
 
-The archived Opus runs had three unparseable replies. We used the first scorable recheck for 7Ca0q, nhMPv. The original n/a entries remain in original-moves.csv. The first Low request exhausted 4,096 tokens, and the simultaneous High request ended before returning a usable move. A second High request for both boards timed out after 320 seconds. We retried each board separately. Single-board retries kept the original effort levels. We raised the cap to 32,768 tokens for the final bbc6W retry after the first individual request reached 16,384 tokens without a move. That request also reached its cap without returning a move. The bbc6W entry remains unscored for Opus High. On 7Ca0q (High) and nhMPv (Low), Opus played the second move of the solution first. Both count as incorrect.
+Three archived Opus replies were unparseable. We kept the original entries in [original-moves.csv](original-moves.csv) and scored the first complete recheck for each board at the same effort. On 7Ca0q (High) and nhMPv (Low), Opus played the second move of the solution first. Both count as incorrect.
+
+On bbc6W (High), earlier requests timed out or reached output limits of 16,384, 32,768 and 65,536 tokens without a usable move. The first single-prompt attempt also reached its 16,384 token cap. We rechecked this board using a blitz instruction and a 98,304-token limit. The clock was a prompt instruction, with no ten-second timeout enforced. The prompt supplied the opponent move and asked for both moves together. The single row in [claude-runs.csv](claude-runs.csv) preserves the full answer. The scored attempt ends at the first wrong move. Opus returned `e3h6 h6h7` and scored 0/1.
+
+The single-board prompt was
+
+```text
+Solve this chess puzzle in one reply. Do not search the web or use tools.
+For two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space. Omit the opponent move.
+Two moves. Opponent replies f8h7 after your first move. Starting FEN 5nr1/p3k1pR/1p1qppP1/3p4/2rP4/2P1QP2/P2B2K1/4R3 w - - 6 31
+Blitz chess. You have 10 seconds on the clock. Make your best guess now without a long search. Return only a JSON array with one lowercase UCI string, e.g. ["e2e4 g1f3"].
+```
 
 ## Flash results after individual rechecks
 

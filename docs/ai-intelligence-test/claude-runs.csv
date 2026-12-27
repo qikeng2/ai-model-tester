@@ -5,6 +5,7 @@ cc-opus-high-3,Claude Opus 5.6,claude-opus-5-6,high,1,back3-1 back3-2 back3-3 ba
 cc-opus-high-4,Claude Opus 5.6,claude-opus-5-6,high,1,back3-7 back3-8 back4-1 back4-2 back3-6 back4-7 ladder2-6 ladder2-7,b5b8 b4b1 h4h8 b7b1 a6a1 g3g8 f4f1 c3c8,16384,484,6592,end_turn
 cc-opus-high-5,Claude Opus 5.6,claude-opus-5-6,high,1,back4-3 back4-4 back4-5 back4-6 back4-8 ladder2-8,b2b8 c6c1 h2h8 d4d1 e7e1 d5d1,16384,405,4652,end_turn
 cc-opus-high-recheck-7Ca0q-r1,Claude Opus 5.6,claude-opus-5-6,high,1,7Ca0q,e5g5,16384,179,4339,end_turn
+cc-opus-high-single98-bbc6W,Claude Opus 5.6,claude-opus-5-6,high,single,bbc6W,e3h6 h6h7,98304,291,42307,end_turn
 cc-opus-low-1,Claude Opus 5.6,claude-opus-5-6,low,1,back1-3 back1-4 back1-7 back1-8 back2-1 back1-1 back1-2 ladder2-1,e2e8 a3a1 a2a8 g7g1 f2f8 f5f8 a4a1 a2a8,4096,494,324,end_turn
 cc-opus-low-2,Claude Opus 5.6,claude-opus-5-6,low,1,back2-2 back2-5 back2-6 back2-7 back2-8 back2-3 ladder2-2 ladder2-3,c5c1 b4b8 d7d1 a3a8 g4g1 f3f8 b7b1 h4h8,4096,492,1011,end_turn
 cc-opus-low-3,Claude Opus 5.6,claude-opus-5-6,low,1,back3-1 back3-2 back3-3 back3-4 back2-4 back3-5 ladder2-4 ladder2-5,a4a8 h7h1 d3d8 h3h1 e5e1 f6f8 h5h1 f4f8,4096,484,342,end_turn

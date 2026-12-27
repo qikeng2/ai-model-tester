@@ -688,7 +688,7 @@ avNWk,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-6-c,f6g4,,incorrect,0,,6
 avNWk,3,GLM 5.3 Flash,high,claude-code-cli,single-glm-high-avNWk,b6b3,,incorrect,0,11520,1
 avNWk,3,GLM 5.3 Flash,low,claude-code-cli,single-glm-low-avNWk,g6f4,,incorrect,0,7424,1
 avNWk,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-6-c,f6g4,,incorrect,0,,6
-bbc6W,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,,,unparsed,,,1
+bbc6W,3,Claude Opus 5.6,high,claude-cc,cc-opus-high-single98-bbc6W,e3h6,h6h7,incorrect,0,,1
 bbc6W,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,e3e6,,incorrect,0,,1
 bbc6W,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,e3h6,g6h7,correct,1,,1
 bbc6W,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,e3h6,g6h7,correct,1,,1

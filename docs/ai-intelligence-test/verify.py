@@ -1,6 +1,7 @@
 """Verify the published chess tables offline with Python 3.10 or newer."""
 
 import csv
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -31,7 +32,11 @@ assert len(blind) == 310 and len(retry) == 44
 attempts = unique(rows("attempts"), "puzzle_id", "model", "effort")
 assert len(attempts) == 67 * 13
 assert len({(m, e) for _, m, e in attempts}) == 13
-assert Counter(a["status"] for a in attempts.values()) == {'correct': 661, 'incorrect': 209, 'unparsed': 1}
+missing = [
+    key for key, a in attempts.items()
+    if a["status"] not in ("correct", "incorrect") or a["score"] not in ("0", "1")
+]
+assert not missing, f"Unscored results: {missing}"
 
 single = {}
 batches = rows("flash-single-runs")
@@ -80,11 +85,21 @@ measured_moves = {}
 for (run,), batch in claude.items():
     ids = batch["puzzle_ids"].split()
     moves = batch["moves"].split()
-    assert len(ids) == len(set(ids)) == len(moves)
     assert batch["model_id"] == batch["model"].lower().replace(" ", "-").replace(".", "-")
     assert batch["stop_reason"] == "end_turn" and batch["effort"] in ("low", "high")
     assert 0 < int(batch["output_tokens"]) <= int(batch["max_output_tokens"])
     assert int(batch["input_tokens"]) > 0
+    if batch["round"] == "single":
+        pid, = ids
+        key = pid, batch["model"], batch["effort"]
+        assert attempts[key]["source"] == "claude-cc"
+        assert attempts[key]["run"] == run and attempts[key]["batch_size"] == "1"
+        assert key not in measured_moves and len(moves) == 2
+        assert all(re.fullmatch(r"[a-h][1-8][a-h][1-8][qrbn]?", m) for m in moves)
+        opener, _, _ = boards[pid,]["solution_with_reply"].split()
+        measured_moves[key] = moves if moves[0] == opener else moves[:1]
+        continue
+    assert len(ids) == len(set(ids)) == len(moves)
     for pid, move in zip(ids, moves):
         key = pid, batch["model"], batch["effort"]
         assert attempts[key]["source"] == "claude-cc"
@@ -124,13 +139,11 @@ for (pid, model, effort), a in attempts.items():
             assert a["batch_size"] == "1"
         elif run.startswith("retest-"):
             assert pid in retry[run,]["puzzle_ids"].split()
-    if status in ("truncated", "unparsed"):
-        assert not a["score"]
-        assert not moves or moves == line.split()[:1]
-    else:
-        assert moves
-        assert len(moves) == (2 if len(line.split()) == 3 and moves[0] == line.split()[0] else 1)
-        assert int(a["score"]) == score(line, moves) == int(status == "correct")
+    assert a["first_move"], (pid, model, effort)
+    assert all(re.fullmatch(r"[a-h][1-8][a-h][1-8][qrbn]?", m) for m in moves)
+    expected = 2 if len(line.split()) == 3 and moves[0] == line.split()[0] else 1
+    assert len(moves) == expected, (pid, model, effort)
+    assert int(a["score"]) == score(line, moves) == int(status == "correct")
 
 calibration = {}
 for (_, pid), row in blind.items():
@@ -171,7 +184,7 @@ for (pid, run), a in moves.items():
         assert boards[pid,]["solution_with_reply"] == a["solution_with_reply"]
         active = attempts[pid, a["model"], a["effort"]]
         if active["source"] == "claude-cc":
-            assert played == ["n/a"] and active["run"].endswith("-r1")
+            assert played == ["n/a"] and claude[active["run"],]["round"] in ("1", "single")
             continue
         assert active["run"] == run
         assert [x for x in played if x not in ("cut", "n/a")] == [
