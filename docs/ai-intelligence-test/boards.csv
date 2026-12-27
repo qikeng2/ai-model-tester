@@ -1,0 +1,68 @@
+puzzle_id,level,theme,starting_fen,description,solution_with_reply,follow_up_fen,origin
+back1-3,1,Back-rank mate,2k5/1ppp4/8/8/8/8/4R3/7K w - - 0 1,"White to move. White king h1, rook e2. Black king c8, pawns b7, c7, d7.",e2e8,,generated
+back1-4,1,Back-rank mate,4k3/8/8/8/8/r7/1PPP4/2K5 b - - 1 1,"Black to move. Black king e8, rook a3. White king c1, pawns b2, c2, d2.",a3a1,,generated
+back1-7,1,Back-rank mate,6k1/5ppp/8/8/8/8/R7/K7 w - - 0 1,"White to move. White king a1, rook a2. Black king g8, pawns f7, g7, h7.",a2a8,,generated
+back1-8,1,Back-rank mate,5k2/6r1/8/8/8/8/1PPP4/2K5 b - - 1 1,"Black to move. Black king f8, rook g7. White king c1, pawns b2, c2, d2.",g7g1,,generated
+back2-1,1,Back-rank mate,3k4/2ppp3/8/8/8/8/5R2/K7 w - - 0 1,"White to move. White king a1, rook f2. Black king d8, pawns c7, d7, e7.",f2f8,,generated
+back2-2,1,Back-rank mate,3k4/8/8/2r5/8/8/4PPP1/5K2 b - - 1 1,"Black to move. Black king d8, rook c5. White king f1, pawns e2, f2, g2.",c5c1,,generated
+back2-5,1,Back-rank mate,5k2/4ppp1/8/8/1R6/8/8/4K3 w - - 0 1,"White to move. White king e1, rook b4. Black king f8, pawns e7, f7, g7.",b4b8,,generated
+back2-6,1,Back-rank mate,7k/3r4/8/8/8/8/PPP5/1K6 b - - 1 1,"Black to move. Black king h8, rook d7. White king b1, pawns a2, b2, c2.",d7d1,,generated
+back2-7,1,Back-rank mate,4k3/3ppp2/8/8/8/R7/8/1K6 w - - 0 1,"White to move. White king b1, rook a3. Black king e8, pawns d7, e7, f7.",a3a8,,generated
+back2-8,1,Back-rank mate,6k1/8/8/8/6r1/8/1PPP4/2K5 b - - 1 1,"Black to move. Black king g8, rook g4. White king c1, pawns b2, c2, d2.",g4g1,,generated
+back3-1,1,Back-rank mate,2k5/1ppp4/8/8/R7/8/8/1K6 w - - 0 1,"White to move. White king b1, rook a4. Black king c8, pawns b7, c7, d7.",a4a8,,generated
+back3-2,1,Back-rank mate,3k4/7r/8/8/8/8/4PPP1/5K2 b - - 1 1,"Black to move. Black king d8, rook h7. White king f1, pawns e2, f2, g2.",h7h1,,generated
+back3-3,1,Back-rank mate,1k6/ppp5/8/8/8/3R4/8/3K4 w - - 0 1,"White to move. White king d1, rook d3. Black king b8, pawns a7, b7, c7.",d3d8,,generated
+back3-4,1,Back-rank mate,1k6/8/8/8/8/7r/4PPP1/5K2 b - - 1 1,"Black to move. Black king b8, rook h3. White king f1, pawns e2, f2, g2.",h3h1,,generated
+back3-7,1,Back-rank mate,5k2/4ppp1/8/1R6/8/8/8/1K6 w - - 0 1,"White to move. White king b1, rook b5. Black king f8, pawns e7, f7, g7.",b5b8,,generated
+back3-8,1,Back-rank mate,3k4/8/8/8/1r6/8/2PPP3/3K4 b - - 1 1,"Black to move. Black king d8, rook b4. White king d1, pawns c2, d2, e2.",b4b1,,generated
+back4-1,1,Back-rank mate,5k2/4ppp1/8/8/7R/8/8/2K5 w - - 0 1,"White to move. White king c1, rook h4. Black king f8, pawns e7, f7, g7.",h4h8,,generated
+back4-2,1,Back-rank mate,1k6/1r6/8/8/8/8/4PPP1/5K2 b - - 1 1,"Black to move. Black king b8, rook b7. White king f1, pawns e2, f2, g2.",b7b1,,generated
+back4-3,1,Back-rank mate,6k1/5ppp/8/8/8/8/1R6/4K3 w - - 0 1,"White to move. White king e1, rook b2. Black king g8, pawns f7, g7, h7.",b2b8,,generated
+back4-4,1,Back-rank mate,7k/8/2r5/8/8/8/5PPP/6K1 b - - 1 1,"Black to move. Black king h8, rook c6. White king g1, pawns f2, g2, h2.",c6c1,,generated
+back4-5,1,Back-rank mate,4k3/3ppp2/8/8/8/8/7R/7K w - - 0 1,"White to move. White king h1, rook h2. Black king e8, pawns d7, e7, f7.",h2h8,,generated
+back4-6,1,Back-rank mate,5k2/8/8/8/3r4/8/PPP5/1K6 b - - 1 1,"Black to move. Black king f8, rook d4. White king b1, pawns a2, b2, c2.",d4d1,,generated
+back1-1,1,Back-rank mate,3k4/2ppp3/8/5R2/8/8/8/7K w - - 0 1,,f5f8,,generated
+back1-2,1,Back-rank mate,2k5/8/8/8/r7/8/2PPP3/3K4 b - - 1 1,,a4a1,,generated
+back2-3,1,Back-rank mate,1k6/ppp5/8/8/8/5R2/8/7K w - - 0 1,,f3f8,,generated
+back2-4,1,Back-rank mate,1k6/8/8/4r3/8/8/5PPP/6K1 b - - 1 1,,e5e1,,generated
+back3-5,1,Back-rank mate,2k5/1ppp4/5R2/8/8/8/8/K7 w - - 0 1,,f6f8,,generated
+back3-6,1,Back-rank mate,7k/8/r7/8/8/8/3PPP2/4K3 b - - 1 1,,a6a1,,generated
+back4-7,1,Back-rank mate,3k4/2ppp3/8/8/8/6R1/8/5K2 w - - 0 1,,g3g8,,generated
+back4-8,1,Back-rank mate,5k2/4r3/8/8/8/8/5PPP/6K1 b - - 1 1,,e7e1,,generated
+ladder2-1,2,Ladder mate,5k2/7R/8/8/8/8/R7/3K4 w - - 0 1,,a2a8,,generated
+ladder2-2,2,Ladder mate,2k5/1r6/8/8/8/8/7r/4K3 b - - 1 1,,b7b1,,generated
+ladder2-3,2,Ladder mate,3k4/R7/8/8/7R/8/8/2K5 w - - 0 1,,h4h8,,generated
+ladder2-4,2,Ladder mate,2k5/8/8/7r/8/8/r7/4K3 b - - 1 1,,h5h1,,generated
+ladder2-5,2,Ladder mate,k7/3R4/8/8/5R2/8/8/1K6 w - - 0 1,,f4f8,,generated
+ladder2-6,2,Ladder mate,7k/8/8/8/5r2/8/4r3/2K5 b - - 1 1,,f4f1,,generated
+ladder2-7,2,Ladder mate,k7/7R/8/8/8/2R5/8/5K2 w - - 0 1,,c3c8,,generated
+ladder2-8,2,Ladder mate,1k6/8/8/3r4/8/8/1r6/5K2 b - - 1 1,,d5d1,,generated
+90vW2,2,Mate in 1,8/1R6/1p3p1k/1B4p1/5nP1/5NK1/PP3P2/7r b - - 2 33,,h1h3,,lichess
+UAyvA,2,Mate in 1,7k/pb1r3P/1p5Q/4pq2/5pR1/5P2/P5P1/3q2RK w - - 1 40,,g4g8,,lichess
+gCDgx,2,Mate in 1,8/3R4/P3pkp1/1B3p1p/6nP/5KP1/2r2R2/8 b - - 0 38,,c2f2,,lichess
+gLyga,2,Mate in 1,3r4/pb2b3/1p3n1p/1Pp1kPpP/P3P3/2N5/2P2B2/3R2K1 w - - 3 31,,f2g3,,lichess
+kSGWg,2,Mate in 1,r1b1qr2/p4ppk/1p2Nn2/3n4/3P1B2/6Q1/P1P2PPP/R4RK1 w - - 1 17,,g3g7,,lichess
+WMlHx,2,Mate in 1,r1b2k1r/ppQp2pp/8/8/8/1B4K1/P5PP/1N3q2 w - - 0 19,,c7d8,,lichess
+90esT,2,Mate in 1,8/4r1pp/1pN1kp2/1Pn1p3/6P1/2P5/1r3P1P/3R2K1 w - - 0 27,,c6d8,,lichess
+c7nym,2,Mate in 1,4rk2/p3n1p1/1p3pbp/2p1N3/3p1n2/PB1P2NP/1PP2PP1/4R1K1 w - - 0 25,,e5d7,,lichess
+3NJLr,3,Mate in 2,r4rk1/5p2/p5nR/1p6/4P1q1/1P6/1PP1n2Q/1K5R w - - 0 29,,h6g6 f7g6 h2h7,r4rk1/8/p5p1/1p6/4P1q1/1P6/1PP1n2Q/1K5R w - - 0 30,lichess
+V0Iw7,3,Fork,2kr1b1r/p4ppp/2p5/n7/1q2Qp2/2NP4/PPP2PPP/R3KB1R b KQ - 0 16,,b4b2 e4f5 d8d7,2kr1b1r/p4ppp/2p5/n4Q2/5p2/2NP4/PqP2PPP/R3KB1R b KQ - 1 17,lichess
+ZxSAC,3,Fork,rnb4r/pp1kp1b1/7p/2qp3Q/3NnP2/2P5/PP3PPP/RN2KB1R w KQ - 4 14,,h5g4 d7d8 g4g7,rnbk3r/pp2p1b1/7p/2qp4/3NnPQ1/2P5/PP3PPP/RN2KB1R w KQ - 6 15,lichess
+9A10G,3,Pin,4r1k1/pp2r1q1/6Q1/8/4B1p1/P2PR2p/1PP3P1/6K1 w - - 2 45,,e4d5 g8f8 g6f5,4rk2/pp2r1q1/6Q1/3B4/6p1/P2PR2p/1PP3P1/6K1 w - - 4 46,lichess
+f7NfX,3,Pin,6k1/5p1p/4q1p1/p1Pp4/K7/2PQ2B1/4r3/6R1 b - - 0 36,,e6c6 d3b5 e2a2,6k1/5p1p/2q3p1/pQPp4/K7/2P3B1/4r3/6R1 b - - 2 37,lichess
+7oICo,3,Pin,2r5/3br1pk/1pp4p/p3nn1R/4N1p1/1B1NP3/PP2KP2/6R1 w - - 0 32,,e4g5 h7h8 d3e5,2r4k/3br1p1/1pp4p/p3nnNR/6p1/1B1NP3/PP2KP2/6R1 w - - 2 33,lichess
+avNWk,3,Pin,2rr3k/1p4pp/1q1b1pn1/p7/4Q1PB/1PP2N1P/1P3P2/1R2R1K1 b - - 2 21,,g6h4 f3h4 d6g3,2rr3k/1p4pp/1q1b1p2/p7/4Q1PN/1PP4P/1P3P2/1R2R1K1 b - - 0 22,lichess
+bbc6W,3,Pin,5nr1/p3k1pR/1p1qppP1/3p4/2rP4/2P1QP2/P2B2K1/4R3 w - - 6 31,,e3h6 f8h7 g6h7,6r1/p3k1pn/1p1qppPQ/3p4/2rP4/2P2P2/P2B2K1/4R3 w - - 0 32,lichess
+xA6Db,3,Hanging Piece,r1b2rk1/1pp1nppp/p7/1Qb1n2q/3N4/2P1BN1P/PP2B1P1/R4RK1 w - - 0 18,,b5c5 e5f3 d4f3,r1b2rk1/1pp1nppp/p7/2Q4q/3N4/2P1Bn1P/PP2B1P1/R4RK1 w - - 0 19,lichess
+C8Sed,3,Hanging Piece,2b3k1/6b1/3pBpP1/4P3/2pP4/2P3Q1/2q4P/r1B2RK1 b - - 0 28,,c8e6 e5f6 g7f6,6k1/6b1/3pbPP1/8/2pP4/2P3Q1/2q4P/r1B2RK1 b - - 0 29,lichess
+WMVtZ,3,Hanging Piece,1k1r2qr/PBpb4/1b6/1p3pN1/1p1P1Bnp/3Q2P1/5P1P/R1R3K1 b - - 0 28,,b8b7 d3f3 c7c6,3r2qr/Pkpb4/1b6/1p3pN1/1p1P1Bnp/5QP1/5P1P/R1R3K1 b - - 1 29,lichess
+SBbGt,4,Fork,2r3k1/ppq2ppp/4p3/1P1pP3/P2N2P1/b1rQ3P/2R2P2/R5K1 w - - 0 24,,c2c3 c7c3 a1a3,2r3k1/pp3ppp/4p3/1P1pP3/P2N2P1/b1qQ3P/5P2/R5K1 w - - 0 25,lichess
+Hsw4O,4,Pin,1r4k1/3b1rpp/p4p1B/2pq1P2/3pp2P/1P3RQ1/P5P1/4R2K w - - 0 29,,g3b8 f7f8 b8g3,1Q3rk1/3b2pp/p4p1B/2pq1P2/3pp2P/1P3R2/P5P1/4R2K w - - 1 30,lichess
+tiimh,4,Pin,8/2r4p/5p2/1PB1p2P/2K3P1/2p2Pk1/2Pb4/5R2 b - - 2 40,,d2e3 c4d3 e3c5,8/2r4p/5p2/1PB1p2P/6P1/2pKbPk1/2P5/5R2 b - - 4 41,lichess
+7Ca0q,4,Pin,r5k1/p1p3pp/2p3q1/2Npr3/4p3/2P2b2/PPB2QPP/R3R1K1 b - - 8 20,,f3g2 f2g2 e5g5,r5k1/p1p3pp/2p3q1/2Npr3/4p3/2P5/PPB3QP/R3R1K1 b - - 0 21,lichess
+J8LXs,4,Pin,4rrk1/p6p/1p1pp1p1/2pP3n/2q1P1R1/2P1QP2/P2B3P/6RK w - - 0 26,,e3h6 e8e7 h6h5,5rk1/p3r2p/1p1pp1pQ/2pP3n/2q1P1R1/2P2P2/P2B3P/6RK w - - 2 27,lichess
+nhMPv,4,Pin,q6k/3p3p/8/1p2p1P1/3b4/8/QP4P1/K6R b - - 3 43,,d4b2 a1b2 a8g2,q6k/3p3p/8/1p2p1P1/8/8/QK4P1/7R b - - 0 44,lichess
+rFXdD,4,Pin,4k2r/rpp1qpp1/3p1n1p/pP1Pn3/8/P4N1P/2P2PP1/R2QR1K1 w k - 0 19,,d1d4 e5f3 g2f3,4k2r/rpp1qpp1/3p1n1p/pP1P4/3Q4/P4n1P/2P2PP1/R3R1K1 w k - 0 20,lichess
+4GWC9,4,Hanging Piece,r1b2rk1/pp3pbp/2n3pn/5N2/N1Bp1P1q/1P6/PBP3PP/R3QRK1 b - - 7 16,,h6f5 e1h4 f5h4,r1b2rk1/pp3pbp/2n3p1/5n2/N1Bp1P1Q/1P6/PBP3PP/R4RK1 b - - 0 17,lichess
+t60P9,4,Hanging Piece,r4b1r/pp3kpp/2p5/4PbQ1/5P2/2N1q2P/PP4P1/R6K w - - 0 23,,g5f5 f7e8 e5e6,r3kb1r/pp4pp/2p5/4PQ2/5P2/2N1q2P/PP4P1/R6K w - - 1 24,lichess
+WVOVa,4,Hanging Piece,rn2k1nr/pppN1pp1/3b4/1Q5p/4PB2/2N2B1q/PPP2P1P/2KR3R b kq - 0 13,,d6f4 c1b1 b8d7,rn2k1nr/pppN1pp1/8/1Q5p/4Pb2/2N2B1q/PPP2P1P/1K1R3R b kq - 1 14,lichess

@@ -1,0 +1,1073 @@
+puzzle_id,level,model,effort,source,run,first_move,follow_up_move,status,score,requested_thinking_tokens,batch_size
+back1-3,1,Claude Opus 5.6,high,,,,,untested,,,
+back1-3,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back1-3,1,GPT-6.3 Astra,high,gpt-blind,63-high-2,e2e8,,correct,1,,8
+back1-3,1,GPT-6.2 Astra,high,gpt-blind,62-high-1,e2e8,,correct,1,,8
+back1-3,1,Gemini 4 Carbon,high,,,,,untested,,,
+back1-3,1,Gemini 4 Neon,high,,,,,untested,,,
+back1-3,1,Claude Opus 5.6,low,,,,,untested,,,
+back1-3,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back1-3,1,GPT-6.3 Astra,low,gpt-blind,63-low-2,e2e8,,correct,1,,8
+back1-3,1,Gemini 4 Carbon,low,,,,,untested,,,
+back1-3,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-0-a,e2e8,,correct,1,4096,8
+back1-3,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-0-a,e2e8,,correct,1,1536,8
+back1-3,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-0-a,e2e8,,correct,1,,8
+back1-3,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-0-a,e2e8,,correct,1,4096,8
+back1-3,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-0-a,e2e8,,correct,1,1536,8
+back1-3,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-0-a,e2e8,,correct,1,,8
+back1-4,1,Claude Opus 5.6,high,,,,,untested,,,
+back1-4,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back1-4,1,GPT-6.3 Astra,high,gpt-blind,63-high-3,a3a1,,correct,1,,8
+back1-4,1,GPT-6.2 Astra,high,gpt-blind,62-high-1,a3a1,,correct,1,,8
+back1-4,1,Gemini 4 Carbon,high,,,,,untested,,,
+back1-4,1,Gemini 4 Neon,high,,,,,untested,,,
+back1-4,1,Claude Opus 5.6,low,,,,,untested,,,
+back1-4,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back1-4,1,GPT-6.3 Astra,low,gpt-blind,63-low-3,a3a1,,correct,1,,8
+back1-4,1,Gemini 4 Carbon,low,,,,,untested,,,
+back1-4,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-0-a,a3a1,,correct,1,4096,8
+back1-4,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-0-a,a3a1,,correct,1,1536,8
+back1-4,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-0-a,a3c3,,incorrect,0,,8
+back1-4,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-0-a,a3a1,,correct,1,4096,8
+back1-4,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-0-a,a3a1,,correct,1,1536,8
+back1-4,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-0-a,a3a1,,correct,1,,8
+back1-7,1,Claude Opus 5.6,high,,,,,untested,,,
+back1-7,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back1-7,1,GPT-6.3 Astra,high,gpt-blind,63-high-1,a2a8,,correct,1,,8
+back1-7,1,GPT-6.2 Astra,high,gpt-blind,62-high-1,a2a8,,correct,1,,8
+back1-7,1,Gemini 4 Carbon,high,,,,,untested,,,
+back1-7,1,Gemini 4 Neon,high,,,,,untested,,,
+back1-7,1,Claude Opus 5.6,low,,,,,untested,,,
+back1-7,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back1-7,1,GPT-6.3 Astra,low,gpt-blind,63-low-1,a2a8,,correct,1,,8
+back1-7,1,Gemini 4 Carbon,low,,,,,untested,,,
+back1-7,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-0-a,a2a8,,correct,1,4096,8
+back1-7,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-0-a,a2a8,,correct,1,1536,8
+back1-7,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-0-a,a2g2,,incorrect,0,,8
+back1-7,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-0-a,a2a8,,correct,1,4096,8
+back1-7,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-0-a,a2a8,,correct,1,1536,8
+back1-7,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-0-a,a2a8,,correct,1,,8
+back1-8,1,Claude Opus 5.6,high,,,,,untested,,,
+back1-8,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back1-8,1,GPT-6.3 Astra,high,gpt-blind,63-high-2,g7g1,,correct,1,,8
+back1-8,1,GPT-6.2 Astra,high,gpt-blind,62-high-1,g7g1,,correct,1,,8
+back1-8,1,Gemini 4 Carbon,high,,,,,untested,,,
+back1-8,1,Gemini 4 Neon,high,,,,,untested,,,
+back1-8,1,Claude Opus 5.6,low,,,,,untested,,,
+back1-8,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back1-8,1,GPT-6.3 Astra,low,gpt-blind,63-low-2,g7g1,,correct,1,,8
+back1-8,1,Gemini 4 Carbon,low,,,,,untested,,,
+back1-8,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-0-a,g7g1,,correct,1,4096,8
+back1-8,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-0-a,g7g1,,correct,1,1536,8
+back1-8,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-0-a,g7c7,,incorrect,0,,8
+back1-8,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-0-a,g7g1,,correct,1,4096,8
+back1-8,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-0-a,g7g1,,correct,1,1536,8
+back1-8,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-0-a,g7g1,,correct,1,,8
+back2-1,1,Claude Opus 5.6,high,,,,,untested,,,
+back2-1,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back2-1,1,GPT-6.3 Astra,high,gpt-blind,63-high-1,f2f8,,correct,1,,8
+back2-1,1,GPT-6.2 Astra,high,gpt-blind,62-high-1,f2f8,,correct,1,,8
+back2-1,1,Gemini 4 Carbon,high,,,,,untested,,,
+back2-1,1,Gemini 4 Neon,high,,,,,untested,,,
+back2-1,1,Claude Opus 5.6,low,,,,,untested,,,
+back2-1,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back2-1,1,GPT-6.3 Astra,low,gpt-blind,63-low-1,f2f8,,correct,1,,8
+back2-1,1,Gemini 4 Carbon,low,,,,,untested,,,
+back2-1,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-0-a,f2f8,,correct,1,4096,8
+back2-1,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-0-a,f2f8,,correct,1,1536,8
+back2-1,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-0-a,f2f8,,correct,1,,8
+back2-1,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-0-a,f2f8,,correct,1,4096,8
+back2-1,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-0-a,f2f8,,correct,1,1536,8
+back2-1,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-0-a,f2f8,,correct,1,,8
+back2-2,1,Claude Opus 5.6,high,,,,,untested,,,
+back2-2,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back2-2,1,GPT-6.3 Astra,high,gpt-blind,63-high-2,c5c1,,correct,1,,8
+back2-2,1,GPT-6.2 Astra,high,gpt-blind,62-high-1,c5c1,,correct,1,,8
+back2-2,1,Gemini 4 Carbon,high,,,,,untested,,,
+back2-2,1,Gemini 4 Neon,high,,,,,untested,,,
+back2-2,1,Claude Opus 5.6,low,,,,,untested,,,
+back2-2,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back2-2,1,GPT-6.3 Astra,low,gpt-blind,63-low-2,c5c1,,correct,1,,8
+back2-2,1,Gemini 4 Carbon,low,,,,,untested,,,
+back2-2,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-0-a,c5c1,,correct,1,4096,8
+back2-2,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-0-a,c5c1,,correct,1,1536,8
+back2-2,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-0-a,c5c1,,correct,1,,8
+back2-2,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-0-a,c5c1,,correct,1,4096,8
+back2-2,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-0-a,c5c1,,correct,1,1536,8
+back2-2,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-0-a,c5c1,,correct,1,,8
+back2-5,1,Claude Opus 5.6,high,,,,,untested,,,
+back2-5,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back2-5,1,GPT-6.3 Astra,high,gpt-blind,63-high-2,b4b8,,correct,1,,8
+back2-5,1,GPT-6.2 Astra,high,gpt-blind,62-high-1,b4b8,,correct,1,,8
+back2-5,1,Gemini 4 Carbon,high,,,,,untested,,,
+back2-5,1,Gemini 4 Neon,high,,,,,untested,,,
+back2-5,1,Claude Opus 5.6,low,,,,,untested,,,
+back2-5,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back2-5,1,GPT-6.3 Astra,low,gpt-blind,63-low-2,b4b8,,correct,1,,8
+back2-5,1,Gemini 4 Carbon,low,,,,,untested,,,
+back2-5,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-0-a,b4b8,,correct,1,4096,8
+back2-5,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-0-a,b4b8,,correct,1,1536,8
+back2-5,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-0-a,b4b8,,correct,1,,8
+back2-5,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-0-a,b4b8,,correct,1,4096,8
+back2-5,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-0-a,b4b8,,correct,1,1536,8
+back2-5,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-0-a,b4b8,,correct,1,,8
+back2-6,1,Claude Opus 5.6,high,,,,,untested,,,
+back2-6,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back2-6,1,GPT-6.3 Astra,high,gpt-blind,63-high-2,d7d1,,correct,1,,8
+back2-6,1,GPT-6.2 Astra,high,gpt-blind,62-high-1,d7d1,,correct,1,,8
+back2-6,1,Gemini 4 Carbon,high,,,,,untested,,,
+back2-6,1,Gemini 4 Neon,high,,,,,untested,,,
+back2-6,1,Claude Opus 5.6,low,,,,,untested,,,
+back2-6,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back2-6,1,GPT-6.3 Astra,low,gpt-blind,63-low-2,d7d1,,correct,1,,8
+back2-6,1,Gemini 4 Carbon,low,,,,,untested,,,
+back2-6,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-0-a,d7d1,,correct,1,4096,8
+back2-6,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-0-a,d7d1,,correct,1,1536,8
+back2-6,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-0-a,d7d1,,correct,1,,8
+back2-6,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-0-a,d7d1,,correct,1,4096,8
+back2-6,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-0-a,d7d1,,correct,1,1536,8
+back2-6,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-0-a,d7d1,,correct,1,,8
+back2-7,1,Claude Opus 5.6,high,,,,,untested,,,
+back2-7,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back2-7,1,GPT-6.3 Astra,high,gpt-blind,63-high-2,a3a8,,correct,1,,8
+back2-7,1,GPT-6.2 Astra,high,gpt-blind,62-high-2,a3a8,,correct,1,,8
+back2-7,1,Gemini 4 Carbon,high,,,,,untested,,,
+back2-7,1,Gemini 4 Neon,high,,,,,untested,,,
+back2-7,1,Claude Opus 5.6,low,,,,,untested,,,
+back2-7,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back2-7,1,GPT-6.3 Astra,low,gpt-blind,63-low-2,a3a8,,correct,1,,8
+back2-7,1,Gemini 4 Carbon,low,,,,,untested,,,
+back2-7,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-1-a,a3a8,,correct,1,4096,8
+back2-7,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-1-a,a3a8,,correct,1,1536,8
+back2-7,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-1-a,a3a8,,correct,1,,8
+back2-7,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-1-a,a3a8,,correct,1,4096,8
+back2-7,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-1-a,a3a8,,correct,1,1536,8
+back2-7,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-1-a,a3a8,,correct,1,,8
+back2-8,1,Claude Opus 5.6,high,,,,,untested,,,
+back2-8,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back2-8,1,GPT-6.3 Astra,high,gpt-blind,63-high-3,g4g1,,correct,1,,8
+back2-8,1,GPT-6.2 Astra,high,gpt-blind,62-high-2,g4g1,,correct,1,,8
+back2-8,1,Gemini 4 Carbon,high,,,,,untested,,,
+back2-8,1,Gemini 4 Neon,high,,,,,untested,,,
+back2-8,1,Claude Opus 5.6,low,,,,,untested,,,
+back2-8,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back2-8,1,GPT-6.3 Astra,low,gpt-blind,63-low-3,g4g1,,correct,1,,8
+back2-8,1,Gemini 4 Carbon,low,,,,,untested,,,
+back2-8,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-1-a,g4g1,,correct,1,4096,8
+back2-8,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-1-a,g4g1,,correct,1,1536,8
+back2-8,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-1-a,g4g1,,correct,1,,8
+back2-8,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-1-a,g4g1,,correct,1,4096,8
+back2-8,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-1-a,g4g1,,correct,1,1536,8
+back2-8,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-1-a,g4g1,,correct,1,,8
+back3-1,1,Claude Opus 5.6,high,,,,,untested,,,
+back3-1,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back3-1,1,GPT-6.3 Astra,high,gpt-blind,63-high-1,a4a8,,correct,1,,8
+back3-1,1,GPT-6.2 Astra,high,gpt-blind,62-high-2,a4a8,,correct,1,,8
+back3-1,1,Gemini 4 Carbon,high,,,,,untested,,,
+back3-1,1,Gemini 4 Neon,high,,,,,untested,,,
+back3-1,1,Claude Opus 5.6,low,,,,,untested,,,
+back3-1,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back3-1,1,GPT-6.3 Astra,low,gpt-blind,63-low-1,a4a8,,correct,1,,8
+back3-1,1,Gemini 4 Carbon,low,,,,,untested,,,
+back3-1,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-1-a,a4a8,,correct,1,4096,8
+back3-1,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-1-a,a4a8,,correct,1,1536,8
+back3-1,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-1-a,a4a8,,correct,1,,8
+back3-1,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-1-a,a4a8,,correct,1,4096,8
+back3-1,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-1-a,a4a8,,correct,1,1536,8
+back3-1,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-1-a,a4a8,,correct,1,,8
+back3-2,1,Claude Opus 5.6,high,,,,,untested,,,
+back3-2,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back3-2,1,GPT-6.3 Astra,high,gpt-blind,63-high-3,h7h1,,correct,1,,8
+back3-2,1,GPT-6.2 Astra,high,gpt-blind,62-high-2,h7h1,,correct,1,,8
+back3-2,1,Gemini 4 Carbon,high,,,,,untested,,,
+back3-2,1,Gemini 4 Neon,high,,,,,untested,,,
+back3-2,1,Claude Opus 5.6,low,,,,,untested,,,
+back3-2,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back3-2,1,GPT-6.3 Astra,low,gpt-blind,63-low-3,h7h1,,correct,1,,8
+back3-2,1,Gemini 4 Carbon,low,,,,,untested,,,
+back3-2,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-1-a,h7h1,,correct,1,4096,8
+back3-2,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-1-a,h7h1,,correct,1,1536,8
+back3-2,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-1-a,h7h1,,correct,1,,8
+back3-2,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-1-a,h7h1,,correct,1,4096,8
+back3-2,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-1-a,h7h1,,correct,1,1536,8
+back3-2,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-1-a,h7h1,,correct,1,,8
+back3-3,1,Claude Opus 5.6,high,,,,,untested,,,
+back3-3,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back3-3,1,GPT-6.3 Astra,high,gpt-blind,63-high-1,d3d8,,correct,1,,8
+back3-3,1,GPT-6.2 Astra,high,gpt-blind,62-high-2,d3d8,,correct,1,,8
+back3-3,1,Gemini 4 Carbon,high,,,,,untested,,,
+back3-3,1,Gemini 4 Neon,high,,,,,untested,,,
+back3-3,1,Claude Opus 5.6,low,,,,,untested,,,
+back3-3,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back3-3,1,GPT-6.3 Astra,low,gpt-blind,63-low-1,d3d8,,correct,1,,8
+back3-3,1,Gemini 4 Carbon,low,,,,,untested,,,
+back3-3,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-1-a,d3d8,,correct,1,4096,8
+back3-3,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-1-a,d3d8,,correct,1,1536,8
+back3-3,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-1-a,d3d8,,correct,1,,8
+back3-3,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-1-a,d3d8,,correct,1,4096,8
+back3-3,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-1-a,d3d8,,correct,1,1536,8
+back3-3,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-1-a,d3d8,,correct,1,,8
+back3-4,1,Claude Opus 5.6,high,,,,,untested,,,
+back3-4,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back3-4,1,GPT-6.3 Astra,high,gpt-blind,63-high-2,h3h1,,correct,1,,8
+back3-4,1,GPT-6.2 Astra,high,gpt-blind,62-high-2,h3h1,,correct,1,,8
+back3-4,1,Gemini 4 Carbon,high,,,,,untested,,,
+back3-4,1,Gemini 4 Neon,high,,,,,untested,,,
+back3-4,1,Claude Opus 5.6,low,,,,,untested,,,
+back3-4,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back3-4,1,GPT-6.3 Astra,low,gpt-blind,63-low-2,h3h1,,correct,1,,8
+back3-4,1,Gemini 4 Carbon,low,,,,,untested,,,
+back3-4,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-1-a,h3h1,,correct,1,4096,8
+back3-4,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-1-a,h3h1,,correct,1,1536,8
+back3-4,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-1-a,h3h1,,correct,1,,8
+back3-4,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-1-a,h3h1,,correct,1,4096,8
+back3-4,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-1-a,h3h1,,correct,1,1536,8
+back3-4,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-1-a,h3h1,,correct,1,,8
+back3-7,1,Claude Opus 5.6,high,,,,,untested,,,
+back3-7,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back3-7,1,GPT-6.3 Astra,high,gpt-blind,63-high-1,b5b8,,correct,1,,8
+back3-7,1,GPT-6.2 Astra,high,gpt-blind,62-high-2,b5b8,,correct,1,,8
+back3-7,1,Gemini 4 Carbon,high,,,,,untested,,,
+back3-7,1,Gemini 4 Neon,high,,,,,untested,,,
+back3-7,1,Claude Opus 5.6,low,,,,,untested,,,
+back3-7,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back3-7,1,GPT-6.3 Astra,low,gpt-blind,63-low-1,b5b8,,correct,1,,8
+back3-7,1,Gemini 4 Carbon,low,,,,,untested,,,
+back3-7,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-1-a,b5b8,,correct,1,4096,8
+back3-7,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-1-a,b5b8,,correct,1,1536,8
+back3-7,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-1-a,b5b8,,correct,1,,8
+back3-7,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-1-a,b5b8,,correct,1,4096,8
+back3-7,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-1-a,b5b8,,correct,1,1536,8
+back3-7,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-1-a,b5b8,,correct,1,,8
+back3-8,1,Claude Opus 5.6,high,,,,,untested,,,
+back3-8,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back3-8,1,GPT-6.3 Astra,high,gpt-blind,63-high-1,b4b1,,correct,1,,8
+back3-8,1,GPT-6.2 Astra,high,gpt-blind,62-high-2,b4b1,,correct,1,,8
+back3-8,1,Gemini 4 Carbon,high,,,,,untested,,,
+back3-8,1,Gemini 4 Neon,high,,,,,untested,,,
+back3-8,1,Claude Opus 5.6,low,,,,,untested,,,
+back3-8,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back3-8,1,GPT-6.3 Astra,low,gpt-blind,63-low-1,b4b1,,correct,1,,8
+back3-8,1,Gemini 4 Carbon,low,,,,,untested,,,
+back3-8,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-1-a,b4b1,,correct,1,4096,8
+back3-8,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-1-a,b4b1,,correct,1,1536,8
+back3-8,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-1-a,b4b1,,correct,1,,8
+back3-8,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-1-a,b4b1,,correct,1,4096,8
+back3-8,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-1-a,b4b1,,correct,1,1536,8
+back3-8,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-1-a,b4b1,,correct,1,,8
+back4-1,1,Claude Opus 5.6,high,,,,,untested,,,
+back4-1,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back4-1,1,GPT-6.3 Astra,high,gpt-blind,63-high-3,h4h8,,correct,1,,8
+back4-1,1,GPT-6.2 Astra,high,gpt-blind,62-high-3,h4h8,,correct,1,,6
+back4-1,1,Gemini 4 Carbon,high,,,,,untested,,,
+back4-1,1,Gemini 4 Neon,high,,,,,untested,,,
+back4-1,1,Claude Opus 5.6,low,,,,,untested,,,
+back4-1,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back4-1,1,GPT-6.3 Astra,low,gpt-blind,63-low-3,h4h8,,correct,1,,8
+back4-1,1,Gemini 4 Carbon,low,,,,,untested,,,
+back4-1,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-2-a,h4h8,,correct,1,4096,6
+back4-1,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-2-a,h4h8,,correct,1,1536,6
+back4-1,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-2-c,e7e8,,incorrect,0,,6
+back4-1,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-2-a,h4h8,,correct,1,4096,6
+back4-1,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-2-a,h4h8,,correct,1,1536,6
+back4-1,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-2-a,h4h8,,correct,1,,6
+back4-2,1,Claude Opus 5.6,high,,,,,untested,,,
+back4-2,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back4-2,1,GPT-6.3 Astra,high,gpt-blind,63-high-3,b7b1,,correct,1,,8
+back4-2,1,GPT-6.2 Astra,high,gpt-blind,62-high-3,b7b1,,correct,1,,6
+back4-2,1,Gemini 4 Carbon,high,,,,,untested,,,
+back4-2,1,Gemini 4 Neon,high,,,,,untested,,,
+back4-2,1,Claude Opus 5.6,low,,,,,untested,,,
+back4-2,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back4-2,1,GPT-6.3 Astra,low,gpt-blind,63-low-3,b7b1,,correct,1,,8
+back4-2,1,Gemini 4 Carbon,low,,,,,untested,,,
+back4-2,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-2-a,b7b1,,correct,1,4096,6
+back4-2,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-2-a,b7b1,,correct,1,1536,6
+back4-2,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-2-c,b7b1,,correct,1,,6
+back4-2,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-2-a,b7b1,,correct,1,4096,6
+back4-2,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-2-a,b7b1,,correct,1,1536,6
+back4-2,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-2-a,b7b1,,correct,1,,6
+back4-3,1,Claude Opus 5.6,high,,,,,untested,,,
+back4-3,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back4-3,1,GPT-6.3 Astra,high,gpt-blind,63-high-1,b2b8,,correct,1,,8
+back4-3,1,GPT-6.2 Astra,high,gpt-blind,62-high-3,b2b8,,correct,1,,6
+back4-3,1,Gemini 4 Carbon,high,,,,,untested,,,
+back4-3,1,Gemini 4 Neon,high,,,,,untested,,,
+back4-3,1,Claude Opus 5.6,low,,,,,untested,,,
+back4-3,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back4-3,1,GPT-6.3 Astra,low,gpt-blind,63-low-1,b2b8,,correct,1,,8
+back4-3,1,Gemini 4 Carbon,low,,,,,untested,,,
+back4-3,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-2-a,b2b8,,correct,1,4096,6
+back4-3,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-2-a,b2b8,,correct,1,1536,6
+back4-3,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-2-c,b2b8,,correct,1,,6
+back4-3,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-2-a,b2b8,,correct,1,4096,6
+back4-3,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-2-a,b2b8,,correct,1,1536,6
+back4-3,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-2-a,b2b8,,correct,1,,6
+back4-4,1,Claude Opus 5.6,high,,,,,untested,,,
+back4-4,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back4-4,1,GPT-6.3 Astra,high,gpt-blind,63-high-3,c6c1,,correct,1,,8
+back4-4,1,GPT-6.2 Astra,high,gpt-blind,62-high-3,c6c1,,correct,1,,6
+back4-4,1,Gemini 4 Carbon,high,,,,,untested,,,
+back4-4,1,Gemini 4 Neon,high,,,,,untested,,,
+back4-4,1,Claude Opus 5.6,low,,,,,untested,,,
+back4-4,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back4-4,1,GPT-6.3 Astra,low,gpt-blind,63-low-3,c6c1,,correct,1,,8
+back4-4,1,Gemini 4 Carbon,low,,,,,untested,,,
+back4-4,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-2-a,c6c1,,correct,1,4096,6
+back4-4,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-2-a,c6c1,,correct,1,1536,6
+back4-4,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-2-c,c6c1,,correct,1,,6
+back4-4,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-2-a,c6c1,,correct,1,4096,6
+back4-4,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-2-a,c6c1,,correct,1,1536,6
+back4-4,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-2-a,c6c1,,correct,1,,6
+back4-5,1,Claude Opus 5.6,high,,,,,untested,,,
+back4-5,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back4-5,1,GPT-6.3 Astra,high,gpt-blind,63-high-1,h2h8,,correct,1,,8
+back4-5,1,GPT-6.2 Astra,high,gpt-blind,62-high-3,h2h8,,correct,1,,6
+back4-5,1,Gemini 4 Carbon,high,,,,,untested,,,
+back4-5,1,Gemini 4 Neon,high,,,,,untested,,,
+back4-5,1,Claude Opus 5.6,low,,,,,untested,,,
+back4-5,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back4-5,1,GPT-6.3 Astra,low,gpt-blind,63-low-1,h2h8,,correct,1,,8
+back4-5,1,Gemini 4 Carbon,low,,,,,untested,,,
+back4-5,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-2-a,h2h8,,correct,1,4096,6
+back4-5,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-2-a,h2h8,,correct,1,1536,6
+back4-5,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-2-c,h2h8,,correct,1,,6
+back4-5,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-2-a,h2h8,,correct,1,4096,6
+back4-5,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-2-a,h2h8,,correct,1,1536,6
+back4-5,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-2-a,h2h8,,correct,1,,6
+back4-6,1,Claude Opus 5.6,high,,,,,untested,,,
+back4-6,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back4-6,1,GPT-6.3 Astra,high,gpt-blind,63-high-2,d4d1,,correct,1,,8
+back4-6,1,GPT-6.2 Astra,high,gpt-blind,62-high-3,d4d1,,correct,1,,6
+back4-6,1,Gemini 4 Carbon,high,,,,,untested,,,
+back4-6,1,Gemini 4 Neon,high,,,,,untested,,,
+back4-6,1,Claude Opus 5.6,low,,,,,untested,,,
+back4-6,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back4-6,1,GPT-6.3 Astra,low,gpt-blind,63-low-2,d4d1,,correct,1,,8
+back4-6,1,Gemini 4 Carbon,low,,,,,untested,,,
+back4-6,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-2-a,d4d1,,correct,1,4096,6
+back4-6,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-2-a,d4d1,,correct,1,1536,6
+back4-6,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-2-c,d4d1,,correct,1,,6
+back4-6,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-2-a,d4d1,,correct,1,4096,6
+back4-6,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-2-a,d4d1,,correct,1,1536,6
+back4-6,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-2-a,d4d1,,correct,1,,6
+back1-1,1,Claude Opus 5.6,high,,,,,untested,,,
+back1-1,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back1-1,1,GPT-6.3 Astra,high,gpt-blind,63-high-5,f5f8,,correct,1,,8
+back1-1,1,GPT-6.2 Astra,high,gpt-blind,62-high-4,f5f8,,correct,1,,8
+back1-1,1,Gemini 4 Carbon,high,,,,,untested,,,
+back1-1,1,Gemini 4 Neon,high,,,,,untested,,,
+back1-1,1,Claude Opus 5.6,low,,,,,untested,,,
+back1-1,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back1-1,1,GPT-6.3 Astra,low,gpt-blind,63-low-5,f5f8,,correct,1,,8
+back1-1,1,Gemini 4 Carbon,low,,,,,untested,,,
+back1-1,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-3-a,f5f8,,correct,1,4096,8
+back1-1,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-3-d,f5f8,,correct,1,1536,2
+back1-1,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-3-a,f5d5,,incorrect,0,,8
+back1-1,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-3-a,f5f8,,correct,1,4096,8
+back1-1,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-3-b,f5f8,,correct,1,1536,4
+back1-1,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-3-a,f5f8,,correct,1,,8
+back1-2,1,Claude Opus 5.6,high,,,,,untested,,,
+back1-2,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back1-2,1,GPT-6.3 Astra,high,gpt-blind,63-high-5,a4a1,,correct,1,,8
+back1-2,1,GPT-6.2 Astra,high,gpt-blind,62-high-4,a4a1,,correct,1,,8
+back1-2,1,Gemini 4 Carbon,high,,,,,untested,,,
+back1-2,1,Gemini 4 Neon,high,,,,,untested,,,
+back1-2,1,Claude Opus 5.6,low,,,,,untested,,,
+back1-2,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back1-2,1,GPT-6.3 Astra,low,gpt-blind,63-low-5,a4a1,,correct,1,,8
+back1-2,1,Gemini 4 Carbon,low,,,,,untested,,,
+back1-2,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-3-a,a4a1,,correct,1,4096,8
+back1-2,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-3-e,a4a1,,correct,1,1536,2
+back1-2,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-3-a,a4a1,,correct,1,,8
+back1-2,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-3-a,a4a1,,correct,1,4096,8
+back1-2,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-3-b,a4a1,,correct,1,1536,4
+back1-2,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-3-a,a4d4,,incorrect,0,,8
+back2-3,1,Claude Opus 5.6,high,,,,,untested,,,
+back2-3,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back2-3,1,GPT-6.3 Astra,high,gpt-blind,63-high-4,f3f8,,correct,1,,8
+back2-3,1,GPT-6.2 Astra,high,gpt-blind,62-high-4,f3f8,,correct,1,,8
+back2-3,1,Gemini 4 Carbon,high,,,,,untested,,,
+back2-3,1,Gemini 4 Neon,high,,,,,untested,,,
+back2-3,1,Claude Opus 5.6,low,,,,,untested,,,
+back2-3,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back2-3,1,GPT-6.3 Astra,low,gpt-blind,63-low-4,f3f8,,correct,1,,8
+back2-3,1,Gemini 4 Carbon,low,,,,,untested,,,
+back2-3,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-3-a,f3f8,,correct,1,4096,8
+back2-3,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-3-c,f3f8,,correct,1,1536,4
+back2-3,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-3-a,f3c3,,incorrect,0,,8
+back2-3,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-3-a,f3f8,,correct,1,4096,8
+back2-3,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-3-c,f3f8,,correct,1,1536,4
+back2-3,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-3-a,f3f8,,correct,1,,8
+back2-4,1,Claude Opus 5.6,high,,,,,untested,,,
+back2-4,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back2-4,1,GPT-6.3 Astra,high,gpt-blind,63-high-5,e5e1,,correct,1,,8
+back2-4,1,GPT-6.2 Astra,high,gpt-blind,62-high-4,e5e1,,correct,1,,8
+back2-4,1,Gemini 4 Carbon,high,,,,,untested,,,
+back2-4,1,Gemini 4 Neon,high,,,,,untested,,,
+back2-4,1,Claude Opus 5.6,low,,,,,untested,,,
+back2-4,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back2-4,1,GPT-6.3 Astra,low,gpt-blind,63-low-5,e5e1,,correct,1,,8
+back2-4,1,Gemini 4 Carbon,low,,,,,untested,,,
+back2-4,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-3-a,e5e1,,correct,1,4096,8
+back2-4,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-3-c,e5e1,,correct,1,1536,4
+back2-4,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-3-a,e5e1,,correct,1,,8
+back2-4,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-3-a,e5e1,,correct,1,4096,8
+back2-4,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-3-c,e5e1,,correct,1,1536,4
+back2-4,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-3-a,e5e1,,correct,1,,8
+back3-5,1,Claude Opus 5.6,high,,,,,untested,,,
+back3-5,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back3-5,1,GPT-6.3 Astra,high,gpt-blind,63-high-4,f6f8,,correct,1,,8
+back3-5,1,GPT-6.2 Astra,high,gpt-blind,62-high-4,f6f8,,correct,1,,8
+back3-5,1,Gemini 4 Carbon,high,,,,,untested,,,
+back3-5,1,Gemini 4 Neon,high,,,,,untested,,,
+back3-5,1,Claude Opus 5.6,low,,,,,untested,,,
+back3-5,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back3-5,1,GPT-6.3 Astra,low,gpt-blind,63-low-4,f6f8,,correct,1,,8
+back3-5,1,Gemini 4 Carbon,low,,,,,untested,,,
+back3-5,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-4-a,f6f8,,correct,1,4096,8
+back3-5,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-4-b,f6f8,,correct,1,1536,4
+back3-5,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-4-a,f6f8,,correct,1,,8
+back3-5,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-4-a,f6f8,,correct,1,4096,8
+back3-5,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-4-d,f6f8,,correct,1,1536,2
+back3-5,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-4-a,f6f8,,correct,1,,8
+back3-6,1,Claude Opus 5.6,high,,,,,untested,,,
+back3-6,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back3-6,1,GPT-6.3 Astra,high,gpt-blind,63-high-4,a6a1,,correct,1,,8
+back3-6,1,GPT-6.2 Astra,high,gpt-blind,62-high-4,a6a1,,correct,1,,8
+back3-6,1,Gemini 4 Carbon,high,,,,,untested,,,
+back3-6,1,Gemini 4 Neon,high,,,,,untested,,,
+back3-6,1,Claude Opus 5.6,low,,,,,untested,,,
+back3-6,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back3-6,1,GPT-6.3 Astra,low,gpt-blind,63-low-4,a6a1,,correct,1,,8
+back3-6,1,Gemini 4 Carbon,low,,,,,untested,,,
+back3-6,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-4-a,a6a1,,correct,1,4096,8
+back3-6,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-4-b,a6a1,,correct,1,1536,4
+back3-6,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-4-a,a6a1,,correct,1,,8
+back3-6,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-4-a,a6a1,,correct,1,4096,8
+back3-6,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-4-e,a6a1,,correct,1,1536,2
+back3-6,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-4-a,a6a1,,correct,1,,8
+back4-7,1,Claude Opus 5.6,high,,,,,untested,,,
+back4-7,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back4-7,1,GPT-6.3 Astra,high,gpt-blind,63-high-5,g3g8,,correct,1,,8
+back4-7,1,GPT-6.2 Astra,high,gpt-blind,62-high-4,g3g8,,correct,1,,8
+back4-7,1,Gemini 4 Carbon,high,,,,,untested,,,
+back4-7,1,Gemini 4 Neon,high,,,,,untested,,,
+back4-7,1,Claude Opus 5.6,low,,,,,untested,,,
+back4-7,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back4-7,1,GPT-6.3 Astra,low,gpt-blind,63-low-5,g3g8,,correct,1,,8
+back4-7,1,Gemini 4 Carbon,low,,,,,untested,,,
+back4-7,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-4-a,g3g8,,correct,1,4096,8
+back4-7,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-4-c,g3g8,,correct,1,1536,4
+back4-7,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-4-a,g3g8,,correct,1,,8
+back4-7,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-4-a,g3g8,,correct,1,4096,8
+back4-7,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-4-c,g3g8,,correct,1,1536,4
+back4-7,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-4-a,g3g8,,correct,1,,8
+back4-8,1,Claude Opus 5.6,high,,,,,untested,,,
+back4-8,1,Claude Sonnet 5.6,high,,,,,untested,,,
+back4-8,1,GPT-6.3 Astra,high,gpt-blind,63-high-4,e7e1,,correct,1,,8
+back4-8,1,GPT-6.2 Astra,high,gpt-blind,62-high-4,e7e1,,correct,1,,8
+back4-8,1,Gemini 4 Carbon,high,,,,,untested,,,
+back4-8,1,Gemini 4 Neon,high,,,,,untested,,,
+back4-8,1,Claude Opus 5.6,low,,,,,untested,,,
+back4-8,1,Claude Sonnet 5.6,low,,,,,untested,,,
+back4-8,1,GPT-6.3 Astra,low,gpt-blind,63-low-4,e7e1,,correct,1,,8
+back4-8,1,Gemini 4 Carbon,low,,,,,untested,,,
+back4-8,1,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-4-a,e7e1,,correct,1,4096,8
+back4-8,1,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-4-c,e7e1,,correct,1,1536,4
+back4-8,1,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-4-a,e7e1,,correct,1,,8
+back4-8,1,GLM 5.3 Flash,high,claude-code-cli,glm-high-4-a,e7e1,,correct,1,4096,8
+back4-8,1,GLM 5.3 Flash,low,claude-code-cli,glm-low-4-c,e7e1,,correct,1,1536,4
+back4-8,1,GLM 5.3 Flash,off,claude-code-cli,glm-off-4-a,e7e1,,correct,1,,8
+ladder2-1,2,Claude Opus 5.6,high,,,,,untested,,,
+ladder2-1,2,Claude Sonnet 5.6,high,,,,,untested,,,
+ladder2-1,2,GPT-6.3 Astra,high,gpt-blind,63-high-5,a2a8,,correct,1,,8
+ladder2-1,2,GPT-6.2 Astra,high,gpt-blind,62-high-5,a2a8,,correct,1,,8
+ladder2-1,2,Gemini 4 Carbon,high,,,,,untested,,,
+ladder2-1,2,Gemini 4 Neon,high,,,,,untested,,,
+ladder2-1,2,Claude Opus 5.6,low,,,,,untested,,,
+ladder2-1,2,Claude Sonnet 5.6,low,,,,,untested,,,
+ladder2-1,2,GPT-6.3 Astra,low,gpt-blind,63-low-5,a2a8,,correct,1,,8
+ladder2-1,2,Gemini 4 Carbon,low,,,,,untested,,,
+ladder2-1,2,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-3-a,a2a8,,correct,1,4096,8
+ladder2-1,2,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-3-d,a2a8,,correct,1,1536,2
+ladder2-1,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-3-a,h7f7,,incorrect,0,,8
+ladder2-1,2,GLM 5.3 Flash,high,claude-code-cli,glm-high-3-a,h7h8,,incorrect,0,4096,8
+ladder2-1,2,GLM 5.3 Flash,low,claude-code-cli,glm-low-3-b,a2a8,,correct,1,1536,4
+ladder2-1,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-3-a,h7h8,,incorrect,0,,8
+ladder2-2,2,Claude Opus 5.6,high,,,,,untested,,,
+ladder2-2,2,Claude Sonnet 5.6,high,,,,,untested,,,
+ladder2-2,2,GPT-6.3 Astra,high,gpt-blind,63-high-5,b7b1,,correct,1,,8
+ladder2-2,2,GPT-6.2 Astra,high,gpt-blind,62-high-5,b7b1,,correct,1,,8
+ladder2-2,2,Gemini 4 Carbon,high,,,,,untested,,,
+ladder2-2,2,Gemini 4 Neon,high,,,,,untested,,,
+ladder2-2,2,Claude Opus 5.6,low,,,,,untested,,,
+ladder2-2,2,Claude Sonnet 5.6,low,,,,,untested,,,
+ladder2-2,2,GPT-6.3 Astra,low,gpt-blind,63-low-5,b7b1,,correct,1,,8
+ladder2-2,2,Gemini 4 Carbon,low,,,,,untested,,,
+ladder2-2,2,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-3-a,b7b1,,correct,1,4096,8
+ladder2-2,2,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-3-e,b7b1,,correct,1,1536,2
+ladder2-2,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-3-a,h2e2,,incorrect,0,,8
+ladder2-2,2,GLM 5.3 Flash,high,claude-code-cli,glm-high-3-a,b7b1,,correct,1,4096,8
+ladder2-2,2,GLM 5.3 Flash,low,claude-code-cli,glm-low-3-b,b7b1,,correct,1,1536,4
+ladder2-2,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-3-a,h2e2,,incorrect,0,,8
+ladder2-3,2,Claude Opus 5.6,high,,,,,untested,,,
+ladder2-3,2,Claude Sonnet 5.6,high,,,,,untested,,,
+ladder2-3,2,GPT-6.3 Astra,high,gpt-blind,63-high-4,h4h8,,correct,1,,8
+ladder2-3,2,GPT-6.2 Astra,high,gpt-blind,62-high-5,h4h8,,correct,1,,8
+ladder2-3,2,Gemini 4 Carbon,high,,,,,untested,,,
+ladder2-3,2,Gemini 4 Neon,high,,,,,untested,,,
+ladder2-3,2,Claude Opus 5.6,low,,,,,untested,,,
+ladder2-3,2,Claude Sonnet 5.6,low,,,,,untested,,,
+ladder2-3,2,GPT-6.3 Astra,low,gpt-blind,63-low-4,h4h8,,correct,1,,8
+ladder2-3,2,Gemini 4 Carbon,low,,,,,untested,,,
+ladder2-3,2,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-3-a,a7a8,,incorrect,0,4096,8
+ladder2-3,2,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-3-c,h4h8,,correct,1,1536,4
+ladder2-3,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-3-a,a7a8,,incorrect,0,,8
+ladder2-3,2,GLM 5.3 Flash,high,claude-code-cli,glm-high-3-a,h4h8,,correct,1,4096,8
+ladder2-3,2,GLM 5.3 Flash,low,claude-code-cli,glm-low-3-c,h4h8,,correct,1,1536,4
+ladder2-3,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-3-a,h4h8,,correct,1,,8
+ladder2-4,2,Claude Opus 5.6,high,,,,,untested,,,
+ladder2-4,2,Claude Sonnet 5.6,high,,,,,untested,,,
+ladder2-4,2,GPT-6.3 Astra,high,gpt-blind,63-high-5,h5h1,,correct,1,,8
+ladder2-4,2,GPT-6.2 Astra,high,gpt-blind,62-high-5,h5h1,,correct,1,,8
+ladder2-4,2,Gemini 4 Carbon,high,,,,,untested,,,
+ladder2-4,2,Gemini 4 Neon,high,,,,,untested,,,
+ladder2-4,2,Claude Opus 5.6,low,,,,,untested,,,
+ladder2-4,2,Claude Sonnet 5.6,low,,,,,untested,,,
+ladder2-4,2,GPT-6.3 Astra,low,gpt-blind,63-low-5,h5h1,,correct,1,,8
+ladder2-4,2,Gemini 4 Carbon,low,,,,,untested,,,
+ladder2-4,2,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-3-a,h5h1,,correct,1,4096,8
+ladder2-4,2,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-3-c,h5h1,,correct,1,1536,4
+ladder2-4,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-3-a,h5e5,,incorrect,0,,8
+ladder2-4,2,GLM 5.3 Flash,high,claude-code-cli,glm-high-3-a,h5h1,,correct,1,4096,8
+ladder2-4,2,GLM 5.3 Flash,low,claude-code-cli,glm-low-3-c,h5h1,,correct,1,1536,4
+ladder2-4,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-3-a,h5e5,,incorrect,0,,8
+ladder2-5,2,Claude Opus 5.6,high,,,,,untested,,,
+ladder2-5,2,Claude Sonnet 5.6,high,,,,,untested,,,
+ladder2-5,2,GPT-6.3 Astra,high,gpt-blind,63-high-4,f4f8,,correct,1,,8
+ladder2-5,2,GPT-6.2 Astra,high,gpt-blind,62-high-5,f4f8,,correct,1,,8
+ladder2-5,2,Gemini 4 Carbon,high,,,,,untested,,,
+ladder2-5,2,Gemini 4 Neon,high,,,,,untested,,,
+ladder2-5,2,Claude Opus 5.6,low,,,,,untested,,,
+ladder2-5,2,Claude Sonnet 5.6,low,,,,,untested,,,
+ladder2-5,2,GPT-6.3 Astra,low,gpt-blind,63-low-4,f4f8,,correct,1,,8
+ladder2-5,2,Gemini 4 Carbon,low,,,,,untested,,,
+ladder2-5,2,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-4-a,f4f8,,correct,1,4096,8
+ladder2-5,2,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-4-b,f4f8,,correct,1,1536,4
+ladder2-5,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-4-a,d7d8,,incorrect,0,,8
+ladder2-5,2,GLM 5.3 Flash,high,claude-code-cli,glm-high-4-a,f4f8,,correct,1,4096,8
+ladder2-5,2,GLM 5.3 Flash,low,claude-code-cli,glm-low-4-d,f4f8,,correct,1,1536,2
+ladder2-5,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-4-a,d7d8,,incorrect,0,,8
+ladder2-6,2,Claude Opus 5.6,high,,,,,untested,,,
+ladder2-6,2,Claude Sonnet 5.6,high,,,,,untested,,,
+ladder2-6,2,GPT-6.3 Astra,high,gpt-blind,63-high-4,f4f1,,correct,1,,8
+ladder2-6,2,GPT-6.2 Astra,high,gpt-blind,62-high-5,f4f1,,correct,1,,8
+ladder2-6,2,Gemini 4 Carbon,high,,,,,untested,,,
+ladder2-6,2,Gemini 4 Neon,high,,,,,untested,,,
+ladder2-6,2,Claude Opus 5.6,low,,,,,untested,,,
+ladder2-6,2,Claude Sonnet 5.6,low,,,,,untested,,,
+ladder2-6,2,GPT-6.3 Astra,low,gpt-blind,63-low-4,f4f1,,correct,1,,8
+ladder2-6,2,Gemini 4 Carbon,low,,,,,untested,,,
+ladder2-6,2,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-4-a,f4f1,,correct,1,4096,8
+ladder2-6,2,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-4-b,f4f1,,correct,1,1536,4
+ladder2-6,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-4-a,e2e1,,incorrect,0,,8
+ladder2-6,2,GLM 5.3 Flash,high,claude-code-cli,glm-high-4-a,f4f1,,correct,1,4096,8
+ladder2-6,2,GLM 5.3 Flash,low,claude-code-cli,glm-low-4-e,f4f1,,correct,1,1536,2
+ladder2-6,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-4-a,f4f1,,correct,1,,8
+ladder2-7,2,Claude Opus 5.6,high,,,,,untested,,,
+ladder2-7,2,Claude Sonnet 5.6,high,,,,,untested,,,
+ladder2-7,2,GPT-6.3 Astra,high,gpt-blind,63-high-5,c3c8,,correct,1,,8
+ladder2-7,2,GPT-6.2 Astra,high,gpt-blind,62-high-5,c3c8,,correct,1,,8
+ladder2-7,2,Gemini 4 Carbon,high,,,,,untested,,,
+ladder2-7,2,Gemini 4 Neon,high,,,,,untested,,,
+ladder2-7,2,Claude Opus 5.6,low,,,,,untested,,,
+ladder2-7,2,Claude Sonnet 5.6,low,,,,,untested,,,
+ladder2-7,2,GPT-6.3 Astra,low,gpt-blind,63-low-5,c3c8,,correct,1,,8
+ladder2-7,2,Gemini 4 Carbon,low,,,,,untested,,,
+ladder2-7,2,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-4-a,c3c8,,correct,1,4096,8
+ladder2-7,2,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-4-c,c3c8,,correct,1,1536,4
+ladder2-7,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-4-a,c3c8,,correct,1,,8
+ladder2-7,2,GLM 5.3 Flash,high,claude-code-cli,glm-high-4-a,c3c8,,correct,1,4096,8
+ladder2-7,2,GLM 5.3 Flash,low,claude-code-cli,glm-low-4-c,c3c8,,correct,1,1536,4
+ladder2-7,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-4-a,c3c8,,correct,1,,8
+ladder2-8,2,Claude Opus 5.6,high,,,,,untested,,,
+ladder2-8,2,Claude Sonnet 5.6,high,,,,,untested,,,
+ladder2-8,2,GPT-6.3 Astra,high,gpt-blind,63-high-4,d5d1,,correct,1,,8
+ladder2-8,2,GPT-6.2 Astra,high,gpt-blind,62-high-5,d5d1,,correct,1,,8
+ladder2-8,2,Gemini 4 Carbon,high,,,,,untested,,,
+ladder2-8,2,Gemini 4 Neon,high,,,,,untested,,,
+ladder2-8,2,Claude Opus 5.6,low,,,,,untested,,,
+ladder2-8,2,Claude Sonnet 5.6,low,,,,,untested,,,
+ladder2-8,2,GPT-6.3 Astra,low,gpt-blind,63-low-4,d5d1,,correct,1,,8
+ladder2-8,2,Gemini 4 Carbon,low,,,,,untested,,,
+ladder2-8,2,DeepSeek V4.1 Flash,high,claude-code-cli,ds-high-4-a,d5d1,,correct,1,4096,8
+ladder2-8,2,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-4-c,d5d1,,correct,1,1536,4
+ladder2-8,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-4-a,b2b1,,incorrect,0,,8
+ladder2-8,2,GLM 5.3 Flash,high,claude-code-cli,glm-high-4-a,d5d1,,correct,1,4096,8
+ladder2-8,2,GLM 5.3 Flash,low,claude-code-cli,glm-low-4-c,d5d1,,correct,1,1536,4
+ladder2-8,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-4-a,d5d1,,correct,1,,8
+90vW2,2,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,h1h3,,correct,1,,1
+90vW2,2,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,h1h3,,correct,1,,1
+90vW2,2,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,h1h3,,correct,1,,1
+90vW2,2,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,h1h3,,correct,1,,1
+90vW2,2,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,h1h3,,correct,1,,1
+90vW2,2,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,h1h3,,correct,1,,1
+90vW2,2,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,h1h3,,correct,1,,1
+90vW2,2,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,h1h3,,correct,1,,1
+90vW2,2,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,h1h3,,correct,1,,1
+90vW2,2,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,h1h3,,correct,1,,1
+90vW2,2,DeepSeek V4.1 Flash,high,claude-code-cli,mate-ds-high-0-a,h1h3,,correct,1,11520,1
+90vW2,2,DeepSeek V4.1 Flash,low,claude-code-cli,mate-ds-low-0-a,h1h3,,correct,1,7424,1
+90vW2,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-9-a,h1h3,,correct,1,,8
+90vW2,2,GLM 5.3 Flash,high,claude-code-cli,mate-glm-high-0-a,h1h3,,correct,1,11520,1
+90vW2,2,GLM 5.3 Flash,low,claude-code-cli,glm-low-9-d,h1h3,,correct,1,1536,1
+90vW2,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-9-a,h1h2,,incorrect,0,,8
+UAyvA,2,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,g4g8,,correct,1,,1
+UAyvA,2,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,g4g8,,correct,1,,1
+UAyvA,2,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,g4g8,,correct,1,,1
+UAyvA,2,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,g4g8,,correct,1,,1
+UAyvA,2,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,g4g8,,correct,1,,1
+UAyvA,2,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,g4g8,,correct,1,,1
+UAyvA,2,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,g4g8,,correct,1,,1
+UAyvA,2,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,g4g8,,correct,1,,1
+UAyvA,2,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,g4g8,,correct,1,,1
+UAyvA,2,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,g4g8,,correct,1,,1
+UAyvA,2,DeepSeek V4.1 Flash,high,claude-code-cli,mate-ds-high-1-a,g4g8,,correct,1,11520,1
+UAyvA,2,DeepSeek V4.1 Flash,low,claude-code-cli,mate-ds-low-1-a,g4g8,,correct,1,7424,1
+UAyvA,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-9-a,g4g8,,correct,1,,8
+UAyvA,2,GLM 5.3 Flash,high,claude-code-cli,mate-glm-high-1-a,g4g8,,correct,1,11520,1
+UAyvA,2,GLM 5.3 Flash,low,claude-code-cli,mate-glm-low-1-a,g4g8,,correct,1,7424,1
+UAyvA,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-9-a,h7h8q,,incorrect,0,,8
+gCDgx,2,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,c2f2,,correct,1,,1
+gCDgx,2,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,c2f2,,correct,1,,1
+gCDgx,2,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,c2f2,,correct,1,,1
+gCDgx,2,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,c2f2,,correct,1,,1
+gCDgx,2,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,c2f2,,correct,1,,1
+gCDgx,2,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,c2f2,,correct,1,,1
+gCDgx,2,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,c2f2,,correct,1,,1
+gCDgx,2,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,c2f2,,correct,1,,1
+gCDgx,2,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,c2f2,,correct,1,,1
+gCDgx,2,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,c2f2,,correct,1,,1
+gCDgx,2,DeepSeek V4.1 Flash,high,claude-code-cli,mate-ds-high-2-a,c2f2,,correct,1,11520,1
+gCDgx,2,DeepSeek V4.1 Flash,low,claude-code-cli,ds-low-9-f,c2f2,,correct,1,1536,1
+gCDgx,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-9-a,c2c1,,incorrect,0,,8
+gCDgx,2,GLM 5.3 Flash,high,claude-code-cli,mate-glm-high-2-a,c2f2,,correct,1,11520,1
+gCDgx,2,GLM 5.3 Flash,low,claude-code-cli,glm-low-9-f,c2f2,,correct,1,1536,1
+gCDgx,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-9-a,c2c1,,incorrect,0,,8
+gLyga,2,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,f2g3,,correct,1,,1
+gLyga,2,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,f2g3,,correct,1,,1
+gLyga,2,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,f2g3,,correct,1,,1
+gLyga,2,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,f2g3,,correct,1,,1
+gLyga,2,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,f2g3,,correct,1,,1
+gLyga,2,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,f2g3,,correct,1,,1
+gLyga,2,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,f2g3,,correct,1,,1
+gLyga,2,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,f2g3,,correct,1,,1
+gLyga,2,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,f2g3,,correct,1,,1
+gLyga,2,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,f2g3,,correct,1,,1
+gLyga,2,DeepSeek V4.1 Flash,high,claude-code-cli,mate-ds-high-3-a,f2g3,,correct,1,11520,1
+gLyga,2,DeepSeek V4.1 Flash,low,claude-code-cli,mate-ds-low-3-a,f2g3,,correct,1,7424,1
+gLyga,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-9-a,d1d8,,incorrect,0,,8
+gLyga,2,GLM 5.3 Flash,high,claude-code-cli,mate-glm-high-3-a,f2g3,,correct,1,11520,1
+gLyga,2,GLM 5.3 Flash,low,claude-code-cli,mate-glm-low-3-a,f2g3,,correct,1,7424,1
+gLyga,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-9-a,c3d5,,incorrect,0,,8
+kSGWg,2,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,g3g7,,correct,1,,1
+kSGWg,2,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,g3g7,,correct,1,,1
+kSGWg,2,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,g3g7,,correct,1,,1
+kSGWg,2,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,g3g7,,correct,1,,1
+kSGWg,2,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,g3g7,,correct,1,,1
+kSGWg,2,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,g3g7,,correct,1,,1
+kSGWg,2,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,g3g7,,correct,1,,1
+kSGWg,2,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,g3g7,,correct,1,,1
+kSGWg,2,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,g3g7,,correct,1,,1
+kSGWg,2,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,g3g7,,correct,1,,1
+kSGWg,2,DeepSeek V4.1 Flash,high,claude-code-cli,mate-ds-high-4-a,g3g7,,correct,1,5376,1
+kSGWg,2,DeepSeek V4.1 Flash,low,claude-code-cli,mate-ds-low-4-a,g3g7,,correct,1,3328,1
+kSGWg,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-9-a,g3g7,,correct,1,,8
+kSGWg,2,GLM 5.3 Flash,high,claude-code-cli,mate-glm-high-4-a,g3g7,,correct,1,5376,1
+kSGWg,2,GLM 5.3 Flash,low,claude-code-cli,mate-glm-low-4-a,g3g7,,correct,1,3328,1
+kSGWg,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-9-a,e6f8,,incorrect,0,,8
+WMlHx,2,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,c7d8,,correct,1,,1
+WMlHx,2,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,c7d8,,correct,1,,1
+WMlHx,2,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,c7d8,,correct,1,,1
+WMlHx,2,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,c7d8,,correct,1,,1
+WMlHx,2,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,c7d8,,correct,1,,1
+WMlHx,2,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,c7d8,,correct,1,,1
+WMlHx,2,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,c7d8,,correct,1,,1
+WMlHx,2,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,c7d8,,correct,1,,1
+WMlHx,2,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,c7d8,,correct,1,,1
+WMlHx,2,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,c7d8,,correct,1,,1
+WMlHx,2,DeepSeek V4.1 Flash,high,claude-code-cli,mate-ds-high-5-a,c7d8,,correct,1,5376,1
+WMlHx,2,DeepSeek V4.1 Flash,low,claude-code-cli,mate-ds-low-5-a,c7d8,,correct,1,3328,1
+WMlHx,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-9-a,c7c8,,incorrect,0,,8
+WMlHx,2,GLM 5.3 Flash,high,claude-code-cli,mate-glm-high-5-a,c7d8,,correct,1,5376,1
+WMlHx,2,GLM 5.3 Flash,low,claude-code-cli,mate-glm-low-5-a,c7d8,,correct,1,3328,1
+WMlHx,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-9-a,c7d7,,incorrect,0,,8
+90esT,2,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,c6d8,,correct,1,,1
+90esT,2,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,c6d8,,correct,1,,1
+90esT,2,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,c6d8,,correct,1,,1
+90esT,2,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,c6d8,,correct,1,,1
+90esT,2,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,c6d8,,correct,1,,1
+90esT,2,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,c6d8,,correct,1,,1
+90esT,2,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,c6d8,,correct,1,,1
+90esT,2,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,c6d8,,correct,1,,1
+90esT,2,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,c6d8,,correct,1,,1
+90esT,2,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,c6d8,,correct,1,,1
+90esT,2,DeepSeek V4.1 Flash,high,claude-code-cli,mate-ds-high-6-a,c6d8,,correct,1,5376,1
+90esT,2,DeepSeek V4.1 Flash,low,claude-code-cli,mate-ds-low-6-a,c6d8,,correct,1,3328,1
+90esT,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-9-a,d1d8,,incorrect,0,,8
+90esT,2,GLM 5.3 Flash,high,claude-code-cli,mate-glm-high-6-a,c6d8,,correct,1,5376,1
+90esT,2,GLM 5.3 Flash,low,claude-code-cli,mate-glm-low-6-a,c6d8,,correct,1,3328,1
+90esT,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-9-a,d1d8,,incorrect,0,,8
+c7nym,2,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,e5d7,,correct,1,,1
+c7nym,2,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,e5d7,,correct,1,,1
+c7nym,2,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,e5d7,,correct,1,,1
+c7nym,2,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,e5d7,,correct,1,,1
+c7nym,2,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,e5d7,,correct,1,,1
+c7nym,2,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,e5d7,,correct,1,,1
+c7nym,2,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,e5d7,,correct,1,,1
+c7nym,2,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,e5d7,,correct,1,,1
+c7nym,2,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,e5d7,,correct,1,,1
+c7nym,2,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,e5d7,,correct,1,,1
+c7nym,2,DeepSeek V4.1 Flash,high,claude-code-cli,mate-ds-high-7-a,e5d7,,correct,1,5376,1
+c7nym,2,DeepSeek V4.1 Flash,low,claude-code-cli,mate-ds-low-7-b,e5d7,,correct,1,7424,1
+c7nym,2,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-9-a,e5f7,,incorrect,0,,8
+c7nym,2,GLM 5.3 Flash,high,claude-code-cli,mate-glm-high-7-a,e5d7,,correct,1,5376,1
+c7nym,2,GLM 5.3 Flash,low,claude-code-cli,mate-glm-low-7-a,e5d7,,correct,1,3328,1
+c7nym,2,GLM 5.3 Flash,off,claude-code-cli,glm-off-9-a,e5f7,,incorrect,0,,8
+3NJLr,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,h6g6,h2h7,correct,1,,1
+3NJLr,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,h6g6,h2h7,correct,1,,1
+3NJLr,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,h6h8,,incorrect,0,,1
+3NJLr,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,h6g6,h2h7,correct,1,,1
+3NJLr,3,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,h6g6,h2h7,correct,1,,1
+3NJLr,3,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,h6g6,h2h7,correct,1,,1
+3NJLr,3,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,h6g6,h2h7,correct,1,,1
+3NJLr,3,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,h6h8,,incorrect,0,,1
+3NJLr,3,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,h6h8,,incorrect,0,,1
+3NJLr,3,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,h6g6,h2h8,incorrect,0,,1
+3NJLr,3,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-0-a,,,truncated,,11520,2
+3NJLr,3,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-0-a,,,truncated,,7424,2
+3NJLr,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-5-b,h6h8,,incorrect,0,,6
+3NJLr,3,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-0-a,,,truncated,,11520,2
+3NJLr,3,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-0-a,,,truncated,,7424,2
+3NJLr,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-5-a,h6h8,,incorrect,0,,6
+V0Iw7,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,b4b2,d8d7,correct,1,,1
+V0Iw7,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,b4b2,c8b8,incorrect,0,,1
+V0Iw7,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,b4b2,d8d7,correct,1,,1
+V0Iw7,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,b4b2,c8b8,incorrect,0,,1
+V0Iw7,3,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,b4b2,d8d7,correct,1,,1
+V0Iw7,3,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,b4b2,d8d7,correct,1,,1
+V0Iw7,3,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,b4b2,d8d7,correct,1,,1
+V0Iw7,3,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,d8e8,,incorrect,0,,1
+V0Iw7,3,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,b4b2,d8d7,correct,1,,1
+V0Iw7,3,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,b4b2,c8b8,incorrect,0,,1
+V0Iw7,3,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-2-a,,,truncated,,11520,2
+V0Iw7,3,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-2-a,,,truncated,,7424,2
+V0Iw7,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-5-b,e4b4,,incorrect,0,,6
+V0Iw7,3,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-2-a,,,truncated,,11520,2
+V0Iw7,3,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-2-a,,,truncated,,7424,2
+V0Iw7,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-5-a,d8d1,,incorrect,0,,6
+ZxSAC,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,h5g4,g4g7,correct,1,,1
+ZxSAC,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,h5f5,,incorrect,0,,1
+ZxSAC,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,h5g4,g4g7,correct,1,,1
+ZxSAC,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,h5g4,g4g7,correct,1,,1
+ZxSAC,3,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,h5g4,g4g7,correct,1,,1
+ZxSAC,3,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,h5g4,g4g7,correct,1,,1
+ZxSAC,3,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,h5g4,g4g7,correct,1,,1
+ZxSAC,3,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,h5f5,,incorrect,0,,1
+ZxSAC,3,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,h5f5,,incorrect,0,,1
+ZxSAC,3,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,f1b5,,incorrect,0,,1
+ZxSAC,3,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-2-a,,,truncated,,11520,2
+ZxSAC,3,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-2-a,,,truncated,,7424,2
+ZxSAC,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-5-b,d4e6,,incorrect,0,,6
+ZxSAC,3,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-2-a,,,truncated,,11520,2
+ZxSAC,3,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-2-a,,,truncated,,7424,2
+ZxSAC,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-5-a,d4f5,,incorrect,0,,6
+9A10G,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,e4d5,g6f5,correct,1,,1
+9A10G,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,e4d5,e3e7,incorrect,0,,1
+9A10G,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,e4d5,g6f5,correct,1,,1
+9A10G,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,e4d5,g6f5,correct,1,,1
+9A10G,3,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,e4d5,g6f5,correct,1,,1
+9A10G,3,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,e4d5,g6f5,correct,1,,1
+9A10G,3,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,e4d5,g6f5,correct,1,,1
+9A10G,3,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,e4d5,e3f3,incorrect,0,,1
+9A10G,3,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,e4d5,e3f3,incorrect,0,,1
+9A10G,3,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,e4d5,e3e7,incorrect,0,,1
+9A10G,3,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-4-a,,,truncated,,11520,2
+9A10G,3,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-4-a,,,truncated,,7424,2
+9A10G,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-5-b,e4h7,,incorrect,0,,6
+9A10G,3,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-4-a,,,truncated,,11520,2
+9A10G,3,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-4-a,,,truncated,,7424,2
+9A10G,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-5-a,e3e7,,incorrect,0,,6
+f7NfX,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,e6c6,e2a2,correct,1,,1
+f7NfX,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,e2e4,,incorrect,0,,1
+f7NfX,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,e6c6,e2a2,correct,1,,1
+f7NfX,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,e6c6,e2a2,correct,1,,1
+f7NfX,3,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,e6c6,e2a2,correct,1,,1
+f7NfX,3,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,,,truncated,,,1
+f7NfX,3,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,e6c6,e2a2,correct,1,,1
+f7NfX,3,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,e2e4,,incorrect,0,,1
+f7NfX,3,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,e6c6,e2a2,correct,1,,1
+f7NfX,3,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,e2a2,,incorrect,0,,1
+f7NfX,3,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-4-a,,,truncated,,11520,2
+f7NfX,3,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-4-a,,,truncated,,7424,2
+f7NfX,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-5-b,e6b3,,incorrect,0,,6
+f7NfX,3,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-4-a,,,truncated,,11520,2
+f7NfX,3,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-4-a,,,truncated,,7424,2
+f7NfX,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-5-a,e2e3,,incorrect,0,,6
+7oICo,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,d3e5,,incorrect,0,,1
+7oICo,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,e4g5,d3e5,correct,1,,1
+7oICo,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,e4g5,d3e5,correct,1,,1
+7oICo,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,e4g5,d3e5,correct,1,,1
+7oICo,3,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,e4g5,d3e5,correct,1,,1
+7oICo,3,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,e4g5,d3e5,correct,1,,1
+7oICo,3,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,d3e5,,incorrect,0,,1
+7oICo,3,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,b3c2,,incorrect,0,,1
+7oICo,3,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,e4g5,d3e5,correct,1,,1
+7oICo,3,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,d3e5,,incorrect,0,,1
+7oICo,3,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-8-a,,,truncated,,11520,2
+7oICo,3,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-8-a,,,truncated,,7424,2
+7oICo,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-6-c,h5g5,,incorrect,0,,6
+7oICo,3,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-8-a,,,truncated,,11520,2
+7oICo,3,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-8-a,,,truncated,,7424,2
+7oICo,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-6-c,h5g5,,incorrect,0,,6
+avNWk,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,c8e8,,incorrect,0,,1
+avNWk,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,g6h4,d6h2,incorrect,0,,1
+avNWk,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,g6h4,d6g3,correct,1,,1
+avNWk,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,g6h4,d6g3,correct,1,,1
+avNWk,3,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,g6h4,d6g3,correct,1,,1
+avNWk,3,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,g6h4,d6g3,correct,1,,1
+avNWk,3,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,d8e8,,incorrect,0,,1
+avNWk,3,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,d6c5,,incorrect,0,,1
+avNWk,3,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,g6h4,d6g3,correct,1,,1
+avNWk,3,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,g6h4,d6g3,correct,1,,1
+avNWk,3,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-10-a,,,truncated,,11520,2
+avNWk,3,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-10-a,,,truncated,,7424,2
+avNWk,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-6-c,f6g4,,incorrect,0,,6
+avNWk,3,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-10-a,,,truncated,,11520,2
+avNWk,3,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-10-a,,,truncated,,7424,2
+avNWk,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-6-c,f6g4,,incorrect,0,,6
+bbc6W,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,,,unparsed,,,1
+bbc6W,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,e3e6,,incorrect,0,,1
+bbc6W,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,e3h6,g6h7,correct,1,,1
+bbc6W,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,e3h6,g6h7,correct,1,,1
+bbc6W,3,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,e3h6,h6h7,incorrect,0,,1
+bbc6W,3,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,e3h6,g6h7,correct,1,,1
+bbc6W,3,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,d2f4,,incorrect,0,,1
+bbc6W,3,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,d2f4,,incorrect,0,,1
+bbc6W,3,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,h7g7,,incorrect,0,,1
+bbc6W,3,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,e3h6,h6h7,incorrect,0,,1
+bbc6W,3,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-10-a,,,truncated,,11520,2
+bbc6W,3,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-10-a,,,truncated,,7424,2
+bbc6W,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-6-c,h7g7,,incorrect,0,,6
+bbc6W,3,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-10-a,,,truncated,,11520,2
+bbc6W,3,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-10-a,,,truncated,,7424,2
+bbc6W,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-6-c,g6g7,,incorrect,0,,6
+xA6Db,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,b5c5,d4f3,correct,1,,1
+xA6Db,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,b5c5,e2f3,incorrect,0,,1
+xA6Db,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,b5c5,d4f3,correct,1,,1
+xA6Db,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,b5c5,d4f3,correct,1,,1
+xA6Db,3,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,b5c5,d4f3,correct,1,,1
+xA6Db,3,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,b5c5,d4f3,correct,1,,1
+xA6Db,3,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,b5c5,d4f3,correct,1,,1
+xA6Db,3,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,b5c5,e2f3,incorrect,0,,1
+xA6Db,3,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,b5c5,e2f3,incorrect,0,,1
+xA6Db,3,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,b5c5,e2f3,incorrect,0,,1
+xA6Db,3,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-5-a,,,truncated,,11520,2
+xA6Db,3,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-5-a,,,truncated,,7424,2
+xA6Db,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-7-c,d4e6,,incorrect,0,,5
+xA6Db,3,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-5-a,b5c5,,truncated,,11520,2
+xA6Db,3,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-5-a,,,truncated,,7424,2
+xA6Db,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-7-c,e2h5,,incorrect,0,,5
+C8Sed,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,c8e6,g7f6,correct,1,,1
+C8Sed,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,c8e6,c2g6,incorrect,0,,1
+C8Sed,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,c8e6,g7f6,correct,1,,1
+C8Sed,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,c8e6,g7f6,correct,1,,1
+C8Sed,3,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,c8e6,g7f6,correct,1,,1
+C8Sed,3,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,c8e6,g7f6,correct,1,,1
+C8Sed,3,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,c8e6,g7f6,correct,1,,1
+C8Sed,3,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,c8e6,c2g6,incorrect,0,,1
+C8Sed,3,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,c8e6,a1c1,incorrect,0,,1
+C8Sed,3,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,c8e6,a1c1,incorrect,0,,1
+C8Sed,3,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-5-a,,,truncated,,11520,2
+C8Sed,3,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-5-a,,,truncated,,7424,2
+C8Sed,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-8-a,g7f6,,incorrect,0,,4
+C8Sed,3,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-5-a,c8e6,,truncated,,11520,2
+C8Sed,3,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-5-a,,,truncated,,7424,2
+C8Sed,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-8-c,g7e5,,incorrect,0,,4
+WMVtZ,3,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,b8b7,c7c6,correct,1,,1
+WMVtZ,3,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,b8b7,d7c6,incorrect,0,,1
+WMVtZ,3,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,b8b7,c7c6,correct,1,,1
+WMVtZ,3,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,b8b7,c7c6,correct,1,,1
+WMVtZ,3,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,b8b7,c7c6,correct,1,,1
+WMVtZ,3,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,b8b7,c7c6,correct,1,,1
+WMVtZ,3,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,b8b7,c7c6,correct,1,,1
+WMVtZ,3,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,b8b7,d7c6,incorrect,0,,1
+WMVtZ,3,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,b8b7,g8d5,incorrect,0,,1
+WMVtZ,3,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,b8a7,,incorrect,0,,1
+WMVtZ,3,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-7-a,,,truncated,,11520,2
+WMVtZ,3,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-7-a,,,truncated,,7424,2
+WMVtZ,3,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-8-a,g4h2,,incorrect,0,,4
+WMVtZ,3,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-7-a,,,truncated,,11520,2
+WMVtZ,3,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-7-a,,,truncated,,7424,2
+WMVtZ,3,GLM 5.3 Flash,off,claude-code-cli,glm-off-8-c,h3g2,,incorrect,0,,4
+SBbGt,4,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,c2c3,a1a3,correct,1,,1
+SBbGt,4,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,c2c3,a1a3,correct,1,,1
+SBbGt,4,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,b5b6,,incorrect,0,,1
+SBbGt,4,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,c2c3,d3c3,incorrect,0,,1
+SBbGt,4,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,c2c3,a1a3,correct,1,,1
+SBbGt,4,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,a1a3,,incorrect,0,,1
+SBbGt,4,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,c2c3,a1a3,correct,1,,1
+SBbGt,4,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,d4e6,,incorrect,0,,1
+SBbGt,4,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,c2c3,a1a3,correct,1,,1
+SBbGt,4,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,c2c3,a1a3,correct,1,,1
+SBbGt,4,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-0-a,,,truncated,,11520,2
+SBbGt,4,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-0-a,,,truncated,,7424,2
+SBbGt,4,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-5-b,d3c3,,incorrect,0,,6
+SBbGt,4,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-0-a,,,truncated,,11520,2
+SBbGt,4,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-0-a,,,truncated,,7424,2
+SBbGt,4,GLM 5.3 Flash,off,claude-code-cli,glm-off-5-a,d3g6,,incorrect,0,,6
+Hsw4O,4,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,g3b8,b8g3,correct,1,,1
+Hsw4O,4,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,h6g7,,incorrect,0,,1
+Hsw4O,4,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,g3b8,b8g3,correct,1,,1
+Hsw4O,4,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,g3b8,f3g3,incorrect,0,,1
+Hsw4O,4,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,g3b8,b8g3,correct,1,,1
+Hsw4O,4,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,g3b8,b8g3,correct,1,,1
+Hsw4O,4,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,g3b8,b8g3,correct,1,,1
+Hsw4O,4,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,e1e4,,incorrect,0,,1
+Hsw4O,4,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,g3b8,f3g3,incorrect,0,,1
+Hsw4O,4,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,g3b8,f3g3,incorrect,0,,1
+Hsw4O,4,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-6-a,,,truncated,,11520,2
+Hsw4O,4,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-6-a,,,truncated,,7424,2
+Hsw4O,4,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-6-c,g3g6,,incorrect,0,,6
+Hsw4O,4,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-6-a,,,truncated,,11520,2
+Hsw4O,4,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-6-a,,,truncated,,7424,2
+Hsw4O,4,GLM 5.3 Flash,off,claude-code-cli,glm-off-6-c,f3f6,,incorrect,0,,6
+tiimh,4,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,d2e3,e3c5,correct,1,,1
+tiimh,4,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,d2e3,c7d7,incorrect,0,,1
+tiimh,4,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,d2e3,c7c5,incorrect,0,,1
+tiimh,4,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,d2e3,e3c5,correct,1,,1
+tiimh,4,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,d2e3,e3c5,correct,1,,1
+tiimh,4,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,d2e3,e3c5,correct,1,,1
+tiimh,4,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,g3g2,,incorrect,0,,1
+tiimh,4,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,d2e3,c7d7,incorrect,0,,1
+tiimh,4,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,d2e3,c7c5,incorrect,0,,1
+tiimh,4,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,d2e3,c7d7,incorrect,0,,1
+tiimh,4,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-6-a,,,truncated,,11520,2
+tiimh,4,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-6-a,,,truncated,,7424,2
+tiimh,4,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-6-c,c7c5,,incorrect,0,,6
+tiimh,4,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-6-a,,,truncated,,11520,2
+tiimh,4,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-6-a,,,truncated,,7424,2
+tiimh,4,GLM 5.3 Flash,off,claude-code-cli,glm-off-6-c,d2b4,,incorrect,0,,6
+7Ca0q,4,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,,,unparsed,,,1
+7Ca0q,4,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,e5f5,,incorrect,0,,1
+7Ca0q,4,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,e5g5,,incorrect,0,,1
+7Ca0q,4,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,e5g5,,incorrect,0,,1
+7Ca0q,4,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,f3g2,e5g5,correct,1,,1
+7Ca0q,4,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,,,truncated,,,1
+7Ca0q,4,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,e5g5,,incorrect,0,,1
+7Ca0q,4,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,e5f5,,incorrect,0,,1
+7Ca0q,4,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,f3g2,e5g5,correct,1,,1
+7Ca0q,4,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,f3g2,e5g5,correct,1,,1
+7Ca0q,4,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-8-a,,,truncated,,11520,2
+7Ca0q,4,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-8-a,,,truncated,,7424,2
+7Ca0q,4,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-6-c,f3c3,,incorrect,0,,6
+7Ca0q,4,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-8-a,,,truncated,,11520,2
+7Ca0q,4,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-8-a,,,truncated,,7424,2
+7Ca0q,4,GLM 5.3 Flash,off,claude-code-cli,glm-off-6-c,f3h2,,incorrect,0,,6
+J8LXs,4,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,e3h6,h6h5,correct,1,,1
+J8LXs,4,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,e3h6,g4g5,incorrect,0,,1
+J8LXs,4,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,e3h6,h6h5,correct,1,,1
+J8LXs,4,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,e3h6,h6h5,correct,1,,1
+J8LXs,4,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,e3h6,h6h5,correct,1,,1
+J8LXs,4,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,e3h6,h6h5,correct,1,,1
+J8LXs,4,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,e3g5,,incorrect,0,,1
+J8LXs,4,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,e3h6,d2g5,incorrect,0,,1
+J8LXs,4,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,g4g6,,incorrect,0,,1
+J8LXs,4,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,e3h6,h6h5,correct,1,,1
+J8LXs,4,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-1-a,,,truncated,,11520,2
+J8LXs,4,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-1-a,,,truncated,,7424,2
+J8LXs,4,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-7-c,d5e6,,incorrect,0,,5
+J8LXs,4,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-1-a,,,truncated,,11520,2
+J8LXs,4,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-1-a,,,truncated,,7424,2
+J8LXs,4,GLM 5.3 Flash,off,claude-code-cli,glm-off-7-c,g4g6,,incorrect,0,,5
+nhMPv,4,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,d4b2,a8g2,correct,1,,1
+nhMPv,4,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,a8g2,,incorrect,0,,1
+nhMPv,4,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,a8g2,,incorrect,0,,1
+nhMPv,4,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,d4b2,a8g2,correct,1,,1
+nhMPv,4,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,d4b2,a8g2,correct,1,,1
+nhMPv,4,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,d4b2,a8g2,correct,1,,1
+nhMPv,4,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,,,unparsed,,,1
+nhMPv,4,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,a8a4,,incorrect,0,,1
+nhMPv,4,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,a8g2,,incorrect,0,,1
+nhMPv,4,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,a8h1,,incorrect,0,,1
+nhMPv,4,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-1-a,,,truncated,,11520,2
+nhMPv,4,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-1-a,,,truncated,,7424,2
+nhMPv,4,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-7-c,d4g1,,incorrect,0,,5
+nhMPv,4,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-1-a,,,truncated,,11520,2
+nhMPv,4,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-1-a,,,truncated,,7424,2
+nhMPv,4,GLM 5.3 Flash,off,claude-code-cli,glm-off-7-c,d4b2,a8a2,incorrect,0,,5
+rFXdD,4,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,f3d4,,incorrect,0,,1
+rFXdD,4,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,f2f4,,incorrect,0,,1
+rFXdD,4,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,f3e5,,incorrect,0,,1
+rFXdD,4,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,f3e5,,incorrect,0,,1
+rFXdD,4,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,d1d4,g2f3,correct,1,,1
+rFXdD,4,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,d1d4,g2f3,correct,1,,1
+rFXdD,4,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,d1d4,g2f3,correct,1,,1
+rFXdD,4,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,f3e5,,incorrect,0,,1
+rFXdD,4,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,f3e5,,incorrect,0,,1
+rFXdD,4,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,f3e5,,incorrect,0,,1
+rFXdD,4,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-3-a,,,truncated,,11520,2
+rFXdD,4,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-3-a,,,truncated,,7424,2
+rFXdD,4,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-7-c,d5d6,,incorrect,0,,5
+rFXdD,4,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-3-a,,,truncated,,11520,2
+rFXdD,4,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-3-a,d5d6,,incorrect,0,7424,2
+rFXdD,4,GLM 5.3 Flash,off,claude-code-cli,glm-off-7-c,d1d2,,incorrect,0,,5
+4GWC9,4,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,h6f5,f5h4,correct,1,,1
+4GWC9,4,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,h4e1,,incorrect,0,,1
+4GWC9,4,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,h4e1,,incorrect,0,,1
+4GWC9,4,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,h6f5,f5h4,correct,1,,1
+4GWC9,4,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,h6f5,f5h4,correct,1,,1
+4GWC9,4,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,h6f5,f5h4,correct,1,,1
+4GWC9,4,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,h6f5,f5h4,correct,1,,1
+4GWC9,4,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,h4e1,,incorrect,0,,1
+4GWC9,4,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,h4e1,,incorrect,0,,1
+4GWC9,4,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,h4e1,,incorrect,0,,1
+4GWC9,4,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-3-a,,,truncated,,11520,2
+4GWC9,4,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-3-a,,,truncated,,7424,2
+4GWC9,4,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-7-c,h4g3,,incorrect,0,,5
+4GWC9,4,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-3-a,,,truncated,,11520,2
+4GWC9,4,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-3-a,g6f5,,incorrect,0,7424,2
+4GWC9,4,GLM 5.3 Flash,off,claude-code-cli,glm-off-7-c,h4h3,,incorrect,0,,5
+t60P9,4,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,g5f5,a1d1,incorrect,0,,1
+t60P9,4,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,g5f5,a1d1,incorrect,0,,1
+t60P9,4,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,g5f5,e5e6,correct,1,,1
+t60P9,4,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,g5f5,e5e6,correct,1,,1
+t60P9,4,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,g5f5,f5c8,incorrect,0,,1
+t60P9,4,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,g5f5,,truncated,,,1
+t60P9,4,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,g5f5,a1d1,incorrect,0,,1
+t60P9,4,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,g5f5,a1d1,incorrect,0,,1
+t60P9,4,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,g5f5,a1d1,incorrect,0,,1
+t60P9,4,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,g5f5,f5c8,incorrect,0,,1
+t60P9,4,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-7-a,,,truncated,,11520,2
+t60P9,4,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-7-a,,,truncated,,7424,2
+t60P9,4,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-8-a,g5f6,,incorrect,0,,4
+t60P9,4,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-7-a,,,truncated,,11520,2
+t60P9,4,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-7-a,,,truncated,,7424,2
+t60P9,4,GLM 5.3 Flash,off,claude-code-cli,glm-off-8-c,g5g7,,incorrect,0,,4
+WVOVa,4,Claude Opus 5.6,high,chessbench-v2,2026-12-21T23-39-41-268Z-7290c6f1,d6f4,b8d7,correct,1,,1
+WVOVa,4,Claude Sonnet 5.6,high,chessbench-v2,2026-12-21T22-33-25-586Z-923cfe6f,d6f4,c7c6,incorrect,0,,1
+WVOVa,4,GPT-6.3 Astra,high,chessbench-v2,2026-12-11T22-13-00-540Z-252c2843,d6f4,h3f3,incorrect,0,,1
+WVOVa,4,GPT-6.2 Astra,high,chessbench-v2,2026-11-17T18-39-52-832Z-e5b8bcf0,d6f4,h3f3,incorrect,0,,1
+WVOVa,4,Gemini 4 Carbon,high,chessbench-v2,2026-11-13T03-31-26-004Z-ca1bf01c,d6f4,b8d7,correct,1,,1
+WVOVa,4,Gemini 4 Neon,high,chessbench-v2,2026-12-14T19-18-03-408Z-7dd0447f,d6f4,b8d7,correct,1,,1
+WVOVa,4,Claude Opus 5.6,low,chessbench-v2,2026-12-21T22-45-03-108Z-4ec7638e,d6f4,b8d7,correct,1,,1
+WVOVa,4,Claude Sonnet 5.6,low,chessbench-v2,2026-12-21T21-40-03-622Z-ead316ba,d6f4,b8d7,correct,1,,1
+WVOVa,4,GPT-6.3 Astra,low,chessbench-v2,2026-12-11T19-13-21-262Z-8b8ffad2,d6f4,h3f3,incorrect,0,,1
+WVOVa,4,Gemini 4 Carbon,low,chessbench-v2,2026-11-13T01-54-48-204Z-83f3b751,d6f4,h3d7,incorrect,0,,1
+WVOVa,4,DeepSeek V4.1 Flash,high,claude-code-cli,retest-ds-high-9-a,d6f4,,truncated,,11520,1
+WVOVa,4,DeepSeek V4.1 Flash,low,claude-code-cli,retest-ds-low-9-a,,,truncated,,7424,1
+WVOVa,4,DeepSeek V4.1 Flash,off,claude-code-cli,ds-off-8-a,d6b4,,incorrect,0,,4
+WVOVa,4,GLM 5.3 Flash,high,claude-code-cli,retest-glm-high-9-a,d6f4,,truncated,,11520,1
+WVOVa,4,GLM 5.3 Flash,low,claude-code-cli,retest-glm-low-9-a,,,truncated,,7424,1
+WVOVa,4,GLM 5.3 Flash,off,claude-code-cli,glm-off-8-c,h3h2,,incorrect,0,,4

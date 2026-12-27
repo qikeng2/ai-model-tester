@@ -1,0 +1,107 @@
+"""Verify the published chess tables offline with Python 3.10 or newer."""
+
+import csv
+from collections import Counter
+from pathlib import Path
+
+
+def rows(name):
+    with Path(__file__).with_name(name + ".csv").open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def unique(items, *fields):
+    result = {tuple(item[k] for k in fields): item for item in items}
+    assert len(result) == len(items)
+    return result
+
+
+def score(line, moves):
+    return int(line.split()[::2] == moves)
+
+
+boards = unique(rows("boards"), "puzzle_id")
+assert len({b["starting_fen"] for b in boards.values()}) == len(boards) == 67
+assert Counter(b["level"] for b in boards.values()) == {"1": 30, "2": 16, "3": 11, "4": 10}
+sources = unique(rows("sources"), "run")
+assert len(sources) == 10
+blind = unique(rows("blind-runs"), "run", "puzzle_id")
+retry = unique(rows("flash-retests"), "run")
+assert len(blind) == 310 and len(retry) == 44
+attempts = unique(rows("attempts"), "puzzle_id", "model", "effort")
+assert len(attempts) == 67 * 16
+assert len({(m, e) for _, m, e in attempts}) == 16
+assert Counter(a["status"] for a in attempts.values()) == {
+    "correct": 543, "incorrect": 175, "truncated": 85, "unparsed": 3, "untested": 266
+}
+
+for (pid, model, effort), a in attempts.items():
+    b = boards[pid,]
+    assert a["level"] == b["level"]
+    line = b["solution_with_reply"]
+    moves = [a[k] for k in ("first_move", "follow_up_move") if a[k]]
+    status, run = a["status"], a["run"]
+    if status == "untested":
+        assert not moves and not run and not a["source"] and not a["score"]
+        assert b["origin"] == "generated" and model.startswith(("Gemini", "Claude"))
+        continue
+    assert run
+    if a["source"] == "chessbench-v2":
+        source = sources[run,]
+        assert source["model"] == model and source["effort"] == effort
+        assert b["origin"] == "lichess"
+    elif a["source"] == "gpt-blind":
+        measured = blind[run, pid]
+        assert measured["moves"] == " ".join(moves)
+        assert measured["model"] == model and measured["effort"] == effort
+    else:
+        assert a["source"] == "claude-code-cli"
+        if run.startswith("retest-"):
+            assert pid in retry[run,]["puzzle_ids"].split()
+    if status in ("truncated", "unparsed"):
+        assert not a["score"]
+        assert not moves or moves == line.split()[:1]
+    else:
+        assert moves
+        assert len(moves) == (2 if len(line.split()) == 3 and moves[0] == line.split()[0] else 1)
+        assert int(a["score"]) == score(line, moves) == int(status == "correct")
+
+calibration = {}
+for (_, pid), row in blind.items():
+    board = boards[pid,]
+    assert row["current_level"] == board["level"]
+    if row["reason"] == "max_tokens":
+        assert not row["moves"] and not row["score"]
+        continue
+    assert int(row["score"]) == score(board["solution_with_reply"], row["moves"].split())
+    if row["phase"] == "calibration" and board["level"] in ("3", "4"):
+        calibration.setdefault(pid, []).append(int(row["score"]))
+assert len(calibration) == 21
+for pid, hits in calibration.items():
+    assert len(hits) in (4, 6)
+    assert boards[pid,]["level"] == ("3" if sum(hits) * 2 >= len(hits) else "4")
+
+archive = unique(rows("results"), "puzzle_id")
+moves = unique(rows("original-moves"), "puzzle_id", "run")
+assert len(archive) == 44 and len(moves) == 440
+for (pid, run), a in moves.items():
+    expected = a["solution_with_reply"].split()[::2]
+    played = a["recorded_result"].split()
+    points = 0
+    for x, y in zip(expected, played):
+        if x != y:
+            break
+        points += 1
+    column = a["model"] + " " + a["effort"]
+    assert run and (run,) in sources
+    assert int(archive[pid,][column]) == points
+    assert int(a["correct_strict"]) == int(points == 2)
+    if (pid,) in boards:
+        assert boards[pid,]["starting_fen"] == a["starting_fen"]
+        assert boards[pid,]["solution_with_reply"] == a["solution_with_reply"]
+        active = attempts[pid, a["model"], a["effort"]]
+        assert active["run"] == run
+        assert [x for x in played if x not in ("cut", "n/a")] == [
+            active[k] for k in ("first_move", "follow_up_move") if active[k]
+        ]
+print("Verified 67 boards, 1,072 cells, 310 blind-run rows and 440 archived attempts.")
