@@ -31,7 +31,49 @@ assert len(blind) == 310 and len(retry) == 44
 attempts = unique(rows("attempts"), "puzzle_id", "model", "effort")
 assert len(attempts) == 67 * 13
 assert len({(m, e) for _, m, e in attempts}) == 13
-assert Counter(a["status"] for a in attempts.values()) == {'correct': 631, 'incorrect': 157, 'truncated': 82, 'unparsed': 1}
+assert Counter(a["status"] for a in attempts.values()) == {'correct': 661, 'incorrect': 209, 'unparsed': 1}
+
+single = {}
+batches = rows("flash-single-runs")
+assert len(unique(batches, "run", "round", "attempt")) == 241
+assert sum(bool(row["move"]) for row in batches) == 124
+for row in batches:
+    run, pid = row["run"], row["puzzle_id"]
+    model_id, effort = row["model"], row["effort"]
+    model, code = {
+        "deepseek-v4.1-flash-1214": ("DeepSeek V4.1 Flash", "ds"),
+        "glm-5.3-flash": ("GLM 5.3 Flash", "glm"),
+    }[model_id]
+    assert run == f"single-{code}-{effort}-{pid}"
+    source = retry[row["previous_run"],]
+    assert (model_id, effort) == (source["model"], source["effort"])
+    assert pid in source["puzzle_ids"].split()
+    assert row["requested_thinking_tokens"] == source["requested_thinking_tokens"]
+    item = attempts[pid, model, effort]
+    assert row["prompt"] in ("standard", "short", "clock")
+    assert item["source"] == "claude-code-cli"
+    assert item["requested_thinking_tokens"] == row["requested_thinking_tokens"]
+    first = boards[pid,]["solution_with_reply"].split()[0]
+    kept = source["follow_up_stop"] == "max_tokens"
+    assert kept or source["first_stop"] == "max_tokens"
+    moves = single.setdefault(run, [first] if kept else [])
+    assert int(row["round"]) == len(moves) + 1 <= 2
+    if moves:
+        assert moves == [first]
+    else:
+        assert row["session"] == "new"
+    if row["output_tokens"]:
+        assert 0 < int(row["output_tokens"]) <= int(row["max_output_tokens"])
+    else:
+        assert row["stop_reason"] == "incomplete" and not row["move"]
+    if not row["move"]:
+        assert row["stop_reason"] in ("max_tokens", "end_turn", "incomplete")
+    else:
+        assert row["stop_reason"] == "end_turn" and row["move"]
+        assert item["run"] == run
+        moves.append(row["move"])
+
+assert len(single) == 82
 
 claude = unique(rows("claude-runs"), "run")
 measured_moves = {}
@@ -77,7 +119,10 @@ for (pid, model, effort), a in attempts.items():
         assert measured["model"] == model and measured["effort"] == effort
     else:
         assert a["source"] == "claude-code-cli"
-        if run.startswith("retest-"):
+        if run.startswith("single-"):
+            assert moves == single[run]
+            assert a["batch_size"] == "1"
+        elif run.startswith("retest-"):
             assert pid in retry[run,]["puzzle_ids"].split()
     if status in ("truncated", "unparsed"):
         assert not a["score"]
@@ -132,4 +177,4 @@ for (pid, run), a in moves.items():
         assert [x for x in played if x not in ("cut", "n/a")] == [
             active[k] for k in ("first_move", "follow_up_move") if active[k]
         ]
-print(f"Verified 67 boards, 871 cells, {len(claude)} Claude batches, 310 blind-run rows and 308 archived attempts.")
+print(f"Verified 67 boards, 871 cells, {len(claude)} Claude batches, {len(single)} Flash rechecks, 310 blind-run rows and 308 archived attempts.")

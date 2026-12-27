@@ -2,7 +2,7 @@
 
 [Try the chess test](https://aimodeltester.com/ai-intelligence-test) · [67 boards](boards.csv) · [Results by board and model](attempts.csv) · [Original 44-board scores](results.csv)
 
-## Current chess set · December 27, 2026
+## Current chess set · December 28, 2026
 
 The test draws eight boards. A mixed draw uses two per level. The table covers six models at 13 settings. A model can earn a rank only when it has a score on all eight boards in the draw.
 
@@ -17,14 +17,14 @@ The test draws eight boards. A mixed draw uses two per level. The table covers s
 
 ## What the comparison covers
 
-[attempts.csv](attempts.csv) has one row per board and model setting. Of 871 combinations, **788 have a score**. 82 ended at the output limit and 1 had no usable move. Scores are 1 for a complete solution and 0 for a submitted wrong move. An empty score is excluded from the denominator. A first move can still appear when the follow-up was cut short. Only compare scores on the same set of boards.
+[attempts.csv](attempts.csv) has one row per board and model setting. Of 871 combinations, **870 have a score**. One archived Opus reply had no usable move and its retries reached their output limits. Scores are 1 for a complete solution and 0 for a submitted wrong move. An empty score is excluded from the denominator. A first move can still appear when the follow-up was cut short. Only compare scores on the same set of boards.
 
 | Source | Coverage | How to check |
 | --- | --- | --- |
 | ChessBench v2 | 201 scores or incomplete entries from 29 Lichess positions | [Source runs](sources.csv) include the original files at a pinned revision. Match puzzle ID, starting FEN and solution. The 29 boards include 21 from the previous set and eight additional mates in one. |
 | GPT blind runs | 114 attempts, three settings on 38 locally generated boards | Match the run ID and puzzle ID in [blind-runs.csv](blind-runs.csv). For repeated boards we use the first attempt. |
 | Claude via CC API | 154 attempts, four settings | [Claude runs](claude-runs.csv) include the ordered puzzle IDs, UCI moves, requested output cap and token usage for each scored batch. |
-| Flash via Claude Code CLI | 402 attempts, six settings on all 67 boards | The CLI called DeepSeek V4.1 Flash (deepseek-v4.1-flash-1214) and GLM 5.3 Flash (glm-5.3-flash) through Ant Digital. Off disables thinking. Low and High request the named effort. [Hard-board retries](flash-retests.csv) give the output caps and stop reasons. |
+| Flash via Claude Code CLI | 402 attempts, six settings on all 67 boards | The CLI called DeepSeek V4.1 Flash (deepseek-v4.1-flash-1214) and GLM 5.3 Flash (glm-5.3-flash) through Ant Digital. Off disables thinking. Low and High request the named effort. [Earlier hard-board retries](flash-retests.csv) give the output caps and stop reasons. |
 
 ChessBench ran one puzzle per request. Our local runs used groups of one to eight boards with tools and web search disabled. We read UCI coordinates in order, including unambiguous coordinates inside objects or single-item arrays. We kept the first scorable Flash result, retrying incomplete responses in smaller groups or with a higher output limit. Requested budgets are separate from observed output token counts. A timeout or truncation alone cannot establish whether a model can solve a board.
 
@@ -42,6 +42,38 @@ All four settings solved all 38 new positions. Each setting received the same fi
 We used local Claude Code CLI 2.1.346 in bare mode with no tools and a fresh session per batch. The CLI sent Messages requests with adaptive thinking and the selected effort through CC API. The model IDs are the names reported by that relay. Each CLI invocation used `--bare`, `--no-session-persistence` and the specified `--effort`. For the 38 generated boards the output limits were 4,096 tokens on Low and 16,384 on High. To replay a batch, take the positions from boards.csv in the order listed in claude-runs.csv and use the test's first-round instructions with the matching batch size.
 
 The archived Opus runs had three unparseable replies. We used the first scorable recheck for 7Ca0q, nhMPv. The original n/a entries remain in original-moves.csv. The first Low request exhausted 4,096 tokens, and the simultaneous High request ended before returning a usable move. A second High request for both boards timed out after 320 seconds. We retried each board separately. Single-board retries kept the original effort levels. We raised the cap to 32,768 tokens for the final bbc6W retry after the first individual request reached 16,384 tokens without a move. That request also reached its cap without returning a move. The bbc6W entry remains unscored for Opus High. On 7Ca0q (High) and nhMPv (Low), Opus played the second move of the solution first. Both count as incorrect.
+
+## Flash results after individual rechecks
+
+We revisited 82 unanswered entries on the two-move puzzles using Claude Code CLI with tools disabled and Ant Digital's Messages endpoint. We kept the original model IDs, Low and High settings, and requested thinking budgets of 7,424 and 11,520 tokens. We asked one position at a time. For the four entries with a correct first move we kept that move and requested only the follow-up. We scored the first complete answer, including wrong moves.
+
+Each entry in [flash-single-runs.csv](flash-single-runs.csv) links to its earlier batch in [flash-retests.csv](flash-retests.csv). The 82 additional scores include 30 correct and 52 incorrect solutions. Of the 241 accepted requests, 124 returned usable moves, 114 reached the output cap, two ended without a usable move and one timed out locally. An additional request for a 163,840-token output cap returned HTTP 400 and is excluded from the table. The output limit includes reasoning. The requested thinking budget does not tell us how many reasoning tokens the provider actually used.
+
+| Model | Effort | Level 1 | Level 2 | Level 3 | Level 4 | All boards |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| DeepSeek V4.1 Flash | high | 30/30 | 15/16 | 5/11 | 4/10 | 54/67 |
+| DeepSeek V4.1 Flash | low | 30/30 | 16/16 | 6/11 | 1/10 | 53/67 |
+| DeepSeek V4.1 Flash | off | 24/30 | 4/16 | 0/11 | 0/10 | 28/67 |
+| GLM 5.3 Flash | high | 30/30 | 15/16 | 4/11 | 3/10 | 52/67 |
+| GLM 5.3 Flash | low | 30/30 | 16/16 | 6/11 | 1/10 | 53/67 |
+| GLM 5.3 Flash | off | 29/30 | 4/16 | 0/11 | 0/10 | 33/67 |
+
+Each round uses a single FEN. Each row reports the output cap and stop reason. A blank move means that no single usable move was recorded. If a request timed out before the final usage event, the token count is empty. The individual retries and the original group tests have different conditions. We kept the requested effort constant for each entry while varying the total output cap and, in some retries, asking for a shorter calculation.
+
+### Single-board prompts
+
+The system message was `You are a chess puzzle solver. Follow the user instructions exactly.` The first line of the user message depends on the round.
+
+- Round 1 uses `Round 1. Find the best first move in this chess position. <starting_fen>`
+- Round 2 uses `Round 2. After <first_move> the opponent played <reply>. Find the best next move in the updated position. <follow_up_fen>`
+
+The second line was `Do not search the web or use tools. <instruction> Give your best move even if unsure. Return only a JSON array with one lowercase UCI move, e.g. ["e2e4"].`
+
+The prompt column identifies the instruction used for each request.
+
+- `standard` used “Keep analysis brief.”
+- `short` used “Time limit: use at most N tokens of reasoning. Stop after a short calculation and commit to one move.” N was 1,200 on Low and 2,500 on High.
+- `clock` used “You are playing bullet chess with 2 seconds left. Think for under 300 tokens. Pick your best move by intuition now, without lengthy variations or proof.” The wording did not impose a two-second timeout. This prompt produced one scored first move on f7NfX for DeepSeek High, which was incorrect.
 
 ## Calibration and rechecks
 
