@@ -1,0 +1,17 @@
+group,reply_1,reply_2,reply_3,first_choice,max_rank,a3b_rank,max_confidence_pct,a3b_confidence_pct,first_choice_confidence_pct,second_choice
+1,qwen4-max,qwen4-max,qwen4-max,qwen4-max,1,46,100.0,0.0,100.0,muse-wonder
+1,qwen4-35b-a3b,qwen4-max,qwen4-max,qwen4-max,1,4,100.0,0.0,100.0,claude-opus-5
+1,qwen4-max,qwen4-35b-a3b,qwen4-max,qwen4-max,1,17,99.8,0.0,99.8,deepseek-v4-flash-0731
+1,qwen4-35b-a3b,qwen4-35b-a3b,qwen4-max,qwen4-35b-a3b,2,1,37.4,60.0,60.0,qwen4-max
+1,qwen4-max,qwen4-max,qwen4-35b-a3b,qwen4-max,1,3,99.6,0.1,99.6,claude-opus-5
+1,qwen4-35b-a3b,qwen4-max,qwen4-35b-a3b,qwen4-35b-a3b,2,1,0.1,99.7,99.7,qwen4-max
+1,qwen4-max,qwen4-35b-a3b,qwen4-35b-a3b,qwen4-35b-a3b,3,1,0.8,97.6,97.6,glm-5.3
+1,qwen4-35b-a3b,qwen4-35b-a3b,qwen4-35b-a3b,qwen4-35b-a3b,6,1,0.0,100.0,100.0,claude-fable-5
+2,qwen4-max,qwen4-max,qwen4-max,qwen4-max,1,2,100.0,0.0,100.0,qwen4-35b-a3b
+2,qwen4-35b-a3b,qwen4-max,qwen4-max,qwen4-max,1,2,97.9,2.1,97.9,qwen4-35b-a3b
+2,qwen4-max,qwen4-35b-a3b,qwen4-max,qwen4-max,1,2,99.8,0.2,99.8,qwen4-35b-a3b
+2,qwen4-35b-a3b,qwen4-35b-a3b,qwen4-max,qwen4-35b-a3b,2,1,0.0,100.0,100.0,qwen4-max
+2,qwen4-max,qwen4-max,qwen4-35b-a3b,qwen4-max,1,2,98.1,1.9,98.1,qwen4-35b-a3b
+2,qwen4-35b-a3b,qwen4-max,qwen4-35b-a3b,qwen4-35b-a3b,2,1,0.0,100.0,100.0,qwen4-max
+2,qwen4-max,qwen4-35b-a3b,qwen4-35b-a3b,qwen4-35b-a3b,2,1,0.1,99.9,99.9,qwen4-max
+2,qwen4-35b-a3b,qwen4-35b-a3b,qwen4-35b-a3b,qwen4-35b-a3b,10,1,0.0,100.0,100.0,claude-fable-5
