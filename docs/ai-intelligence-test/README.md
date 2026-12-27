@@ -4,7 +4,7 @@
 
 ## Current chess set · December 27, 2026
 
-The test draws eight boards. A mixed draw uses two per level. The table covers eight models at 16 settings. A model can earn a rank only when it has a score on all eight boards in the draw.
+The test draws eight boards. A mixed draw uses two per level. The table covers six models at 13 settings. A model can earn a rank only when it has a score on all eight boards in the draw.
 
 | Level | Boards | Task |
 | --- | ---: | --- |
@@ -17,15 +17,31 @@ The test draws eight boards. A mixed draw uses two per level. The table covers e
 
 ## What the comparison covers
 
-[attempts.csv](attempts.csv) has one row per board and model setting. Of 1,072 combinations, **718 have a score**, 85 ended at the output limit, 3 had no usable move and 266 have no run. Scores are 1 for a complete solution and 0 for a submitted wrong move. An empty score is excluded from the denominator. A first move can still appear when the follow-up was cut short. An untested cell has no run ID. Only compare scores on the same set of boards.
+[attempts.csv](attempts.csv) has one row per board and model setting. Of 871 combinations, **788 have a score**. 82 ended at the output limit and 1 had no usable move. Scores are 1 for a complete solution and 0 for a submitted wrong move. An empty score is excluded from the denominator. A first move can still appear when the follow-up was cut short. Only compare scores on the same set of boards.
 
 | Source | Coverage | How to check |
 | --- | --- | --- |
-| ChessBench v2 | 290 attempts, 10 settings on 29 Lichess positions | [Source runs](sources.csv) include the original files at a pinned revision. Match puzzle ID, starting FEN and solution. The 29 boards include 21 from the previous set and eight additional mates in one. |
+| ChessBench v2 | 201 scores or incomplete entries from 29 Lichess positions | [Source runs](sources.csv) include the original files at a pinned revision. Match puzzle ID, starting FEN and solution. The 29 boards include 21 from the previous set and eight additional mates in one. |
 | GPT blind runs | 114 attempts, three settings on 38 locally generated boards | Match the run ID and puzzle ID in [blind-runs.csv](blind-runs.csv). For repeated boards we use the first attempt. |
-| Claude Code CLI | 402 attempts, six settings on all 67 boards | The CLI called DeepSeek V4.1 Flash (deepseek-v4.1-flash-1214) and GLM 5.3 Flash (glm-5.3-flash) through Ant Digital. Off disables thinking. Low and High request the named effort. [Hard-board retries](flash-retests.csv) give the output caps and stop reasons. |
+| Claude via CC API | 154 attempts, four settings | [Claude runs](claude-runs.csv) include the ordered puzzle IDs, UCI moves, requested output cap and token usage for each scored batch. |
+| Flash via Claude Code CLI | 402 attempts, six settings on all 67 boards | The CLI called DeepSeek V4.1 Flash (deepseek-v4.1-flash-1214) and GLM 5.3 Flash (glm-5.3-flash) through Ant Digital. Off disables thinking. Low and High request the named effort. [Hard-board retries](flash-retests.csv) give the output caps and stop reasons. |
 
-ChessBench ran one puzzle per request. Our local runs used groups of one to eight boards with tools and web search disabled. We read UCI coordinates in order, including unambiguous coordinates inside objects or single-item arrays. We kept the first scorable Flash result, retrying incomplete responses in smaller groups or with a higher output limit. Requested budgets are separate from observed output token counts. A timeout or truncation alone cannot establish whether a model can solve a board. The generated positions have no corresponding Claude or Gemini attempts in the source runs.
+ChessBench ran one puzzle per request. Our local runs used groups of one to eight boards with tools and web search disabled. We read UCI coordinates in order, including unambiguous coordinates inside objects or single-item arrays. We kept the first scorable Flash result, retrying incomplete responses in smaller groups or with a higher output limit. Requested budgets are separate from observed output token counts. A timeout or truncation alone cannot establish whether a model can solve a board.
+
+## Claude results on the 38 generated boards
+
+All four settings solved all 38 new positions. Each setting received the same five groups of 8, 8, 8, 8 and 6 positions in the same order. The output column counts tokens across those five requests, including reasoning. The last two columns combine the new results with earlier runs and the scored rechecks.
+
+| Requested model | Effort | New boards | Output tokens | Levels 3 and 4 | All boards |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Claude Opus 5.6 | low | 38/38 | 3,869 | 13/21 | 59/67 |
+| Claude Opus 5.6 | high | 38/38 | 35,886 | 15/20 | 61/66 |
+| Claude Sonnet 5.6 | low | 38/38 | 3,528 | 1/21 | 47/67 |
+| Claude Sonnet 5.6 | high | 38/38 | 21,332 | 3/21 | 49/67 |
+
+We used local Claude Code CLI 2.1.346 in bare mode with no tools and a fresh session per batch. The CLI sent Messages requests with adaptive thinking and the selected effort through CC API. The model IDs are the names reported by that relay. Each CLI invocation used `--bare`, `--no-session-persistence` and the specified `--effort`. For the 38 generated boards the output limits were 4,096 tokens on Low and 16,384 on High. To replay a batch, take the positions from boards.csv in the order listed in claude-runs.csv and use the test's first-round instructions with the matching batch size.
+
+The archived Opus runs had three unparseable replies. We used the first scorable recheck for 7Ca0q, nhMPv. The original n/a entries remain in original-moves.csv. The first Low request exhausted 4,096 tokens, and the simultaneous High request ended before returning a usable move. A second High request for both boards timed out after 320 seconds. We retried each board separately. Single-board retries kept the original effort levels. We raised the cap to 32,768 tokens for the final bbc6W retry after the first individual request reached 16,384 tokens without a move. That request also reached its cap without returning a move. The bbc6W entry remains unscored for Opus High. On 7Ca0q (High) and nhMPv (Low), Opus played the second move of the solution first. Both count as incorrect.
 
 ## Calibration and rechecks
 
@@ -42,7 +58,7 @@ The rechecks used the same boards at each effort setting. The boards came from t
 
 Level 2 still allows a perfect score. GLM Low solved 16/16 in smaller groups. Both eight-board Low runs ran out of output space at 16,384 tokens. The second High run reached 24,576 tokens.
 
-Run `python verify.py` from this directory to check board coverage, recompute scores and compare the original 440 records with the archived scores. [original-moves.csv](original-moves.csv) preserves the original move strings, including `cut` for truncation and `n/a` for an unusable reply. The original archive used strict scoring for these cases. The current table leaves them unscored.
+Run `python verify.py` from this directory to check board coverage, recompute scores and compare the 308 archived records with the archived scores. [original-moves.csv](original-moves.csv) preserves the original move strings, including `cut` for truncation and `n/a` for an unusable reply. The original archive used strict scoring for these cases. The current table leaves an incomplete reply unscored unless a separate run supplied a complete move sequence.
 
 ## Archive · December 26, 2026
 
@@ -50,11 +66,9 @@ The following study describes the original 44-board selection and its original l
 
 [Results by puzzle](results.csv) · [ChessBench v2 source files](https://github.com/vorahardik7/chess-bench/tree/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2) · [Lichess puzzle database](https://database.lichess.org/#puzzles)
 
-Gemini 4 Carbon on High found the first move on **44 of 44 boards**. After the opponent replied, it completed **41 of 44**. The three misses were [9Ow0J](https://lichess.org/training/9Ow0J), [bbc6W](https://lichess.org/training/bbc6W) and [t60P9](https://lichess.org/training/t60P9). An eight-puzzle draw that skips those three gives this run a perfect score.
-
 ### Selection and scoring
 
-We reviewed the [150 ChessBench positions](https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/data/puzzles.json) on December 26, 2026. Of these, 120 required two moves from the model with a fixed opponent reply between them. We selected positions that at least two of the ten runs missed, including at least one run on High. That left 44 positions and 440 recorded attempts. The totals below cover this selected set.
+We reviewed the [150 ChessBench positions](https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/data/puzzles.json) on December 26, 2026. Of these, 120 required two moves from the model with a fixed opponent reply between them. The archive preserves the original 44 positions and their level labels. It includes 308 attempts at seven settings. The misses column counts failures among these seven settings.
 
 ChessBench tested one puzzle at a time. The [AI Intelligence Test](https://aimodeltester.com/ai-intelligence-test) sends eight positions together in round one. For each correct first move, the second prompt supplies the board after the opponent's reply. Both moves must match the recorded solution to earn one point. The comparison draws on the same eight puzzle IDs for every reference run. Ties share a rank.
 
@@ -62,17 +76,15 @@ In [results.csv](results.csv) each model cell counts consecutive correct moves. 
 
 ### Results by difficulty
 
-| Level | Misses out of 10 per board | Boards | First move right | Solved |
+| Archive level | Misses per board across seven settings | Boards | First move right | Solved |
 | --- | ---: | ---: | ---: | ---: |
-| 1 | 2 | 12 | 112/120 | 96/120 |
-| 2 | 3 | 11 | 94/110 | 77/110 |
-| 3 | 4 | 12 | 95/120 | 72/120 |
-| 4 | 5–8 | 9 | 57/90 | 34/90 |
-| All | | 44 | 358/440 | 279/440 |
+| 1 | 1–2 | 12 | 76/84 | 62/84 |
+| 2 | 1–3 | 11 | 64/77 | 51/77 |
+| 3 | 2–4 | 12 | 65/84 | 47/84 |
+| 4 | 4–6 | 9 | 34/63 | 19/63 |
+| All | | 44 | 239/308 | 179/308 |
 
-On t60P9 all ten settings found the first move. Only GPT-6.2 Astra and GPT-6.3 Astra, both on High, found the continuation. Five settings chose the same wrong move, two chose a different wrong move and one reply ended early.
-
-The original mixed draw took two boards from each level. A Level 4 draw used eight of nine positions. Two of those nine are misses for Gemini 4 Carbon on High, so every Level 4 draw includes at least one of them.
+On t60P9 all seven settings found the first move. Only GPT-6.2 Astra and GPT-6.3 Astra, both on High, found the continuation. The other five chose the same wrong move.
 
 ### Reasoning effort on matched puzzles
 
@@ -81,11 +93,8 @@ The original mixed draw took two boards from each level. A Level 4 draw used eig
 | Claude Opus 5.6 | 32 | 32 | 28 | 4 | 4 | 8 |
 | Claude Sonnet 5.6 | 9 | 15 | 6 | 3 | 9 | 26 |
 | GPT-6.3 Astra | 24 | 32 | 19 | 5 | 13 | 7 |
-| Gemini 4 Carbon | 22 | 41 | 21 | 1 | 20 | 2 |
 
 Claude Opus 5.6 solved 32 puzzles at each effort setting. The two sets of solutions overlapped on 28 boards. Each run solved four that the other missed, so either can lead on an eight-puzzle subset.
-
-Gemini 4 Carbon solved 20 additional boards on High and missed one that Low solved. That exception was 9Ow0J, a Level 1 position. The net difference was 19 puzzles.
 
 ### Source runs and reproduction
 
@@ -97,15 +106,12 @@ Open a model name to inspect the individual ChessBench run behind its CSV column
 | [Claude Sonnet 5.6 · high](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/anthropic__claude-sonnet-5.6-high/2026-12-21T22-33-25-586Z-923cfe6f.benchmark.json>) | 28 | 15 |
 | [GPT-6.3 Astra · high](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/openai__gpt-6.3-astra-high/2026-12-11T22-13-00-540Z-252c2843.benchmark.json>) | 38 | 32 |
 | [GPT-6.2 Astra · high](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/openai__gpt-6.2-astra-high/2026-11-17T18-39-52-832Z-e5b8bcf0.benchmark.json>) | 42 | 35 |
-| [Gemini 4 Carbon · high](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/google__gemini-4-carbon-high/2026-11-13T03-31-26-004Z-ca1bf01c.benchmark.json>) | 44 | 41 |
-| [Gemini 4 Neon · high](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/google__gemini-4-neon-high/2026-12-14T19-18-03-408Z-7dd0447f.benchmark.json>) | 40 | 37 |
 | [Claude Opus 5.6 · low](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/anthropic__claude-opus-5.6-low/2026-12-21T22-45-03-108Z-4ec7638e.benchmark.json>) | 35 | 32 |
 | [Claude Sonnet 5.6 · low](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/anthropic__claude-sonnet-5.6-low/2026-12-21T21-40-03-622Z-ead316ba.benchmark.json>) | 24 | 9 |
 | [GPT-6.3 Astra · low](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/openai__gpt-6.3-astra-low/2026-12-11T19-13-21-262Z-8b8ffad2.benchmark.json>) | 36 | 24 |
-| [Gemini 4 Carbon · low](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/google__gemini-4-carbon-low/2026-11-13T01-54-48-204Z-83f3b751.benchmark.json>) | 35 | 22 |
 
 1. Match each CSV puzzle ID to `puzzleId` in the source run. Check the starting board against `currentFen`. In `expectedLine`, the first and third moves belong to the model and the middle move belongs to the opponent.
-2. Count the two model moves in order, stopping at the first mismatch. Check that a value of 2 agrees with `correctStrict`. Count cells below 2 in each row to reproduce the miss count and level.
+2. Count the two model moves in order, stopping at the first mismatch. Check that a value of 2 agrees with `correctStrict`. Count cells below 2 in each row to reproduce the miss count. The archive keeps the historical level labels.
 3. For the effort comparison, count the rows with a 2 in both columns of each pair, then count rows with a 2 in only one column. To reproduce an archived leaderboard, filter the CSV to the eight IDs in the Lichess links under **Answers and explanations** and count the 2s in each column.
 
 Puzzle positions come from [Lichess](https://database.lichess.org/#puzzles) under CC0. The [ChessBench repository](https://github.com/vorahardik7/chess-bench/tree/cd338d31acd9ed37a065d7585601d17bc9e46be4) provides the reference runs. The benchmark code uses the MIT license.
