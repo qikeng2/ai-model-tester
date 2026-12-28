@@ -1,0 +1,17 @@
+group,reply_1,reply_2,reply_3,first_choice,hy4_rank,flash_rank,hy4_confidence_pct,flash_confidence_pct,first_choice_confidence_pct,second_choice
+1,hy4,hy4,hy4,hy4,1,2,100.0,0.0,100.0,hy4-flash
+1,hy4-flash,hy4,hy4,hy4-flash,2,1,22.8,76.4,76.4,hy4
+1,hy4,hy4-flash,hy4,hy4,1,2,97.7,2.3,97.7,hy4-flash
+1,hy4-flash,hy4-flash,hy4,hy4-flash,2,1,0.2,99.8,99.8,hy4
+1,hy4,hy4,hy4-flash,hy4-flash,4,1,6.8,60.0,60.0,swe-2.1
+1,hy4-flash,hy4,hy4-flash,hy4-flash,13,1,0.0,95.7,95.7,mimo-v2.6-flash
+1,hy4,hy4-flash,hy4-flash,hy4-flash,5,1,0.0,99.7,99.7,swe-2.1
+1,hy4-flash,hy4-flash,hy4-flash,hy4-flash,13,1,0.0,100.0,100.0,swe-2.1
+2,hy4,hy4,hy4,hy4,1,7,100.0,0.0,100.0,hy4-preview
+2,hy4-flash,hy4,hy4,hy4,1,2,100.0,0.0,100.0,hy4-flash
+2,hy4,hy4-flash,hy4,hy4,1,2,99.8,0.1,99.8,hy4-flash
+2,hy4-flash,hy4-flash,hy4,hy4-flash,2,1,4.9,95.0,95.0,hy4
+2,hy4,hy4,hy4-flash,hy4,1,3,99.9,0.0,99.9,hy4-preview
+2,hy4-flash,hy4,hy4-flash,hy4,1,2,64.6,33.3,64.6,hy4-flash
+2,hy4,hy4-flash,hy4-flash,hy4-flash,2,1,1.3,95.9,95.9,hy4
+2,hy4-flash,hy4-flash,hy4-flash,hy4-flash,6,1,0.0,99.9,99.9,step-5
