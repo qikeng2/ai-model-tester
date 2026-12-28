@@ -1,0 +1,17 @@
+group,reply_1,reply_2,reply_3,first_choice,carbon_rank,argon_rank,carbon_confidence_pct,argon_confidence_pct,first_choice_confidence_pct,second_choice
+1,gemini-4-carbon,gemini-4-carbon,gemini-4-carbon,gemini-4-carbon,1,2,98.8,1.1,98.8,gemini-4-argon
+1,gemini-4-argon,gemini-4-carbon,gemini-4-carbon,gemini-4-carbon,1,2,90.5,9.3,90.5,gemini-4-argon
+1,gemini-4-carbon,gemini-4-argon,gemini-4-carbon,gemini-4-carbon,1,2,68.3,31.2,68.3,gemini-4-argon
+1,gemini-4-argon,gemini-4-argon,gemini-4-carbon,gemini-4-argon,2,1,22.1,77.2,77.2,gemini-4-carbon
+1,gemini-4-carbon,gemini-4-carbon,gemini-4-argon,gemini-4-carbon,1,2,88.9,10.7,88.9,gemini-4-argon
+1,gemini-4-argon,gemini-4-carbon,gemini-4-argon,gemini-4-argon,2,1,43.8,55.7,55.7,gemini-4-carbon
+1,gemini-4-carbon,gemini-4-argon,gemini-4-argon,gemini-4-argon,2,1,32.7,66.7,66.7,gemini-4-carbon
+1,gemini-4-argon,gemini-4-argon,gemini-4-argon,gemini-4-argon,2,1,2.4,97.4,97.4,gemini-4-carbon
+2,gemini-4-carbon,gemini-4-carbon,gemini-4-carbon,gemini-4-carbon,1,2,98.8,1.1,98.8,gemini-4-argon
+2,gemini-4-argon,gemini-4-carbon,gemini-4-carbon,gemini-4-carbon,1,2,85.1,13.8,85.1,gemini-4-argon
+2,gemini-4-carbon,gemini-4-argon,gemini-4-carbon,gemini-4-carbon,1,2,84.2,15.6,84.2,gemini-4-argon
+2,gemini-4-argon,gemini-4-argon,gemini-4-carbon,gemini-4-argon,2,1,33.2,65.8,65.8,gemini-4-carbon
+2,gemini-4-carbon,gemini-4-carbon,gemini-4-argon,gemini-4-carbon,1,2,92.6,6.7,92.6,gemini-4-argon
+2,gemini-4-argon,gemini-4-carbon,gemini-4-argon,gemini-4-argon,2,1,25.4,72.2,72.2,gemini-4-carbon
+2,gemini-4-carbon,gemini-4-argon,gemini-4-argon,gemini-4-argon,2,1,49.0,50.5,50.5,gemini-4-carbon
+2,gemini-4-argon,gemini-4-argon,gemini-4-argon,gemini-4-argon,2,1,7.0,92.0,92.0,gemini-4-carbon

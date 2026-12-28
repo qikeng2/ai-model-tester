@@ -1,0 +1,25 @@
+model,date_utc,route,group,reply,attempt,selected,capped,requested,returned,kept,completion,first,second,count_1,count_2,count_3,count_4,count_5,count_88,distinct_1_5,repeats,first_repeat_at,repeats_first_100,repeats_last_50,gap_0_20,gap_135
+gemini-4-carbon,2026-11-10,Google AI Studio,1,1,1,0,0,322,322,322,complete,147,83,1,0,1,0,1,1,3,8,286,0,8,0,2
+gemini-4-argon,2026-10-13,Google AI Studio,1,1,1,0,0,322,322,322,complete,283,14,0,0,0,0,0,1,0,10,264,0,9,0,4
+gemini-4-carbon,2026-11-10,Google,1,1,2,1,0,322,322,322,complete,184,29,1,1,1,1,1,2,5,18,221,0,15,0,6
+gemini-4-argon,2026-11-11,Google,1,1,2,1,0,322,322,322,complete,241,87,0,0,1,1,1,1,3,5,268,0,4,0,3
+gemini-4-carbon,2026-11-10,Google AI Studio,1,2,1,0,0,303,303,303,complete,217,48,1,0,1,1,1,1,4,5,259,0,5,0,4
+gemini-4-argon,2026-10-13,Google AI Studio,1,2,1,0,0,303,303,303,complete,217,84,1,0,1,1,1,1,4,0,,0,0,0,2
+gemini-4-carbon,2026-11-10,Google,1,2,2,1,0,303,303,303,complete,184,29,1,0,1,0,0,1,2,3,242,0,2,0,1
+gemini-4-argon,2026-11-11,Google,1,2,2,1,0,303,303,303,complete,187,42,0,0,0,0,0,1,0,1,296,0,1,0,0
+gemini-4-carbon,2026-11-10,Google AI Studio,1,3,1,0,0,312,312,312,complete,241,87,0,1,0,1,1,1,3,11,261,0,10,1,0
+gemini-4-argon,2026-10-13,Google AI Studio,1,3,1,0,0,312,312,312,complete,218,43,1,0,1,1,1,2,4,6,179,0,4,0,3
+gemini-4-carbon,2026-11-10,Google,1,3,2,1,0,312,312,312,complete,284,91,0,0,0,0,0,2,0,9,269,0,9,0,5
+gemini-4-argon,2026-11-11,Google,1,3,2,1,0,312,312,312,complete,194,42,0,0,0,0,0,2,0,7,262,0,6,0,4
+gemini-4-carbon,2026-11-10,Google AI Studio,2,1,1,0,0,294,294,294,complete,284,17,0,0,1,1,0,2,2,2,86,1,1,0,1
+gemini-4-argon,2026-10-13,Google AI Studio,2,1,1,0,0,294,294,294,complete,218,43,0,1,0,1,0,1,2,0,,0,0,0,4
+gemini-4-carbon,2026-11-10,Google,2,1,2,1,0,294,294,294,complete,218,43,1,0,1,1,1,1,4,0,,0,0,0,0
+gemini-4-argon,2026-11-11,Google,2,1,2,1,0,294,294,294,complete,142,289,0,0,0,0,1,1,1,0,,0,0,0,3
+gemini-4-carbon,2026-11-10,Google AI Studio,2,2,1,0,0,325,325,325,complete,218,43,1,1,1,1,1,1,5,5,308,0,5,0,3
+gemini-4-argon,2026-10-13,Google AI Studio,2,2,1,0,0,325,325,325,complete,142,19,1,1,1,1,1,1,5,9,245,0,8,0,5
+gemini-4-carbon,2026-11-10,Google,2,2,2,1,0,325,325,325,complete,184,29,1,1,1,1,1,1,5,0,,0,0,1,2
+gemini-4-argon,2026-11-11,Google,2,2,2,1,0,325,325,325,complete,248,17,0,0,1,1,1,1,3,10,278,0,10,0,3
+gemini-4-carbon,2026-11-10,Google AI Studio,2,3,1,0,0,297,297,297,complete,184,73,0,0,0,0,1,1,1,2,243,0,1,0,2
+gemini-4-argon,2026-10-13,Google AI Studio,2,3,1,0,0,297,297,297,complete,142,87,0,1,1,1,1,1,4,2,256,0,2,0,1
+gemini-4-carbon,2026-11-10,Google,2,3,2,1,0,297,297,297,complete,184,29,1,0,1,1,1,1,4,2,263,0,2,0,1
+gemini-4-argon,2026-11-11,Google,2,3,2,1,0,297,297,297,complete,184,72,0,0,0,0,0,1,0,1,295,0,1,1,1

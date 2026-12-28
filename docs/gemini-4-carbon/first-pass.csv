@@ -1,0 +1,5 @@
+group,reply_1,reply_2,reply_3,first_choice,carbon_rank,argon_rank,carbon_confidence_pct,argon_confidence_pct,first_choice_confidence_pct,second_choice
+1,gemini-4-carbon,gemini-4-carbon,gemini-4-carbon,gemini-4-carbon,1,2,96.8,1.6,96.8,gemini-4-argon
+1,gemini-4-argon,gemini-4-argon,gemini-4-argon,gemini-4-argon,2,1,6.8,92.6,92.6,gemini-4-carbon
+2,gemini-4-carbon,gemini-4-carbon,gemini-4-carbon,gemini-4-carbon,1,2,61.8,36.8,61.8,gemini-4-argon
+2,gemini-4-argon,gemini-4-argon,gemini-4-argon,gemini-4-carbon,1,2,51.7,46.2,51.7,gemini-4-argon
