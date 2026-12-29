@@ -1,0 +1,17 @@
+group,reply_1,reply_2,reply_3,first_choice,flash_rank,nano_rank,flash_confidence_pct,nano_confidence_pct,first_choice_confidence_pct,second_choice
+1,mistral-5-flash,mistral-5-flash,mistral-5-flash,mistral-5-flash,1,23,99.9,0.0,99.9,kimi-k3.2-flash
+1,mistral-5-nano,mistral-5-flash,mistral-5-flash,mistral-5-flash,1,5,97.0,0.2,97.0,deepseek-v4-pro-0813
+1,mistral-5-flash,mistral-5-nano,mistral-5-flash,mistral-5-flash,1,12,95.5,0.1,95.5,kimi-k3.2-flash
+1,mistral-5-nano,mistral-5-nano,mistral-5-flash,mistral-5-nano,2,1,4.0,92.2,92.2,mistral-5-flash
+1,mistral-5-flash,mistral-5-flash,mistral-5-nano,mistral-5-flash,1,4,99.4,0.1,99.4,deepseek-v4-pro
+1,mistral-5-nano,mistral-5-flash,mistral-5-nano,mistral-5-nano,3,1,17.5,49.3,49.3,deepseek-v4-pro
+1,mistral-5-flash,mistral-5-nano,mistral-5-nano,mistral-5-nano,2,1,41.7,50.7,50.7,mistral-5-flash
+1,mistral-5-nano,mistral-5-nano,mistral-5-nano,mistral-5-nano,4,1,0.0,99.9,99.9,deepseek-v4-pro
+2,mistral-5-flash,mistral-5-flash,mistral-5-flash,mistral-5-flash,1,7,99.4,0.0,99.4,deepseek-v4-pro
+2,mistral-5-nano,mistral-5-flash,mistral-5-flash,mistral-5-nano,2,1,42.5,54.4,54.4,mistral-5-flash
+2,mistral-5-flash,mistral-5-nano,mistral-5-flash,mistral-5-flash,1,2,56.5,42.3,56.5,mistral-5-nano
+2,mistral-5-nano,mistral-5-nano,mistral-5-flash,mistral-5-nano,2,1,0.0,100.0,100.0,mistral-5-flash
+2,mistral-5-flash,mistral-5-flash,mistral-5-nano,mistral-5-flash,1,2,98.9,0.6,98.9,mistral-5-nano
+2,mistral-5-nano,mistral-5-flash,mistral-5-nano,mistral-5-nano,2,1,0.1,99.7,99.7,mistral-5-flash
+2,mistral-5-flash,mistral-5-nano,mistral-5-nano,mistral-5-nano,2,1,0.6,99.3,99.3,mistral-5-flash
+2,mistral-5-nano,mistral-5-nano,mistral-5-nano,mistral-5-nano,8,1,0.0,100.0,100.0,kimi-k3.2-flash
