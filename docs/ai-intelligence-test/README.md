@@ -15,6 +15,7 @@ The three repeated puzzles count once each. Gained and lost count changes on the
 | GPT-6.3 Astra | high | 16/16 | 20/21 | 36/37 | 29/37 | 8 | 1 |
 | GPT-6.3 Astra | low | 16/16 | 7/21 | 23/37 | 22/37 | 4 | 3 |
 | GPT-6.2 Astra | high | 16/16 | 12/21 | 28/37 | 31/37 | 2 | 5 |
+| DeepSeek V4.1 Flash | low | 16/16 | 9/21 | 25/37 | 23/37 | 6 | 4 |
 | DeepSeek V4.1 Flash | off | 3/16 | 0/21 | 3/37 | 4/37 | 1 | 2 |
 
 GPT-6.3 Astra High solved all eight positions it missed in the earlier records. It missed one that it previously solved, [J8LXs](https://lichess.org/training/J8LXs). The model played `e3h6` correctly, then gave `g4g6` after the stated reply `e8e7`. The recorded continuation is `h6h5`.
@@ -28,13 +29,14 @@ The earlier GPT-6.3 Astra High score of 29/37 combines eight locally generated m
 | GPT-6.3 Astra | high | 8/8 | 8/8 | 8/8 | 7/8 | 8/8 |
 | GPT-6.3 Astra | low | 8/8 | 8/8 | 4/8 | 3/8 | 2/8 |
 | GPT-6.2 Astra | high | 8/8 | 8/8 | 8/8 | 3/8 | 3/8 |
+| DeepSeek V4.1 Flash | low | 8/8 | 8/8 | 4/8 | 2/8 | 4/8 |
 | DeepSeek V4.1 Flash | off | 2/8 | 1/8 | 0/8 | 0/8 | 0/8 |
 
-All four settings received the same five sheets. Each sheet used a new session in an empty working directory. The user message contained the website prompt only, with no solutions or puzzle IDs. We requested no web or tool use and checked the returned events for tool calls. Only settings with all 37 positions scored are included. Further DeepSeek measurements are in progress. No Claude retest is included.
+All five settings received the same five sheets. Each sheet used a new session in an empty working directory. The user message contained the website prompt only, with no solutions or puzzle IDs. We requested no web or tool use and checked the returned events for tool calls. Only settings with all 37 positions scored are included. Further DeepSeek measurements are in progress. No Claude retest is included.
 
-Five eight-puzzle prompts are the minimum needed to cover 37 positions. The single-level pools overlap. Puzzle `9A10G` appears on sheets 3 and 4, and `tiimh` and `4GWC9` appear on sheets 4 and 5. For each repeated ID the lower sheet number supplies the leaderboard entry, independent of completion time or score. Both answers remain in [attempts.csv](attempts.csv). Among the 12 paired observations, **7** had identical answers and **1** changed score. A single pass gives limited evidence about repeatability.
+Five eight-puzzle prompts are the minimum needed to cover 37 positions. The single-level pools overlap. Puzzle `9A10G` appears on sheets 3 and 4, and `tiimh` and `4GWC9` appear on sheets 4 and 5. For each repeated ID the lower sheet number supplies the leaderboard entry, independent of completion time or score. Both answers remain in [attempts.csv](attempts.csv). Among the 15 paired observations, **9** had identical answers and **2** changed score. A single pass gives limited evidence about repeatability.
 
-Each point requires an exact match to the recorded UCI line. For a three-ply solution the model supplies moves one and three. The middle move belongs to the opponent. A wrong opener ends the scored line, even when the reply contains both moves. The column `answer` preserves the submitted moves, `scored_moves` records the portion used for comparison and `selected` flags the 148 entries used for the distinct-board scores. The scorer does not search for alternative winning lines.
+Each point requires an exact match to the recorded UCI line. For a three-ply solution the model supplies moves one and three. The middle move belongs to the opponent. A wrong opener ends the scored line, even when the reply contains both moves. The column `answer` preserves the submitted moves, `scored_moves` records the portion used for comparison and `selected` flags the 185 entries used for the distinct-board scores. The scorer does not search for alternative winning lines.
 
 ## How much does a stated reply reveal?
 
@@ -49,6 +51,7 @@ For each setting we kept the selected answer on every board fixed and counted th
 | GPT-6.3 Astra | high | 7.7143 | 207360 | 71.43% |
 | GPT-6.3 Astra | low | 3.7937 | 0 | 0.00% |
 | GPT-6.2 Astra | high | 5.1825 | 1792 | 0.62% |
+| DeepSeek V4.1 Flash | low | 4.5635 | 0 | 0.00% |
 | DeepSeek V4.1 Flash | off | 0.3750 | 0 | 0.00% |
 
 A fresh mixed draw picks one of eight ladder mates, one of eight other mates, two of nine Level 2 boards, two of seven Level 3 boards and one from each of two Level 4 pools of sizes three and two. We counted each combination once, ignoring order and recent-draw exclusions. The [full distribution](mixed-replay.csv) includes earlier and new answer sets. The single-level pools in [boards.csv](boards.csv) are wider for Levels 3 and 4.
