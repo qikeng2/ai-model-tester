@@ -1,0 +1,2357 @@
+{
+  "ladder2-5": {
+    "id": "ladder2-5",
+    "fen": "k7/3R4/8/8/5R2/8/8/1K6 w - - 0 1",
+    "line": [
+      "f4f8"
+    ],
+    "theme": "Ladder mate",
+    "level": 1
+  },
+  "90vW2": {
+    "id": "90vW2",
+    "fen": "8/1R6/1p3p1k/1B4p1/5nP1/5NK1/PP3P2/7r b - - 2 33",
+    "line": [
+      "h1h3"
+    ],
+    "theme": "Mate in 1",
+    "level": 1
+  },
+  "WMVtZ": {
+    "id": "WMVtZ",
+    "fen": "1k1r2qr/PBpb4/1b6/1p3pN1/1p1P1Bnp/3Q2P1/5P1P/R1R3K1 b - - 0 28",
+    "line": [
+      "b8b7",
+      "d3f3",
+      "c7c6"
+    ],
+    "theme": "Hanging Piece",
+    "level": 2
+  },
+  "7oICo": {
+    "id": "7oICo",
+    "fen": "2r5/3br1pk/1pp4p/p3nn1R/4N1p1/1B1NP3/PP2KP2/6R1 w - - 0 32",
+    "line": [
+      "e4g5",
+      "h7h8",
+      "d3e5"
+    ],
+    "theme": "Pin",
+    "level": 2
+  },
+  "1MRew": {
+    "id": "1MRew",
+    "fen": "6k1/1Q5p/2p1Rp2/1p1p2r1/p2P3N/2P2KP1/PP1q4/8 b - - 0 35",
+    "line": [
+      "d2d3"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "1MRew",
+      "FEN": "6k1/1Q5p/2p1np2/1p1p2r1/p2P3N/2P2KP1/PP1q4/4R3 w - - 6 35",
+      "Moves": "e1e6 d2d3 f3f2 d3g3 f2e2 g3g4 e2d2 g4e6",
+      "Rating": "2160",
+      "RatingDeviation": "79",
+      "Popularity": "95",
+      "NbPlays": "1717",
+      "Themes": "crushing endgame fork veryLong",
+      "GameUrl": "https://lichess.org/game/BJ5r1tEJ#69",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "19aqJ": {
+    "id": "19aqJ",
+    "fen": "r2q1rk1/p1p3pp/1p3B2/5P2/7P/2PB4/PPb2P2/2K3R1 w - - 0 22",
+    "line": [
+      "d3c4"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "19aqJ",
+      "FEN": "r2q1rk1/p1p3pp/1p3B2/5P2/7P/2PB4/PPQ2P2/2Kb2R1 b - - 0 21",
+      "Moves": "d1c2 d3c4 f8f7 g1g7 g8h8 g7f7 d8f6 f7f6",
+      "Rating": "2263",
+      "RatingDeviation": "93",
+      "Popularity": "90",
+      "NbPlays": "541",
+      "Themes": "crushing deflection discoveredAttack discoveredCheck kingsideAttack middlegame pin veryLong",
+      "GameUrl": "https://lichess.org/game/Mq5LIEMd/black#42",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0waCG": {
+    "id": "0waCG",
+    "fen": "2rr3k/1p3p1P/4p3/3pPp1P/1qpQ4/1p2P3/4K3/3R2R1 w - - 0 32",
+    "line": [
+      "d4h4"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0waCG",
+      "FEN": "2rr3k/1p3p1P/4pp2/3pP2P/1qpQ4/1p2P3/4K3/3R2R1 b - - 3 31",
+      "Moves": "f6f5 d4h4 h8h7 h5h6 d8g8 g1g7 g8g7 h6g7",
+      "Rating": "2803",
+      "RatingDeviation": "90",
+      "Popularity": "92",
+      "NbPlays": "779",
+      "Themes": "advancedPawn collinearMove crushing discoveredAttack discoveredCheck endgame exposedKing master veryLong",
+      "GameUrl": "https://lichess.org/game/x67u31nL/black#62",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0GuTM": {
+    "id": "0GuTM",
+    "fen": "5rk1/1R5p/2p3p1/3p4/P2P2P1/3r4/6P1/R5K1 w - - 1 25",
+    "line": [
+      "a4a5"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0GuTM",
+      "FEN": "5rk1/1R5p/2p3p1/3p4/P2P2P1/2r5/6P1/R5K1 b - - 0 24",
+      "Moves": "c3d3 a4a5 d3d2 a1e1 d2a2 e1e7",
+      "Rating": "2697",
+      "RatingDeviation": "89",
+      "Popularity": "92",
+      "NbPlays": "1886",
+      "Themes": "crushing endgame long quietMove rookEndgame",
+      "GameUrl": "https://lichess.org/game/xlPWFbUi/black#48",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "ladder2-4": {
+    "id": "ladder2-4",
+    "fen": "2k5/8/8/7r/8/8/r7/4K3 b - - 1 1",
+    "line": [
+      "h5h1"
+    ],
+    "theme": "Ladder mate",
+    "level": 1
+  },
+  "kSGWg": {
+    "id": "kSGWg",
+    "fen": "r1b1qr2/p4ppk/1p2Nn2/3n4/3P1B2/6Q1/P1P2PPP/R4RK1 w - - 1 17",
+    "line": [
+      "g3g7"
+    ],
+    "theme": "Mate in 1",
+    "level": 1
+  },
+  "ZxSAC": {
+    "id": "ZxSAC",
+    "fen": "rnb4r/pp1kp1b1/7p/2qp3Q/3NnP2/2P5/PP3PPP/RN2KB1R w KQ - 4 14",
+    "line": [
+      "h5g4",
+      "d7d8",
+      "g4g7"
+    ],
+    "theme": "Fork",
+    "level": 2
+  },
+  "9A10G": {
+    "id": "9A10G",
+    "fen": "4r1k1/pp2r1q1/6Q1/8/4B1p1/P2PR2p/1PP3P1/6K1 w - - 2 45",
+    "line": [
+      "e4d5",
+      "g8f8",
+      "g6f5"
+    ],
+    "theme": "Pin",
+    "level": 2
+  },
+  "0jlig": {
+    "id": "0jlig",
+    "fen": "2rnk3/pp1b3p/3qpB2/5B2/4Qn2/PP3N2/2P2PrP/R3RK2 b - - 1 21",
+    "line": [
+      "c8c2"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0jlig",
+      "FEN": "2rnk3/pp1b3p/3qpB2/5B2/4Qn2/PP3N2/2P2PrP/R3R1K1 w - - 0 21",
+      "Moves": "g1f1 c8c2 e4c2 d7b5 e1e2 b5e2",
+      "Rating": "2341",
+      "RatingDeviation": "75",
+      "Popularity": "100",
+      "NbPlays": "386",
+      "Themes": "crushing long middlegame sacrifice",
+      "GameUrl": "https://lichess.org/game/53hINBL9#41",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "01aGQ": {
+    "id": "01aGQ",
+    "fen": "1Q6/p5k1/2q4p/1p4p1/4R3/2P3P1/r6P/6K1 w - - 2 37",
+    "line": [
+      "e4e7"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "01aGQ",
+      "FEN": "1Q4k1/p7/2q4p/1p4p1/4R3/2P3P1/r6P/6K1 b - - 1 36",
+      "Moves": "g8g7 e4e7 g7g6 b8g8 g6h5 g8f7 h5g4 h2h3 g4g3 e7e3 g3h4 f7a2",
+      "Rating": "2275",
+      "RatingDeviation": "91",
+      "Popularity": "90",
+      "NbPlays": "1263",
+      "Themes": "crushing endgame fork veryLong",
+      "GameUrl": "https://lichess.org/game/nT9AptbY/black#72",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1H4aU": {
+    "id": "1H4aU",
+    "fen": "2k5/pp4p1/8/3rP1R1/3P2p1/4B2q/PP2KR2/8 w - - 1 34",
+    "line": [
+      "e5e6"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1H4aU",
+      "FEN": "2k5/pp4p1/8/3rP1R1/3P2p1/4B1q1/PP2KR2/8 b - - 0 33",
+      "Moves": "g3h3 e5e6 d5g5 f2f8 c8c7 e6e7",
+      "Rating": "2760",
+      "RatingDeviation": "93",
+      "Popularity": "93",
+      "NbPlays": "1446",
+      "Themes": "advancedPawn advantage endgame long sacrifice",
+      "GameUrl": "https://lichess.org/game/SEH9esRS/black#66",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0jpa8": {
+    "id": "0jpa8",
+    "fen": "8/2q2k1p/1p1p2pb/1PnPp2n/2N1P1Q1/2N3P1/1B4KP/8 w - - 7 32",
+    "line": [
+      "g4c8"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0jpa8",
+      "FEN": "6k1/2q4p/1p1p2pb/1PnPp2n/2N1P1Q1/2N3P1/1B4KP/8 b - - 6 31",
+      "Moves": "g8f7 g4c8 c7c8 c4d6 f7e7 d6c8",
+      "Rating": "2700",
+      "RatingDeviation": "92",
+      "Popularity": "93",
+      "NbPlays": "2587",
+      "Themes": "attraction crushing deflection fork long middlegame sacrifice",
+      "GameUrl": "https://lichess.org/game/wALjjan3/black#62",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "ladder2-1": {
+    "id": "ladder2-1",
+    "fen": "5k2/7R/8/8/8/8/R7/3K4 w - - 0 1",
+    "line": [
+      "a2a8"
+    ],
+    "theme": "Ladder mate",
+    "level": 1
+  },
+  "90esT": {
+    "id": "90esT",
+    "fen": "8/4r1pp/1pN1kp2/1Pn1p3/6P1/2P5/1r3P1P/3R2K1 w - - 0 27",
+    "line": [
+      "c6d8"
+    ],
+    "theme": "Mate in 1",
+    "level": 1
+  },
+  "Hsw4O": {
+    "id": "Hsw4O",
+    "fen": "1r4k1/3b1rpp/p4p1B/2pq1P2/3pp2P/1P3RQ1/P5P1/4R2K w - - 0 29",
+    "line": [
+      "g3b8",
+      "f7f8",
+      "b8g3"
+    ],
+    "theme": "Pin",
+    "level": 2
+  },
+  "f7NfX": {
+    "id": "f7NfX",
+    "fen": "6k1/5p1p/4q1p1/p1Pp4/K7/2PQ2B1/4r3/6R1 b - - 0 36",
+    "line": [
+      "e6c6",
+      "d3b5",
+      "e2a2"
+    ],
+    "theme": "Pin",
+    "level": 2
+  },
+  "0YS0f": {
+    "id": "0YS0f",
+    "fen": "4r1k1/4bppp/1PP1p3/3p4/2b5/4Bq2/1RQ2P1P/4K1R1 b - - 0 25",
+    "line": [
+      "e8a8"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0YS0f",
+      "FEN": "4r1k1/4bppp/2P1p3/1P1p4/2b5/4Bq2/1RQ2P1P/4K1R1 w - - 2 25",
+      "Moves": "b5b6 e8a8 c2d1 a8a1 e1d2 a1d1",
+      "Rating": "2343",
+      "RatingDeviation": "76",
+      "Popularity": "94",
+      "NbPlays": "986",
+      "Themes": "crushing long master middlegame pin quietMove",
+      "GameUrl": "https://lichess.org/game/EsrdwfAf#49",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0IxiY": {
+    "id": "0IxiY",
+    "fen": "r2qkb1r/pp2pppp/3p1n2/2p5/2B1P3/1QP5/PP1P1P1P/RNB1nK2 w kq - 0 10",
+    "line": [
+      "c4f7"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0IxiY",
+      "FEN": "r2qkb1r/pp2pppp/3p1n2/2p5/2B1P3/1QP2n2/PP1P1P1P/RNB1RK2 b kq - 1 9",
+      "Moves": "f3e1 c4f7 e8d7 b3b7 d8c7 f7e6 d7e6 b7c7",
+      "Rating": "2184",
+      "RatingDeviation": "76",
+      "Popularity": "94",
+      "NbPlays": "10206",
+      "Themes": "attackingF2F7 crushing deflection middlegame veryLong",
+      "GameUrl": "https://lichess.org/game/fiUurzzF/black#18",
+      "OpeningTags": "Sicilian_Defense Sicilian_Defense_Modern_Variations",
+      "DailyDate": ""
+    }
+  },
+  "1Wi86": {
+    "id": "1Wi86",
+    "fen": "6k1/4q3/8/1p2BQpP/p1p5/P2r4/1P4PK/8 w - - 3 44",
+    "line": [
+      "h5h6"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1Wi86",
+      "FEN": "6k1/q7/8/1p2BQpP/p1p5/P2r4/1P4PK/8 b - - 2 43",
+      "Moves": "a7e7 h5h6 e7f7 f5f7 g8f7 h6h7",
+      "Rating": "2722",
+      "RatingDeviation": "89",
+      "Popularity": "93",
+      "NbPlays": "609",
+      "Themes": "advancedPawn crushing endgame exposedKing long",
+      "GameUrl": "https://lichess.org/game/eYioS1kB/black#86",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0DdVI": {
+    "id": "0DdVI",
+    "fen": "4k2r/1pq2p2/p3ppp1/2p5/6Q1/1P2R2P/P1r2PP1/R5K1 w k - 0 21",
+    "line": [
+      "g4d1"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0DdVI",
+      "FEN": "4k2r/1pq2p2/p3ppp1/2p5/6Q1/1P2R2P/P1Pr1PP1/R5K1 b k - 3 20",
+      "Moves": "d2c2 g4d1 c2b2 d1c1 b2f2 g1f2",
+      "Rating": "2855",
+      "RatingDeviation": "88",
+      "Popularity": "91",
+      "NbPlays": "2716",
+      "Themes": "advantage endgame long trappedPiece",
+      "GameUrl": "https://lichess.org/game/fZyZIGjp/black#40",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "ladder2-8": {
+    "id": "ladder2-8",
+    "fen": "1k6/8/8/3r4/8/8/1r6/5K2 b - - 1 1",
+    "line": [
+      "d5d1"
+    ],
+    "theme": "Ladder mate",
+    "level": 1
+  },
+  "gCDgx": {
+    "id": "gCDgx",
+    "fen": "8/3R4/P3pkp1/1B3p1p/6nP/5KP1/2r2R2/8 b - - 0 38",
+    "line": [
+      "c2f2"
+    ],
+    "theme": "Mate in 1",
+    "level": 1
+  },
+  "V0Iw7": {
+    "id": "V0Iw7",
+    "fen": "2kr1b1r/p4ppp/2p5/n7/1q2Qp2/2NP4/PPP2PPP/R3KB1R b KQ - 0 16",
+    "line": [
+      "b4b2",
+      "e4f5",
+      "d8d7"
+    ],
+    "theme": "Fork",
+    "level": 2
+  },
+  "xA6Db": {
+    "id": "xA6Db",
+    "fen": "r1b2rk1/1pp1nppp/p7/1Qb1n2q/3N4/2P1BN1P/PP2B1P1/R4RK1 w - - 0 18",
+    "line": [
+      "b5c5",
+      "e5f3",
+      "d4f3"
+    ],
+    "theme": "Hanging Piece",
+    "level": 2
+  },
+  "15paP": {
+    "id": "15paP",
+    "fen": "2kr2nr/pp3ppp/2n5/q2PN3/1b4b1/2N1B3/PP2BPPP/R2QK2R b KQ - 0 11",
+    "line": [
+      "b4c3"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "15paP",
+      "FEN": "2kr2nr/pp3ppp/2n5/q2Pp3/1b4b1/2N1BN2/PP2BPPP/R2QK2R w KQ - 1 11",
+      "Moves": "f3e5 b4c3 b2c3 a5c3 e1f1 g4e2",
+      "Rating": "2282",
+      "RatingDeviation": "82",
+      "Popularity": "92",
+      "NbPlays": "6272",
+      "Themes": "crushing fork long middlegame",
+      "GameUrl": "https://lichess.org/game/8X0wGd7j#21",
+      "OpeningTags": "Sicilian_Defense Sicilian_Defense_Alapin_Variation",
+      "DailyDate": ""
+    }
+  },
+  "1Pvqf": {
+    "id": "1Pvqf",
+    "fen": "3r3k/2p2Qp1/p4p1p/4b3/8/1P1qB2P/P4PP1/4R1K1 b - - 4 31",
+    "line": [
+      "d3e2"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "1Pvqf",
+      "FEN": "3r3k/2p3p1/p4p1p/4b3/2Q5/1P1qB2P/P4PP1/4R1K1 w - - 3 31",
+      "Moves": "c4f7 d3e2 f7f8 h8h7 f8b4 d8d1",
+      "Rating": "2249",
+      "RatingDeviation": "75",
+      "Popularity": "91",
+      "NbPlays": "1290",
+      "Themes": "crushing endgame long pin",
+      "GameUrl": "https://lichess.org/game/RIVcLBtf#61",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1RbNI": {
+    "id": "1RbNI",
+    "fen": "2krq2r/ppp2p2/3b4/3N2p1/2PBn1b1/6P1/PP2PPB1/3RQRK1 b - - 1 16",
+    "line": [
+      "f7f6"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1RbNI",
+      "FEN": "2krq2r/ppp2p2/3b4/3N2p1/2PBn1b1/6P1/PP2PPB1/R3QRK1 w - - 0 16",
+      "Moves": "a1d1 f7f6 d5f6 e4f6 d4f6 e8h5 f6h8 d8h8",
+      "Rating": "2682",
+      "RatingDeviation": "90",
+      "Popularity": "94",
+      "NbPlays": "882",
+      "Themes": "crushing middlegame quietMove sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/B87MNZA8#31",
+      "OpeningTags": "Englund_Gambit_Complex Englund_Gambit_Complex_Hartlaub-Charlick_Gambit",
+      "DailyDate": ""
+    }
+  },
+  "0ZoV2": {
+    "id": "0ZoV2",
+    "fen": "3rr1k1/p4ppp/6q1/6Q1/5Pn1/4B3/PPP3PP/RN2R1K1 b - - 4 20",
+    "line": [
+      "g6b6"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0ZoV2",
+      "FEN": "3rr1k1/p4ppp/6q1/3Q4/5Pn1/4B3/PPP3PP/RN2R1K1 w - - 3 20",
+      "Moves": "d5g5 g6b6 g5g4 e8e3 e1e3 b6e3",
+      "Rating": "2728",
+      "RatingDeviation": "94",
+      "Popularity": "91",
+      "NbPlays": "411",
+      "Themes": "advantage kingsideAttack long middlegame",
+      "GameUrl": "https://lichess.org/game/LkYaboP5#39",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "ladder2-3": {
+    "id": "ladder2-3",
+    "fen": "3k4/R7/8/8/7R/8/8/2K5 w - - 0 1",
+    "line": [
+      "h4h8"
+    ],
+    "theme": "Ladder mate",
+    "level": 1
+  },
+  "c7nym": {
+    "id": "c7nym",
+    "fen": "4rk2/p3n1p1/1p3pbp/2p1N3/3p1n2/PB1P2NP/1PP2PP1/4R1K1 w - - 0 25",
+    "line": [
+      "e5d7"
+    ],
+    "theme": "Mate in 1",
+    "level": 1
+  },
+  "3NJLr": {
+    "id": "3NJLr",
+    "fen": "r4rk1/5p2/p5nR/1p6/4P1q1/1P6/1PP1n2Q/1K5R w - - 0 29",
+    "line": [
+      "h6g6",
+      "f7g6",
+      "h2h7"
+    ],
+    "theme": "Mate in 2",
+    "level": 2
+  },
+  "0nSnt": {
+    "id": "0nSnt",
+    "fen": "r2Q2nr/kp1b1p1p/1pp3q1/4p3/4P3/1P2B3/P1P2PPP/2K5 w - - 0 21",
+    "line": [
+      "d8b6"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0nSnt",
+      "FEN": "r1bQ2nr/kp1R1p1p/1pp3q1/4p3/4P3/1P2B3/P1P2PPP/2K5 b - - 7 20",
+      "Moves": "c8d7 d8b6 a7b8 b6d8 d7c8 e3b6 g6g5 d8g5",
+      "Rating": "2203",
+      "RatingDeviation": "80",
+      "Popularity": "91",
+      "NbPlays": "559",
+      "Themes": "clearance crushing fork middlegame quietMove veryLong",
+      "GameUrl": "https://lichess.org/game/Q7ZuEiZ5/black#40",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0gkhq": {
+    "id": "0gkhq",
+    "fen": "r1b3k1/pp4pp/3Np3/2p1r3/2P2p2/P2Q1P2/1P2q3/2KR2R1 w - - 4 26",
+    "line": [
+      "g1g7"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0gkhq",
+      "FEN": "r1b3k1/pp4pp/3Np3/2p1r3/2P2p2/P2Q1P2/1P5q/2KR2R1 b - - 3 25",
+      "Moves": "h2e2 g1g7 g8g7 d1g1 g7f8 d3h7 e2e3 c1c2",
+      "Rating": "2163",
+      "RatingDeviation": "77",
+      "Popularity": "91",
+      "NbPlays": "2679",
+      "Themes": "attraction crushing defensiveMove deflection kingsideAttack middlegame sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/E0vfRAD8/black#50",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0FRVw": {
+    "id": "0FRVw",
+    "fen": "4r2k/5Qp1/p3pn1p/8/3N4/1r1q1P2/7P/2R2R1K w - - 5 47",
+    "line": [
+      "f1g1"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0FRVw",
+      "FEN": "4r2k/5Qp1/p3pn1p/5q2/3N4/1r3P2/7P/2R2R1K b - - 4 46",
+      "Moves": "f5d3 f1g1 e8g8 c1c8 d3h7 c8g8 h7g8 f7g8 h8g8 d4b3",
+      "Rating": "2664",
+      "RatingDeviation": "87",
+      "Popularity": "94",
+      "NbPlays": "1302",
+      "Themes": "advantage master middlegame veryLong",
+      "GameUrl": "https://lichess.org/game/e1hnosli/black#92",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0wE7b": {
+    "id": "0wE7b",
+    "fen": "r2q1r1k/p1p3p1/3bB2B/2p5/8/2Q5/PPP2PPP/R5K1 b - - 0 17",
+    "line": [
+      "d8f6"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0wE7b",
+      "FEN": "r2q1r1k/p1p3p1/3bB2p/2p5/8/2Q5/PPPB1PPP/R5K1 w - - 1 17",
+      "Moves": "d2h6 d8f6 c3f6 f8f6 e6d5 c7c6",
+      "Rating": "2686",
+      "RatingDeviation": "92",
+      "Popularity": "94",
+      "NbPlays": "1936",
+      "Themes": "advantage fork long middlegame",
+      "GameUrl": "https://lichess.org/game/kvk4nohA#33",
+      "OpeningTags": "Scotch_Game Scotch_Game_Classical_Variation",
+      "DailyDate": ""
+    }
+  },
+  "ladder2-6": {
+    "id": "ladder2-6",
+    "fen": "7k/8/8/8/5r2/8/4r3/2K5 b - - 1 1",
+    "line": [
+      "f4f1"
+    ],
+    "theme": "Ladder mate",
+    "level": 1
+  },
+  "gLyga": {
+    "id": "gLyga",
+    "fen": "3r4/pb2b3/1p3n1p/1Pp1kPpP/P3P3/2N5/2P2B2/3R2K1 w - - 3 31",
+    "line": [
+      "f2g3"
+    ],
+    "theme": "Mate in 1",
+    "level": 1
+  },
+  "16DqQ": {
+    "id": "16DqQ",
+    "fen": "q5k1/3r3p/3BpQpP/3bPp2/2pP1P2/1p4R1/6P1/6K1 w - - 2 37",
+    "line": [
+      "d6e7"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "16DqQ",
+      "FEN": "q5k1/3r3p/3BpQpP/4Pp2/2pPbP2/1p4R1/6P1/6K1 b - - 1 36",
+      "Moves": "e4d5 d6e7 d7e7 f6e7 a8f8 g3g6 h7g6 h6h7 g8h8 e7f8",
+      "Rating": "2266",
+      "RatingDeviation": "80",
+      "Popularity": "100",
+      "NbPlays": "189",
+      "Themes": "advancedPawn crushing deflection endgame quietMove sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/mEIgQOPD/black#72",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0Fcc9": {
+    "id": "0Fcc9",
+    "fen": "2kr3r/5pp1/pp1p1n2/2PP4/4qP1b/P3Q3/3KB2P/2R4R w - - 0 26",
+    "line": [
+      "c5d6"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0Fcc9",
+      "FEN": "2kr3r/4qpp1/pp1p1n2/2PP4/4NP1b/P3Q3/3KB2P/2R4R b - - 0 25",
+      "Moves": "e7e4 c5d6 c8d7 c1c7 d7e8 c7e7 e8f8 e7e4 f6e4 e3e4",
+      "Rating": "2327",
+      "RatingDeviation": "92",
+      "Popularity": "90",
+      "NbPlays": "762",
+      "Themes": "crushing discoveredAttack discoveredCheck exposedKing fork middlegame veryLong",
+      "GameUrl": "https://lichess.org/game/1ynjmjv2/black#50",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "08lNe": {
+    "id": "08lNe",
+    "fen": "3r1b2/p4kpQ/q7/Ppp2P2/2p5/2Pp2P1/6bP/R4RK1 w - - 0 25",
+    "line": [
+      "f5f6"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "08lNe",
+      "FEN": "3rkb2/p4PpQ/q7/Ppp2P2/2p5/2Pp2P1/6bP/R4RK1 b - - 0 24",
+      "Moves": "e8f7 f5f6 g2f1 f6g7 f8g7 a1f1 a6f6 f1f6 f7f6 h7h4 f6e6 h4d8",
+      "Rating": "2723",
+      "RatingDeviation": "85",
+      "Popularity": "94",
+      "NbPlays": "750",
+      "Themes": "advancedPawn attraction crushing middlegame pin sacrifice skewer veryLong",
+      "GameUrl": "https://lichess.org/game/wdo5VgSY/black#48",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "16v61": {
+    "id": "16v61",
+    "fen": "4rr1k/pp2Nppp/2p2n2/q3nQ2/7R/1B2P3/PP3PPP/5RK1 w - - 8 21",
+    "line": [
+      "b3c2"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "16v61",
+      "FEN": "r4r1k/pp2Nppp/2p2n2/q3nQ2/7R/1B2P3/PP3PPP/5RK1 b - - 7 20",
+      "Moves": "a8e8 b3c2 e8e7 h4h7 h8g8 h7g7 g8g7 f5g5 e5g6 g5a5",
+      "Rating": "2682",
+      "RatingDeviation": "84",
+      "Popularity": "92",
+      "NbPlays": "1128",
+      "Themes": "advantage attraction kingsideAttack master masterVsMaster middlegame quietMove sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/3hL2Y1KM/black#40",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "ladder2-7": {
+    "id": "ladder2-7",
+    "fen": "k7/7R/8/8/8/2R5/8/5K2 w - - 0 1",
+    "line": [
+      "c3c8"
+    ],
+    "theme": "Ladder mate",
+    "level": 1
+  },
+  "WMlHx": {
+    "id": "WMlHx",
+    "fen": "r1b2k1r/ppQp2pp/8/8/8/1B4K1/P5PP/1N3q2 w - - 0 19",
+    "line": [
+      "c7d8"
+    ],
+    "theme": "Mate in 1",
+    "level": 1
+  },
+  "11ea6": {
+    "id": "11ea6",
+    "fen": "7r/1p4R1/r2nk3/p1q1pp1p/8/7Q/PPP3PP/3R3K w - - 0 32",
+    "line": [
+      "h3b3"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "11ea6",
+      "FEN": "7r/1p4Rp/r2nk3/p1q1pp2/8/7Q/PPP3PP/3R3K b - - 1 31",
+      "Moves": "h7h5 h3b3 c5c4 d1d6 e6d6 b3c4",
+      "Rating": "2335",
+      "RatingDeviation": "77",
+      "Popularity": "97",
+      "NbPlays": "727",
+      "Themes": "crushing deflection long middlegame",
+      "GameUrl": "https://lichess.org/game/fiPgRNvQ/black#62",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1YE7O": {
+    "id": "1YE7O",
+    "fen": "r5k1/pb3p2/1pnBp1p1/2q3N1/2P3n1/P2Q4/1P3PPP/R3R1K1 b - - 1 21",
+    "line": [
+      "c5f2"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "1YE7O",
+      "FEN": "r5k1/pb3p2/1pn1p1p1/2q3N1/2P3n1/P2Q2B1/1P3PPP/R3R1K1 w - - 0 21",
+      "Moves": "g3d6 c5f2 g1h1 f2e1 a1e1 g4f2 h1g1 f2d3",
+      "Rating": "2280",
+      "RatingDeviation": "79",
+      "Popularity": "91",
+      "NbPlays": "4780",
+      "Themes": "crushing fork middlegame sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/VAnvHRYT#41",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1cwOC": {
+    "id": "1cwOC",
+    "fen": "4r1k1/1Q3pp1/p3p2p/4n3/N1P1B3/1P2q3/P4rPP/2R2R1K b - - 5 29",
+    "line": [
+      "e3f4"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1cwOC",
+      "FEN": "4r1k1/1Q3pp1/p3p2p/4n3/2P1B3/1PN1q3/P4rPP/2R2R1K w - - 4 29",
+      "Moves": "c3a4 e3f4 h1g1 e5g4 g2g3 f4e3 b7b6 f2f1",
+      "Rating": "2698",
+      "RatingDeviation": "88",
+      "Popularity": "92",
+      "NbPlays": "1306",
+      "Themes": "crushing discoveredCheck doubleCheck kingsideAttack middlegame veryLong",
+      "GameUrl": "https://lichess.org/game/Ql7aZaOb#57",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1KBLC": {
+    "id": "1KBLC",
+    "fen": "8/2kp2Q1/p3p3/1pb2p2/4q3/1PPr4/PBN5/2K2R2 b - - 7 35",
+    "line": [
+      "e4e2"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1KBLC",
+      "FEN": "6Q1/2kp4/p3p3/1pb2p2/4q3/1PPr4/PBN5/2K2R2 w - - 6 35",
+      "Moves": "g8g7 e4e2 f1e1 c5e3 c1b1 d3d1 b2c1 e3c1 e1d1 e2d1",
+      "Rating": "2701",
+      "RatingDeviation": "89",
+      "Popularity": "95",
+      "NbPlays": "437",
+      "Themes": "advantage exposedKing middlegame veryLong",
+      "GameUrl": "https://lichess.org/game/8BrRSM4u#69",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "ladder2-2": {
+    "id": "ladder2-2",
+    "fen": "2k5/1r6/8/8/8/8/7r/4K3 b - - 1 1",
+    "line": [
+      "b7b1"
+    ],
+    "theme": "Ladder mate",
+    "level": 1
+  },
+  "UAyvA": {
+    "id": "UAyvA",
+    "fen": "7k/pb1r3P/1p5Q/4pq2/5pR1/5P2/P5P1/3q2RK w - - 1 40",
+    "line": [
+      "g4g8"
+    ],
+    "theme": "Mate in 1",
+    "level": 1
+  },
+  "10Ksv": {
+    "id": "10Ksv",
+    "fen": "r1b2r1k/pp4pp/2p5/2qn1pB1/4p2Q/1BP5/P1P2PPP/1K1RR3 w - - 6 20",
+    "line": [
+      "d1d5"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "10Ksv",
+      "FEN": "r1b2r1k/pp4pp/2p2n2/2q2pB1/4p2Q/1BP5/P1P2PPP/1K1RR3 b - - 5 19",
+      "Moves": "f6d5 d1d5 c6d5 g5e7 c5c3 e1e3",
+      "Rating": "2219",
+      "RatingDeviation": "76",
+      "Popularity": "94",
+      "NbPlays": "3348",
+      "Themes": "crushing fork long middlegame sacrifice",
+      "GameUrl": "https://lichess.org/game/S26lAp45/black#38",
+      "OpeningTags": "Queens_Pawn_Game Queens_Pawn_Game_Other_variations",
+      "DailyDate": ""
+    }
+  },
+  "0MbPR": {
+    "id": "0MbPR",
+    "fen": "r3rk2/2p2ppQ/pp6/2p1q3/P7/1P3P2/2P2P1P/R4R1K w - - 0 24",
+    "line": [
+      "a1e1"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0MbPR",
+      "FEN": "r3rk2/2p2ppQ/pp6/2p1P1q1/P7/1P3P2/2P2P1P/R4R1K b - - 2 23",
+      "Moves": "g5e5 a1e1 e5e1 h7h8 f8e7 f1e1",
+      "Rating": "2240",
+      "RatingDeviation": "78",
+      "Popularity": "92",
+      "NbPlays": "1412",
+      "Themes": "crushing endgame interference intermezzo long sacrifice",
+      "GameUrl": "https://lichess.org/game/Pkk68h0b/black#46",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0fJXj": {
+    "id": "0fJXj",
+    "fen": "2r1r1k1/5ppp/8/pQP5/4q3/P3B2P/5P2/R1K1R3 b - - 0 32",
+    "line": [
+      "c8b8"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0fJXj",
+      "FEN": "2r1r1k1/5ppp/8/pQ6/2P1q3/P3B2P/5P2/R1K1R3 w - - 3 32",
+      "Moves": "c4c5 c8b8 b5f1 e4e5 a1a2 e5c3",
+      "Rating": "2700",
+      "RatingDeviation": "87",
+      "Popularity": "91",
+      "NbPlays": "1585",
+      "Themes": "crushing long middlegame",
+      "GameUrl": "https://lichess.org/game/6UsuQFIA#63",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0jCrO": {
+    "id": "0jCrO",
+    "fen": "r1b1k2r/p1pp1p1p/7p/1B2q3/8/1QP1P2P/P1P2PP1/R3K2R b KQkq - 0 15",
+    "line": [
+      "a8b8"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0jCrO",
+      "FEN": "r1b1k2r/p1pp1p1p/7p/1p2q3/8/1QP1P2P/P1P2PP1/R3KB1R w KQkq - 0 15",
+      "Moves": "f1b5 a8b8 b5d7 e8e7 b3a3 e7d7",
+      "Rating": "2742",
+      "RatingDeviation": "89",
+      "Popularity": "93",
+      "NbPlays": "827",
+      "Themes": "advantage defensiveMove long middlegame",
+      "GameUrl": "https://lichess.org/game/bcUJ7Ycd#29",
+      "OpeningTags": "Indian_Defense Indian_Defense_Maddigan_Gambit",
+      "DailyDate": ""
+    }
+  },
+  "0tRlN": {
+    "id": "0tRlN",
+    "fen": "3q4/Q4pkp/6p1/4R3/P7/2K1PB2/3r2PP/8 b - - 6 33",
+    "line": [
+      "d8d3"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0tRlN",
+      "FEN": "3q4/Q4pkp/4R1p1/8/P7/2K1PB2/3r2PP/8 w - - 5 33",
+      "Moves": "e6e5 d8d3 c3b4 d2b2 b4c5 b2c2 c5b6 d3d6 b6a5 d6e5",
+      "Rating": "2254",
+      "RatingDeviation": "76",
+      "Popularity": "100",
+      "NbPlays": "109",
+      "Themes": "crushing endgame exposedKing fork veryLong",
+      "GameUrl": "https://lichess.org/game/Zjrco2Sj#65",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "13oPu": {
+    "id": "13oPu",
+    "fen": "5rk1/5ppp/2q5/2ppQ3/4n3/2P1PN1P/1P2KPP1/3R4 b - - 3 22",
+    "line": [
+      "c6b5"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "13oPu",
+      "FEN": "5rk1/5ppp/2q5/2ppQ3/4n3/2P1PN1P/1P2KPP1/R7 w - - 2 22",
+      "Moves": "a1d1 c6b5 c3c4 b5c4 e2e1 c4c2 f3d2 e4f2 e1f2 c2d1",
+      "Rating": "2199",
+      "RatingDeviation": "75",
+      "Popularity": "92",
+      "NbPlays": "4971",
+      "Themes": "attackingF2F7 crushing deflection endgame veryLong",
+      "GameUrl": "https://lichess.org/game/5y3broXg#43",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0J7tR": {
+    "id": "0J7tR",
+    "fen": "5rk1/2p3p1/p5qp/1p1N1n2/3P1P2/2PQr1BP/PPB3PK/8 w - - 1 34",
+    "line": [
+      "d3e3"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0J7tR",
+      "FEN": "5rk1/2p3p1/p5qp/1p1N1n2/3P1P2/2PQ2BP/PPB3PK/4r3 b - - 0 33",
+      "Moves": "e1e3 d3e3 f5e3 d5e7 g8f7 e7g6 e3c2 g6f8",
+      "Rating": "2262",
+      "RatingDeviation": "75",
+      "Popularity": "93",
+      "NbPlays": "4104",
+      "Themes": "crushing fork middlegame sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/zph4RyDe/black#66",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "06Vhm": {
+    "id": "06Vhm",
+    "fen": "6k1/2p4p/1bn3p1/3p1nPb/2p1p2q/2Q1P3/1B3PBN/5NK1 w - - 2 26",
+    "line": [
+      "c3h8"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "06Vhm",
+      "FEN": "6k1/2p1n2p/1bn3p1/3p2Pb/2p1p2q/2Q1P3/1B3PBN/5NK1 b - - 1 25",
+      "Moves": "e7f5 c3h8 g8f7 h8f6 f7e8 f6c6",
+      "Rating": "2205",
+      "RatingDeviation": "80",
+      "Popularity": "93",
+      "NbPlays": "10700",
+      "Themes": "crushing fork long middlegame",
+      "GameUrl": "https://lichess.org/game/2tWVf5xU/black#50",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0sOif": {
+    "id": "0sOif",
+    "fen": "2k5/ppp5/8/7n/P1NpPP2/3P3q/1PP1KRr1/R3Q3 b - - 4 26",
+    "line": [
+      "h3g4"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0sOif",
+      "FEN": "2k5/ppp5/8/7n/P1NpPP2/3P3q/1PP1K1r1/R3QR2 w - - 3 26",
+      "Moves": "f1f2 h3g4 e2d2 g4f4 d2d1 g2f2",
+      "Rating": "2273",
+      "RatingDeviation": "76",
+      "Popularity": "91",
+      "NbPlays": "907",
+      "Themes": "crushing long middlegame pin",
+      "GameUrl": "https://lichess.org/game/RNKPxFE7#51",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1f5KA": {
+    "id": "1f5KA",
+    "fen": "1q5r/npk1rp2/p1p2R2/3p1Q2/PP1P4/2P4P/6P1/3R2K1 w - - 10 29",
+    "line": [
+      "f6f7"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "1f5KA",
+      "FEN": "1q5r/np1krp2/p1p2R2/3p1Q2/PP1P4/2P4P/6P1/3R2K1 b - - 9 28",
+      "Moves": "d7c7 f6f7 b8e8 f5e5 c7d7 f7e7 e8e7 e5h8",
+      "Rating": "2173",
+      "RatingDeviation": "86",
+      "Popularity": "91",
+      "NbPlays": "583",
+      "Themes": "crushing fork middlegame pin veryLong",
+      "GameUrl": "https://lichess.org/game/RI6lGIA9/black#56",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0xP8W": {
+    "id": "0xP8W",
+    "fen": "7k/pp2Q2p/6p1/2pP4/3b4/3K4/Pq2R1PP/8 b - - 7 32",
+    "line": [
+      "c5c4"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0xP8W",
+      "FEN": "7k/pp2Q2p/6p1/2pP4/3b4/8/Pq1KR1PP/8 w - - 6 32",
+      "Moves": "d2d3 c5c4 d3e4 b2e2 e4d4 e2e7",
+      "Rating": "2215",
+      "RatingDeviation": "87",
+      "Popularity": "90",
+      "NbPlays": "2579",
+      "Themes": "crushing deflection endgame exposedKing long skewer",
+      "GameUrl": "https://lichess.org/game/3ULmW56f#63",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0DmeC": {
+    "id": "0DmeC",
+    "fen": "4rr2/3q1k2/pb1p1pp1/1p6/1PPp3Q/P7/8/5R1K w - - 0 37",
+    "line": [
+      "h4h7"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0DmeC",
+      "FEN": "4rr2/3q1kp1/pb1p1Np1/1p6/1PPp3Q/P7/8/5R1K b - - 0 36",
+      "Moves": "g7f6 h4h7 f7e6 f1e1 e6f5 h7d7",
+      "Rating": "2243",
+      "RatingDeviation": "79",
+      "Popularity": "93",
+      "NbPlays": "5300",
+      "Themes": "crushing deflection endgame long",
+      "GameUrl": "https://lichess.org/game/VeE2NysF/black#72",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0wsxz": {
+    "id": "0wsxz",
+    "fen": "r1b3k1/pppp1ppp/8/4rq2/1B6/7P/PPP3P1/R2QR1K1 w - - 0 20",
+    "line": [
+      "d1d5"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0wsxz",
+      "FEN": "r1b1r1k1/pppp1ppp/8/4Pq2/1B6/7P/PPP3P1/R2QR1K1 b - - 5 19",
+      "Moves": "e8e5 d1d5 d7d6 e1e5 f5e5 a1e1 c8e6 e1e5 e6d5 e5d5",
+      "Rating": "2653",
+      "RatingDeviation": "87",
+      "Popularity": "91",
+      "NbPlays": "3666",
+      "Themes": "advantage attraction clearance intermezzo middlegame veryLong",
+      "GameUrl": "https://lichess.org/game/0askyfIW/black#38",
+      "OpeningTags": "Scotch_Game Scotch_Game_Scotch_Gambit",
+      "DailyDate": ""
+    }
+  },
+  "08jQH": {
+    "id": "08jQH",
+    "fen": "1r3r1k/p4p1p/1n2p3/Q6N/2PP2P1/7P/4PP1q/2R1K3 w - - 3 24",
+    "line": [
+      "a5g5"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "08jQH",
+      "FEN": "1r3r2/p4pkp/1n2p3/Q6N/2PP2P1/7P/4PP1q/2R1K3 b - - 2 23",
+      "Moves": "g7h8 a5g5 h2h1 e1d2 b6c4 d2c3 h1c1 g5c1 f8c8 c1h6",
+      "Rating": "2820",
+      "RatingDeviation": "89",
+      "Popularity": "92",
+      "NbPlays": "591",
+      "Themes": "advantage middlegame quietMove veryLong",
+      "GameUrl": "https://lichess.org/game/sJPVNUQD/black#46",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1FZb4": {
+    "id": "1FZb4",
+    "fen": "5rk1/2RP1ppp/8/3p4/Pn6/8/2r4P/5R1K w - - 1 27",
+    "line": [
+      "f1c1"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1FZb4",
+      "FEN": "5rk1/2RP1ppp/2n5/3p4/P7/8/2r4P/5R1K b - - 0 26",
+      "Moves": "c6b4 f1c1 c2c1 c7c1 f8d8 c1c8",
+      "Rating": "2842",
+      "RatingDeviation": "94",
+      "Popularity": "100",
+      "NbPlays": "310",
+      "Themes": "advantage endgame long pin xRayAttack",
+      "GameUrl": "https://lichess.org/game/Qi9Evl5u/black#52",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "11Aa2": {
+    "id": "11Aa2",
+    "fen": "2Q5/6pk/5pp1/4p3/2P5/2n1qb1P/3R2PK/8 w - - 0 40",
+    "line": [
+      "d2d8"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "11Aa2",
+      "FEN": "2Q5/6pk/5pp1/4p3/2P5/2n1Bb1P/3R2PK/4q3 b - - 3 39",
+      "Moves": "e1e3 d2d8 h7h6 h3h4 g6g5 c8f5 e3f4 f5f4",
+      "Rating": "2737",
+      "RatingDeviation": "91",
+      "Popularity": "96",
+      "NbPlays": "494",
+      "Themes": "advantage endgame quietMove veryLong",
+      "GameUrl": "https://lichess.org/game/MaJajKWu/black#78",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "10vzK": {
+    "id": "10vzK",
+    "fen": "r2q1rk1/pQpbbpp1/2n2n1p/4p3/2B1P3/2P2N1P/PP3PP1/RNB1R1K1 b - - 0 12",
+    "line": [
+      "a7a6"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "10vzK",
+      "FEN": "r2q1rk1/pppbbpp1/2n2n1p/4p3/2B1P3/1QP2N1P/PP3PP1/RNB1R1K1 w - - 0 12",
+      "Moves": "b3b7 a7a6 b7b3 c6a5 b3d1 a5c4",
+      "Rating": "2729",
+      "RatingDeviation": "94",
+      "Popularity": "92",
+      "NbPlays": "1029",
+      "Themes": "advantage long opening quietMove",
+      "GameUrl": "https://lichess.org/game/MZebIc2V#23",
+      "OpeningTags": "Italian_Game Italian_Game_Anti-Fried_Liver_Defense",
+      "DailyDate": ""
+    }
+  },
+  "0VJRO": {
+    "id": "0VJRO",
+    "fen": "6k1/5pp1/7p/1Q1Pq1b1/8/P5P1/3p2PK/3R4 b - - 0 34",
+    "line": [
+      "g5f4"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0VJRO",
+      "FEN": "6k1/5pp1/7p/1pQPq1b1/8/P5P1/3p2PK/3R4 w - - 1 34",
+      "Moves": "c5b5 g5f4 g3f4 e5h5 h2g3 h5d1",
+      "Rating": "2882",
+      "RatingDeviation": "93",
+      "Popularity": "96",
+      "NbPlays": "519",
+      "Themes": "clearance crushing endgame fork long master sacrifice",
+      "GameUrl": "https://lichess.org/game/WwWykhOV#67",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1U6j1": {
+    "id": "1U6j1",
+    "fen": "7r/1k6/p6p/1ppb1ppq/4n3/Q1P2P1P/PP1r2PN/R3RBK1 b - - 0 23",
+    "line": [
+      "h5h4"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1U6j1",
+      "FEN": "7r/1k6/p6p/1ppb1ppq/4n3/Q1P4P/PP1r1PPN/R3RBK1 w - - 5 23",
+      "Moves": "f2f3 h5h4 f3e4 h4f2 g1h1 d5c4",
+      "Rating": "2644",
+      "RatingDeviation": "93",
+      "Popularity": "91",
+      "NbPlays": "2003",
+      "Themes": "crushing long middlegame sacrifice",
+      "GameUrl": "https://lichess.org/game/k4TUmTeY#45",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0ecG3": {
+    "id": "0ecG3",
+    "fen": "r1b4k/ppp3qn/2n1p1B1/3p2NQ/8/2P1b3/PPK3PP/R7 w - - 8 27",
+    "line": [
+      "a1f1"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0ecG3",
+      "FEN": "r1b4k/ppp3qn/2n1p1B1/3p2NQ/8/2P5/PPK2bPP/R7 b - - 7 26",
+      "Moves": "f2e3 a1f1 c8d7 f1f7 c6e5 f7g7",
+      "Rating": "2627",
+      "RatingDeviation": "89",
+      "Popularity": "100",
+      "NbPlays": "84",
+      "Themes": "advantage long middlegame quietMove",
+      "GameUrl": "https://lichess.org/game/g0TZsxVJ/black#52",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0rtaZ": {
+    "id": "0rtaZ",
+    "fen": "r4b1r/1p4pp/p1p3k1/4p3/2QnP3/3P2P1/PPP5/R1B1K3 b Q - 0 18",
+    "line": [
+      "b7b5"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0rtaZ",
+      "FEN": "r4b1r/1p4pp/p1p3k1/4p3/2QnP3/6P1/PPPP4/R1B1K3 w Q - 2 18",
+      "Moves": "d2d3 b7b5 c4c3 f8b4 c3b4 d4c2 e1d2 c2b4",
+      "Rating": "2258",
+      "RatingDeviation": "77",
+      "Popularity": "92",
+      "NbPlays": "11085",
+      "Themes": "attraction crushing deflection exposedKing fork middlegame pin sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/NmPKDLMG#35",
+      "OpeningTags": "Kings_Gambit Kings_Gambit_Other_variations",
+      "DailyDate": ""
+    }
+  },
+  "1T9oP": {
+    "id": "1T9oP",
+    "fen": "r4rk1/p1p2p1p/1p2p3/3q2p1/3N4/2P2nPK/PPQ2P2/R1B2R2 b - - 1 19",
+    "line": [
+      "g5g4"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "1T9oP",
+      "FEN": "r4rk1/p1p2p1p/1p2p3/3q2p1/8/1NP2nPK/PPQ2P2/R1B2R2 w - - 0 19",
+      "Moves": "b3d4 g5g4 h3g4 f3h2 g4h3 h2f1",
+      "Rating": "2158",
+      "RatingDeviation": "76",
+      "Popularity": "93",
+      "NbPlays": "6166",
+      "Themes": "attraction crushing fork long middlegame",
+      "GameUrl": "https://lichess.org/game/130AOdiX#37",
+      "OpeningTags": "Kings_Indian_Attack Kings_Indian_Attack_Other_variations",
+      "DailyDate": ""
+    }
+  },
+  "1ej7N": {
+    "id": "1ej7N",
+    "fen": "r3k2r/pp3pp1/2nbpn2/3p2qp/2PP4/1P3B2/PB1NQPPP/R4RK1 b kq - 0 12",
+    "line": [
+      "d6h2"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "1ej7N",
+      "FEN": "r3k2r/pp3pp1/2nbpn2/3p2qp/3P4/1P3B2/PBPNQPPP/R4RK1 w kq - 0 12",
+      "Moves": "c2c4 d6h2 g1h2 g5h4 h2g1 f6g4 e2e6 f7e6",
+      "Rating": "2278",
+      "RatingDeviation": "79",
+      "Popularity": "94",
+      "NbPlays": "1117",
+      "Themes": "attraction crushing kingsideAttack middlegame sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/n0ITDZvI#23",
+      "OpeningTags": "Caro-Kann_Defense Caro-Kann_Defense_Exchange_Variation",
+      "DailyDate": ""
+    }
+  },
+  "0Rpef": {
+    "id": "0Rpef",
+    "fen": "r3k2r/4npbp/p3b1p1/3p3P/1Q1N1q2/8/PPP2PP1/1K2RB1R w kq - 4 18",
+    "line": [
+      "b4a4"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0Rpef",
+      "FEN": "r1b1k2r/4npbp/p5p1/3p3P/1Q1N1q2/8/PPP2PP1/1K2RB1R b kq - 3 17",
+      "Moves": "c8e6 b4a4 e6d7 e1e7 e8e7 d4c6 d7c6 a4f4",
+      "Rating": "2276",
+      "RatingDeviation": "79",
+      "Popularity": "93",
+      "NbPlays": "3568",
+      "Themes": "attraction crushing discoveredAttack middlegame sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/9jWVyvCu/black#34",
+      "OpeningTags": "Benoni_Defense Benoni_Defense_Old_Benoni",
+      "DailyDate": ""
+    }
+  },
+  "0VD5d": {
+    "id": "0VD5d",
+    "fen": "r4rk1/3bppbp/pq3np1/1p1PB3/4P3/1P6/P4PPP/RN1QRBK1 b - - 0 15",
+    "line": [
+      "f6g4"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0VD5d",
+      "FEN": "r4rk1/3bppbp/pq3np1/1p1Pp3/4P3/1P6/PB3PPP/RN1QRBK1 w - - 0 15",
+      "Moves": "b2e5 f6g4 e5g7 b6f2 g1h1 f2h4",
+      "Rating": "2332",
+      "RatingDeviation": "80",
+      "Popularity": "92",
+      "NbPlays": "4736",
+      "Themes": "crushing kingsideAttack long middlegame sacrifice",
+      "GameUrl": "https://lichess.org/game/yZLi534K#29",
+      "OpeningTags": "Sicilian_Defense Sicilian_Defense_Alapin_Variation",
+      "DailyDate": ""
+    }
+  },
+  "0bnBl": {
+    "id": "0bnBl",
+    "fen": "3r2k1/pp5p/6p1/5p2/1QP1pP1q/3rP1RP/PP5K/6R1 b - - 2 31",
+    "line": [
+      "d3e3"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0bnBl",
+      "FEN": "3r2k1/pp5p/6p1/5p2/1QP1pP1q/3rP2P/PP4RK/6R1 w - - 1 31",
+      "Moves": "g2g3 d3e3 g3e3 h4f2 g1g2 f2e3",
+      "Rating": "2164",
+      "RatingDeviation": "83",
+      "Popularity": "91",
+      "NbPlays": "2275",
+      "Themes": "attraction crushing endgame fork long sacrifice",
+      "GameUrl": "https://lichess.org/game/VelBM1Qj#61",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "01A5W": {
+    "id": "01A5W",
+    "fen": "4r1k1/pp3p2/3p1Ppq/5P2/8/6RP/PP2rQ2/6RK w - - 3 40",
+    "line": [
+      "g3g6"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "01A5W",
+      "FEN": "4r1k1/pp3p2/3p1Ppq/5P2/4r3/6RP/PP3Q2/6RK b - - 2 39",
+      "Moves": "e4e2 g3g6 f7g6 f6f7 g8f7 f5g6 f7e7 f2e2",
+      "Rating": "2278",
+      "RatingDeviation": "76",
+      "Popularity": "92",
+      "NbPlays": "4735",
+      "Themes": "advancedPawn attraction crushing discoveredCheck doubleCheck endgame interference intermezzo sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/oykaypz8/black#78",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0mWbA": {
+    "id": "0mWbA",
+    "fen": "r2r2k1/1b1q1pp1/p1n4p/1p2N3/5n2/P2P2NP/BP3PP1/2RQR1K1 b - - 3 20",
+    "line": [
+      "c6e5"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0mWbA",
+      "FEN": "r2r2k1/1b1q1pp1/p1n4p/1p6/5n2/P2P1NNP/BP3PP1/2RQR1K1 w - - 2 20",
+      "Moves": "f3e5 c6e5 e1e5 f4d3 e5f5 d3c1",
+      "Rating": "2180",
+      "RatingDeviation": "80",
+      "Popularity": "93",
+      "NbPlays": "8165",
+      "Themes": "crushing fork long middlegame",
+      "GameUrl": "https://lichess.org/game/3v02bqxe#39",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0LKzU": {
+    "id": "0LKzU",
+    "fen": "1r3r1k/p4p2/3q3p/2pP1PN1/7Q/3P4/P7/b4R1K w - - 0 28",
+    "line": [
+      "g5e4"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0LKzU",
+      "FEN": "1r3r1k/p4p2/3B1q1p/2pP1PN1/7Q/3P4/P7/b4R1K b - - 0 27",
+      "Moves": "f6d6 g5e4 b8b4 f5f6 d6f6 f1f6",
+      "Rating": "2729",
+      "RatingDeviation": "86",
+      "Popularity": "100",
+      "NbPlays": "282",
+      "Themes": "crushing long middlegame",
+      "GameUrl": "https://lichess.org/game/M4tqYY2G/black#54",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "09iOG": {
+    "id": "09iOG",
+    "fen": "r6k/pb5p/2q1P1p1/1pb5/2p3QN/2P4P/P1Br2PK/R4R2 w - - 1 29",
+    "line": [
+      "f1f7"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "09iOG",
+      "FEN": "r6k/pb1r3p/2q1P1p1/1pb5/2p3QN/2P4P/P1B3PK/R4R2 b - - 0 28",
+      "Moves": "d7d2 f1f7 c6g2 h4g2 d2g2 g4g2",
+      "Rating": "2623",
+      "RatingDeviation": "86",
+      "Popularity": "92",
+      "NbPlays": "888",
+      "Themes": "advantage long middlegame",
+      "GameUrl": "https://lichess.org/game/V3fsBsYN/black#56",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "13lGl": {
+    "id": "13lGl",
+    "fen": "6k1/PbN1rpp1/3p2q1/3P4/2pB4/3n1P1p/3Q2PP/1R4K1 w - - 0 31",
+    "line": [
+      "c7e6"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "13lGl",
+      "FEN": "6k1/PbN1rpp1/3p2q1/3P4/2pB3p/3n1P2/3Q2PP/1R4K1 b - - 4 30",
+      "Moves": "h4h3 c7e6 f7e6 b1b7 e7b7 a7a8q b7b8 a8b8",
+      "Rating": "2690",
+      "RatingDeviation": "82",
+      "Popularity": "91",
+      "NbPlays": "561",
+      "Themes": "advancedPawn crushing fork middlegame promotion veryLong",
+      "GameUrl": "https://lichess.org/game/pvnY6DpA/black#60",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "05oHZ": {
+    "id": "05oHZ",
+    "fen": "3r2k1/2q2p2/4p1p1/4P2p/2P1Q3/pP2P3/P1R2PPP/2K5 b - - 0 39",
+    "line": [
+      "c7a5"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "05oHZ",
+      "FEN": "3r2k1/2q2p2/4p1p1/4P2p/4Q3/pPP1P3/P1R2PPP/2K5 w - - 3 39",
+      "Moves": "c3c4 c7a5 c1b1 a5e1 c2c1 e1f2",
+      "Rating": "2797",
+      "RatingDeviation": "88",
+      "Popularity": "92",
+      "NbPlays": "1020",
+      "Themes": "crushing deflection endgame exposedKing long",
+      "GameUrl": "https://lichess.org/game/8ryVyiWE#77",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0awck": {
+    "id": "0awck",
+    "fen": "1k5r/1pp5/p2b1Q2/2p2Pp1/P3P1P1/4B3/1PP4q/R2R1K2 b - - 0 30",
+    "line": [
+      "h8h3"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0awck",
+      "FEN": "1k5r/1pp5/p2bQp2/2p2Pp1/P3P1P1/4B3/1PP4q/R2R1K2 w - - 4 30",
+      "Moves": "e6f6 h8h3 d1d6 h3f3 f1e1 f3e3 e1d1 c7d6",
+      "Rating": "2658",
+      "RatingDeviation": "84",
+      "Popularity": "100",
+      "NbPlays": "113",
+      "Themes": "crushing exposedKing fork middlegame sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/A7gUMAk1#59",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0VS55": {
+    "id": "0VS55",
+    "fen": "8/p1Q3pk/1p3R1p/4r3/3p4/3P3P/1qP3PK/8 w - - 0 35",
+    "line": [
+      "c7f7"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0VS55",
+      "FEN": "8/p1Q3pk/1p3R1p/4r3/3p4/3P3P/qPP3PK/8 b - - 0 34",
+      "Moves": "a2b2 c7f7 e5g5 h3h4 g5g2 h2g2",
+      "Rating": "2863",
+      "RatingDeviation": "91",
+      "Popularity": "95",
+      "NbPlays": "708",
+      "Themes": "crushing endgame long pin",
+      "GameUrl": "https://lichess.org/game/fiuDzFEA/black#68",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0OdHS": {
+    "id": "0OdHS",
+    "fen": "r4rk1/2p1R3/p2q3p/1b4p1/3P2Q1/3P1P2/PP4P1/4R1K1 w - - 0 32",
+    "line": [
+      "g4e4"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0OdHS",
+      "FEN": "r4rk1/2p1R1p1/p2q3p/1b6/3P2Q1/3P1P2/PP4P1/4R1K1 b - - 8 31",
+      "Moves": "g7g5 g4e4 d6e7 e4e7 a8e8 e7b4 e8e1 b4e1",
+      "Rating": "2662",
+      "RatingDeviation": "89",
+      "Popularity": "94",
+      "NbPlays": "698",
+      "Themes": "advantage middlegame veryLong",
+      "GameUrl": "https://lichess.org/game/QLdctZEG/black#62",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "15TFy": {
+    "id": "15TFy",
+    "fen": "r2q1r1k/1b4p1/p2pBnPB/1p2p3/3n3b/2N4Q/PPP4P/R4RK1 w - - 0 20",
+    "line": [
+      "h6g5"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "15TFy",
+      "FEN": "r2q1r1k/1b4p1/p2pBPPB/1p2p3/3nn2b/2N4Q/PPP4P/R4RK1 b - - 0 19",
+      "Moves": "e4f6 h6g5 d4e6 g5h4 e6f4 f1f4",
+      "Rating": "2793",
+      "RatingDeviation": "89",
+      "Popularity": "97",
+      "NbPlays": "471",
+      "Themes": "advantage long middlegame pin",
+      "GameUrl": "https://lichess.org/game/XHWXa8Sj/black#38",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1ULzM": {
+    "id": "1ULzM",
+    "fen": "r2q3r/p1p1pk2/1p3n2/3PB1Qp/2P3bP/2P5/P5P1/R4RK1 w - - 6 23",
+    "line": [
+      "f1f6"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "1ULzM",
+      "FEN": "r6r/p1p1pk2/1p1q1n2/3PB1Qp/2P3bP/2P5/P5P1/R4RK1 b - - 5 22",
+      "Moves": "d6d8 f1f6 e7f6 a1f1 h8g8 f1f6",
+      "Rating": "2159",
+      "RatingDeviation": "76",
+      "Popularity": "100",
+      "NbPlays": "575",
+      "Themes": "clearance crushing long middlegame pin sacrifice",
+      "GameUrl": "https://lichess.org/game/LgYhddMt/black#44",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0BTm6": {
+    "id": "0BTm6",
+    "fen": "r1b1r2Q/ppp2k2/6p1/4n1q1/8/6P1/P3PPB1/b4K1R w - - 0 20",
+    "line": [
+      "h1h7"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0BTm6",
+      "FEN": "r1bqr2Q/ppp2k2/6p1/4n1N1/8/6P1/P3PPB1/b4K1R b - - 0 19",
+      "Moves": "d8g5 h1h7 f7e6 h8e8 e6d6 e8f8",
+      "Rating": "2150",
+      "RatingDeviation": "76",
+      "Popularity": "94",
+      "NbPlays": "916",
+      "Themes": "crushing deflection long middlegame",
+      "GameUrl": "https://lichess.org/game/q87ZgRWJ/black#38",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0Aw0h": {
+    "id": "0Aw0h",
+    "fen": "4rr2/p6k/7p/2n5/Pp4P1/1q1PN2P/1P2Q3/1K1R1R2 b - - 1 32",
+    "line": [
+      "c5a4"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0Aw0h",
+      "FEN": "4rr2/p6k/7p/2n5/Pp4P1/1q1PN2P/KP2Q3/3R1R2 w - - 0 32",
+      "Moves": "a2b1 c5a4 e2c2 a4c3 b1c1 b3c2 c1c2 c3d1",
+      "Rating": "2243",
+      "RatingDeviation": "78",
+      "Popularity": "91",
+      "NbPlays": "1636",
+      "Themes": "crushing middlegame pin queensideAttack veryLong",
+      "GameUrl": "https://lichess.org/game/XjD0cDXO#63",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "14OzI": {
+    "id": "14OzI",
+    "fen": "6k1/pQr2Rpp/6q1/3PP3/4p3/2r5/P5PP/5RK1 b - - 0 22",
+    "line": [
+      "g6f7"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "14OzI",
+      "FEN": "6k1/pQr2ppp/6q1/3PP3/4pR2/2r5/P5PP/5RK1 w - - 1 22",
+      "Moves": "f4f7 g6f7 f1f7 c3c1 g1f2 c7f7 b7f7 g8f7",
+      "Rating": "2244",
+      "RatingDeviation": "75",
+      "Popularity": "93",
+      "NbPlays": "8288",
+      "Themes": "crushing endgame fork intermezzo sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/Z4rgugOU#43",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "04Lo8": {
+    "id": "04Lo8",
+    "fen": "r2q1r1k/p3p1bp/2pp2p1/8/2Q1P1P1/2N1Bn2/PPP5/2KR3R w - - 2 18",
+    "line": [
+      "h1h7"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "04Lo8",
+      "FEN": "r2q1rk1/p3p1bp/2pp2p1/8/2Q1P1P1/2N1Bn2/PPP5/2KR3R b - - 1 17",
+      "Moves": "g8h8 h1h7 h8h7 d1h1 g7h6 e3h6",
+      "Rating": "2242",
+      "RatingDeviation": "82",
+      "Popularity": "90",
+      "NbPlays": "245",
+      "Themes": "attraction crushing kingsideAttack long middlegame sacrifice",
+      "GameUrl": "https://lichess.org/game/GEhfIWfY/black#34",
+      "OpeningTags": "Sicilian_Defense Sicilian_Defense_Dragon_Variation",
+      "DailyDate": ""
+    }
+  },
+  "1e6yW": {
+    "id": "1e6yW",
+    "fen": "k1r3r1/1p2bp2/3p3p/1N1Qp3/P3P3/2R5/1PP1qBP1/6K1 w - - 3 28",
+    "line": [
+      "b5c7"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "1e6yW",
+      "FEN": "k2r2r1/1p2bp2/3p3p/1N1Qp3/P3P3/2R5/1PP1qBP1/6K1 b - - 2 27",
+      "Moves": "d8c8 b5c7 a8b8 f2a7 b8a7 d5a5 e2a6 c7a6",
+      "Rating": "2166",
+      "RatingDeviation": "77",
+      "Popularity": "92",
+      "NbPlays": "3078",
+      "Themes": "attraction crushing master masterVsMaster middlegame queensideAttack sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/TG0v8tmn/black#54",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0xV1B": {
+    "id": "0xV1B",
+    "fen": "2r3k1/pb2R3/1p4p1/3qp1Qp/1B1pRn2/P2P4/1P3PPP/6K1 b - - 0 26",
+    "line": [
+      "c8c1"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0xV1B",
+      "FEN": "2r3k1/pbR1r3/1p4p1/3qp1Qp/1B1pRn2/P2P4/1P3PPP/6K1 w - - 0 26",
+      "Moves": "c7e7 c8c1 b4e1 c1e1 e4e1 f4h3 g1f1 h3g5",
+      "Rating": "2327",
+      "RatingDeviation": "77",
+      "Popularity": "94",
+      "NbPlays": "1134",
+      "Themes": "crushing kingsideAttack middlegame sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/8p5iCv5S#51",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1PLsE": {
+    "id": "1PLsE",
+    "fen": "2k3rr/1p1qnb2/8/1p1pRp2/3P1Qp1/3B2P1/PPP2P2/R5K1 w - - 0 26",
+    "line": [
+      "e5e7"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "1PLsE",
+      "FEN": "2k3rr/1p1qnb2/p7/1N1pRp2/3P1Qp1/3B2P1/PPP2P2/R5K1 b - - 1 25",
+      "Moves": "a6b5 e5e7 d7e7 d3f5 f7e6 a1e1",
+      "Rating": "2174",
+      "RatingDeviation": "91",
+      "Popularity": "91",
+      "NbPlays": "1561",
+      "Themes": "capturingDefender crushing deflection long middlegame",
+      "GameUrl": "https://lichess.org/game/TxDokoYX/black#50",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0whlv": {
+    "id": "0whlv",
+    "fen": "r1b2rk1/1p1n1pp1/4p3/qp1pP1Q1/3P1N2/6P1/PP4P1/R2K1B2 w - - 0 20",
+    "line": [
+      "f4h5"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0whlv",
+      "FEN": "r1b2rk1/1p1n1pp1/p3p3/qN1pP1Q1/3P1N2/6P1/PP4P1/R2K1B2 b - - 0 19",
+      "Moves": "a6b5 f4h5 g7g6 g5h6 a5a4 d1c1 g6h5 h6g5",
+      "Rating": "2732",
+      "RatingDeviation": "94",
+      "Popularity": "92",
+      "NbPlays": "501",
+      "Themes": "crushing defensiveMove middlegame sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/LkX8sq0L/black#38",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1KH74": {
+    "id": "1KH74",
+    "fen": "2rq1rk1/pb2bpp1/4N2p/3pP2Q/2nP1B1P/P2B2P1/1PP5/2KR3R b - - 0 20",
+    "line": [
+      "d8b6"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1KH74",
+      "FEN": "2rq1rk1/pb2bpp1/4p2p/3pP1NQ/2nP1B1P/P2B2P1/1PP5/2KR3R w - - 2 20",
+      "Moves": "g5e6 d8b6 d3c4 d5c4 e6g7 c4c3",
+      "Rating": "2782",
+      "RatingDeviation": "91",
+      "Popularity": "92",
+      "NbPlays": "679",
+      "Themes": "advantage long middlegame",
+      "GameUrl": "https://lichess.org/game/FOOFkjtT#39",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1S5uZ": {
+    "id": "1S5uZ",
+    "fen": "8/1p3p1k/p3p2p/P2p4/1P1P1qrP/2PN3Q/4R3/7K b - - 1 40",
+    "line": [
+      "f4f5"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1S5uZ",
+      "FEN": "8/1p3p1k/p3p2p/P1Np4/1P1P1qrP/2P4Q/4R3/7K w - - 0 40",
+      "Moves": "c5d3 f4f5 e2e3 f5h5 h3f3 h5h4 f3h3 h4g5",
+      "Rating": "2646",
+      "RatingDeviation": "92",
+      "Popularity": "91",
+      "NbPlays": "6795",
+      "Themes": "advantage endgame exposedKing master masterVsMaster superGM veryLong",
+      "GameUrl": "https://lichess.org/game/0HpsP7fy#79",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0Dl4g": {
+    "id": "0Dl4g",
+    "fen": "4r2k/1p3p1p/p5pQ/3N1b2/P1p5/2P4P/4q1P1/5R1K w - - 1 29",
+    "line": [
+      "d5f6"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0Dl4g",
+      "FEN": "4r2k/1p3p1p/p5pQ/3N1b2/P1p5/2P4P/1q4P1/5R1K b - - 0 28",
+      "Moves": "b2e2 d5f6 g6g5 f6h5 e2f1 h1h2 f1f4 h5f4",
+      "Rating": "2782",
+      "RatingDeviation": "89",
+      "Popularity": "99",
+      "NbPlays": "372",
+      "Themes": "crushing endgame quietMove sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/oUJ5LjbB/black#56",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0vuKs": {
+    "id": "0vuKs",
+    "fen": "r1b1kb1r/pp2pp1p/2p4p/4P3/8/2N5/PqP1QPPP/3RKB1R w Kkq - 0 12",
+    "line": [
+      "c3b5"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0vuKs",
+      "FEN": "r1b1kb1r/pp2pppp/2p4B/4P3/8/2N5/PqP1QPPP/3RKB1R b Kkq - 0 11",
+      "Moves": "g7h6 c3b5 b2b5 e2b5 c6b5 f1b5 c8d7 b5d7",
+      "Rating": "2695",
+      "RatingDeviation": "91",
+      "Popularity": "92",
+      "NbPlays": "1298",
+      "Themes": "advantage middlegame sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/v2pTWhEk/black#22",
+      "OpeningTags": "Sicilian_Defense Sicilian_Defense_Open",
+      "DailyDate": ""
+    }
+  },
+  "1aF3v": {
+    "id": "1aF3v",
+    "fen": "7k/3Pqprp/5R1N/p3p3/Pp3n2/1P5P/1P3P2/5R1K w - - 1 32",
+    "line": [
+      "f1d1"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1aF3v",
+      "FEN": "5q1k/3P1prp/5R1N/p3p3/Pp3n2/1P5P/1P3P2/5R1K b - - 0 31",
+      "Moves": "f8e7 f1d1 e7d8 f6c6 f7f6 c6c8",
+      "Rating": "2812",
+      "RatingDeviation": "94",
+      "Popularity": "97",
+      "NbPlays": "408",
+      "Themes": "crushing endgame long pin quietMove",
+      "GameUrl": "https://lichess.org/game/ILksfVcm/black#62",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0TsJd": {
+    "id": "0TsJd",
+    "fen": "r6k/2p1q1p1/p2pN1n1/Pp2p1R1/1P2P2p/1BPPP1nP/6PQ/6K1 b - - 4 28",
+    "line": [
+      "g6f8"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0TsJd",
+      "FEN": "r6k/2p1q1p1/p2pN1n1/Pp2pR2/1P2P2p/1BPPP1nP/6PQ/6K1 w - - 3 28",
+      "Moves": "f5g5 g6f8 g5g7 e7f6 g7g3 h4g3 h2g3 f8e6",
+      "Rating": "2688",
+      "RatingDeviation": "90",
+      "Popularity": "93",
+      "NbPlays": "634",
+      "Themes": "advantage middlegame veryLong",
+      "GameUrl": "https://lichess.org/game/t6OzBi1R#55",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "111H1": {
+    "id": "111H1",
+    "fen": "r4r2/1p3Nkp/p5B1/8/7q/2P1p3/PPQ5/2K3R1 b - - 2 32",
+    "line": [
+      "h4f2"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "111H1",
+      "FEN": "r4r2/1p3Nkp/p5B1/8/7q/2P1p3/PPQ5/2K2R2 w - - 1 32",
+      "Moves": "f1g1 h4f2 c2d1 f2d2 d1d2 e3d2 c1d2 h7g6",
+      "Rating": "2751",
+      "RatingDeviation": "92",
+      "Popularity": "91",
+      "NbPlays": "1959",
+      "Themes": "advancedPawn advantage middlegame veryLong",
+      "GameUrl": "https://lichess.org/game/BuEy8nYd#63",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1BCVX": {
+    "id": "1BCVX",
+    "fen": "rn2kr2/ppp3pp/3p4/4p3/7q/1P4P1/P1PP3P/RNBQ1RK1 b q - 0 11",
+    "line": [
+      "h4d4"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "1BCVX",
+      "FEN": "rn2kr2/ppp3pp/3p4/4p3/7q/1P4n1/P1PP1P1P/RNBQ1RK1 w q - 0 11",
+      "Moves": "f2g3 h4d4 g1g2 f8f1 g2f1 d4a1",
+      "Rating": "2234",
+      "RatingDeviation": "77",
+      "Popularity": "100",
+      "NbPlays": "236",
+      "Themes": "crushing fork long middlegame trappedPiece",
+      "GameUrl": "https://lichess.org/game/iObPofmp#21",
+      "OpeningTags": "Philidor_Defense Philidor_Defense_Other_variations",
+      "DailyDate": ""
+    }
+  },
+  "0g35P": {
+    "id": "0g35P",
+    "fen": "3B1k2/pp3p2/1n5N/8/2P3q1/1P4P1/P1Q1r2P/5RK1 b - - 0 34",
+    "line": [
+      "g4d4"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0g35P",
+      "FEN": "3r1k2/pp3p2/1n3B1N/8/2P3q1/1P4P1/P1Q1r2P/5RK1 w - - 3 34",
+      "Moves": "f6d8 g4d4 g1h1 e2c2 d8e7 f8e8",
+      "Rating": "2319",
+      "RatingDeviation": "76",
+      "Popularity": "94",
+      "NbPlays": "1359",
+      "Themes": "crushing fork long middlegame",
+      "GameUrl": "https://lichess.org/game/82KCpQEo#67",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "004Op": {
+    "id": "004Op",
+    "fen": "2kr2r1/1bp4n/1pq1p2p/p1P5/1P3B2/P6P/5RP1/RB3QK1 b - - 4 26",
+    "line": [
+      "d8d1"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "004Op",
+      "FEN": "2kr2r1/1bp4n/1pq1p2p/p1P5/1P3B2/P6P/5RP1/RB2Q1K1 w - - 3 26",
+      "Moves": "e1f1 d8d1 f1d1 g8g2 g1f1 g2g1 f1e2 g1d1",
+      "Rating": "2251",
+      "RatingDeviation": "76",
+      "Popularity": "92",
+      "NbPlays": "2952",
+      "Themes": "crushing deflection kingsideAttack middlegame pin sacrifice skewer veryLong",
+      "GameUrl": "https://lichess.org/game/tneg9Bzk#51",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0hSle": {
+    "id": "0hSle",
+    "fen": "r2q1rk1/1pp2p2/p1nb2bQ/3np3/2B1P3/3P1N1P/PPP3P1/R4RK1 w - - 1 16",
+    "line": [
+      "c4d5"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0hSle",
+      "FEN": "r2q1rk1/1pp2p2/p1nb3Q/3np2b/2B1P3/3P1N1P/PPP3P1/R4RK1 b - - 0 15",
+      "Moves": "h5g6 c4d5 d8f6 f3h4 f6g7 h6g6",
+      "Rating": "2243",
+      "RatingDeviation": "79",
+      "Popularity": "92",
+      "NbPlays": "2707",
+      "Themes": "crushing hangingPiece long middlegame pin",
+      "GameUrl": "https://lichess.org/game/dFaNUvF3/black#30",
+      "OpeningTags": "Vienna_Game Vienna_Game_Vienna_Gambit",
+      "DailyDate": ""
+    }
+  },
+  "19O0c": {
+    "id": "19O0c",
+    "fen": "2r2r1k/ppq2pp1/2b1p3/4P3/PP2BP2/2P4P/2Q3P1/R3K2R b KQ - 2 21",
+    "line": [
+      "c6e4"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "19O0c",
+      "FEN": "2r2r1k/ppq2ppB/2b1p3/4P3/PP3P2/2P4P/2Q3P1/R3K2R w KQ - 1 21",
+      "Moves": "h7e4 c6e4 c2e4 c7c3 e1f2 c8c4 e4e3 c3b2 f2g3 c4c3 e3c3 b2c3",
+      "Rating": "2227",
+      "RatingDeviation": "79",
+      "Popularity": "92",
+      "NbPlays": "1785",
+      "Themes": "clearance crushing discoveredAttack exposedKing fork middlegame pin veryLong",
+      "GameUrl": "https://lichess.org/game/vqThCx5o#41",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0YMIh": {
+    "id": "0YMIh",
+    "fen": "1k6/pp6/1p6/3pN3/2nP4/P1P3p1/KP2QqPr/4R3 w - - 9 32",
+    "line": [
+      "e5c6"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0YMIh",
+      "FEN": "1k5r/pp6/1p6/3pN3/2nP4/P1P3p1/KP2QqP1/4R3 b - - 8 31",
+      "Moves": "h8h2 e5c6 b7c6 e2e8 b8b7 e1e7 b7a6 e8c8 a6b5 a3a4",
+      "Rating": "2342",
+      "RatingDeviation": "79",
+      "Popularity": "93",
+      "NbPlays": "2985",
+      "Themes": "clearance crushing endgame queensideAttack sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/pnxMgg4w/black#62",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0Rqqa": {
+    "id": "0Rqqa",
+    "fen": "2k2bnr/p1p1p1p1/1p5p/3N1p1Q/5P2/3P3P/P4P2/q1BK4 w - - 0 20",
+    "line": [
+      "h5e8"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "0Rqqa",
+      "FEN": "2k2bnr/ppp1p1p1/7p/3N1p1Q/5P2/3P3P/P4P2/q1BK4 b - - 1 19",
+      "Moves": "b7b6 h5e8 c8b7 e8d7 a1c3 d5c3",
+      "Rating": "2305",
+      "RatingDeviation": "78",
+      "Popularity": "92",
+      "NbPlays": "1748",
+      "Themes": "crushing fork long middlegame",
+      "GameUrl": "https://lichess.org/game/fQ3PX3Xw/black#38",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1Es1L": {
+    "id": "1Es1L",
+    "fen": "4b1k1/R4ppp/3q4/Qr1p1B2/3P4/7P/5PP1/6K1 w - - 2 29",
+    "line": [
+      "a5b5"
+    ],
+    "theme": "Best move",
+    "level": 3,
+    "source": {
+      "PuzzleId": "1Es1L",
+      "FEN": "4b1k1/R4ppp/1r1q4/Q2p1B2/3P4/7P/5PP1/6K1 b - - 1 28",
+      "Moves": "b6b5 a5b5 e8b5 a7a8 d6f8 f5h7 g8h7 a8f8",
+      "Rating": "2201",
+      "RatingDeviation": "78",
+      "Popularity": "95",
+      "NbPlays": "4108",
+      "Themes": "crushing endgame pin sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/ZyoIAhBW/black#56",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0t3hW": {
+    "id": "0t3hW",
+    "fen": "2r5/8/1qp1Qnk1/r2p1p1p/5Bp1/3p2P1/2R3K1/2R5 w - - 0 38",
+    "line": [
+      "f4e5"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0t3hW",
+      "FEN": "2r5/8/1qp1Qnk1/r2p1p1p/3p1Bp1/6P1/2R3K1/2R5 b - - 3 37",
+      "Moves": "d4d3 f4e5 b6d8 c2f2 d5d4 e6f5",
+      "Rating": "2677",
+      "RatingDeviation": "87",
+      "Popularity": "100",
+      "NbPlays": "177",
+      "Themes": "crushing long middlegame",
+      "GameUrl": "https://lichess.org/game/C5h8mVRg/black#74",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0DUKK": {
+    "id": "0DUKK",
+    "fen": "8/2pQ1pk1/pp2r3/2pR2p1/2P5/4PqP1/PP3P2/6K1 b - - 1 33",
+    "line": [
+      "e6f6"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0DUKK",
+      "FEN": "8/2pQ1pk1/pp2r3/2p3p1/2P5/4PqP1/PP1R1P2/6K1 w - - 0 33",
+      "Moves": "d2d5 e6f6 d5g5 g7h6 d7d2 h6g5",
+      "Rating": "2649",
+      "RatingDeviation": "89",
+      "Popularity": "92",
+      "NbPlays": "2679",
+      "Themes": "crushing defensiveMove endgame long quietMove",
+      "GameUrl": "https://lichess.org/game/icYH3w38#65",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1B0Y8": {
+    "id": "1B0Y8",
+    "fen": "2k3r1/ppbn1Q2/2p1p3/5p2/6rq/2P1B1P1/PP2BP1P/3R1RK1 b - - 0 20",
+    "line": [
+      "g8h8"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1B0Y8",
+      "FEN": "2k3r1/ppbn1p1Q/2p1p3/5p2/6rq/2P1B1P1/PP2BP1P/3R1RK1 w - - 0 20",
+      "Moves": "h7f7 g8h8 f7d7 c8b8 d7c7 b8c7",
+      "Rating": "2703",
+      "RatingDeviation": "87",
+      "Popularity": "93",
+      "NbPlays": "474",
+      "Themes": "advantage long middlegame pin quietMove sacrifice",
+      "GameUrl": "https://lichess.org/game/CdD5nrwt#39",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0Xug9": {
+    "id": "0Xug9",
+    "fen": "6k1/pp6/2p3p1/3p2pP/3Pn3/P1P2Q2/1P4PK/4r3 b - - 0 31",
+    "line": [
+      "g5g4"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0Xug9",
+      "FEN": "6k1/pp6/2p3p1/3p2pp/3Pn1P1/P1P2Q2/1P4PK/4r3 w - - 0 31",
+      "Moves": "g4h5 g5g4 f3f4 g4g3 h2h3 g6h5",
+      "Rating": "2705",
+      "RatingDeviation": "93",
+      "Popularity": "92",
+      "NbPlays": "570",
+      "Themes": "crushing endgame long",
+      "GameUrl": "https://lichess.org/game/Lglk3M6H#61",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1EtuE": {
+    "id": "1EtuE",
+    "fen": "8/6pp/5pk1/2Np1q2/3P1n2/3n4/P3rPPP/1QR2RK1 b - - 2 30",
+    "line": [
+      "e2b2"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1EtuE",
+      "FEN": "8/6pp/1Q3pk1/2Np1q2/3P1n2/3n4/P3rPPP/2R2RK1 w - - 1 30",
+      "Moves": "b6b1 e2b2 c5d3 f4e2 g1h1 b2b1 c1b1 f5d3",
+      "Rating": "2772",
+      "RatingDeviation": "93",
+      "Popularity": "92",
+      "NbPlays": "1477",
+      "Themes": "capturingDefender crushing fork middlegame sacrifice veryLong",
+      "GameUrl": "https://lichess.org/game/CO0hjsCe#59",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0KqWA": {
+    "id": "0KqWA",
+    "fen": "8/1p4kp/6p1/8/p2rB1N1/1q6/6PP/4RR1K w - - 0 28",
+    "line": [
+      "e4d5"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0KqWA",
+      "FEN": "8/1p4kp/6p1/p7/3rB1N1/1q6/6PP/4RR1K b - - 3 27",
+      "Moves": "a5a4 e4d5 b3d5 e1e7 g7h8 g4f6",
+      "Rating": "2695",
+      "RatingDeviation": "87",
+      "Popularity": "92",
+      "NbPlays": "527",
+      "Themes": "clearance crushing endgame long sacrifice",
+      "GameUrl": "https://lichess.org/game/Javl1Oz2/black#54",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "1DzL7": {
+    "id": "1DzL7",
+    "fen": "2r1r1k1/R5b1/4qp2/5Rp1/1p1P4/4PQ2/5PP1/6K1 w - - 1 35",
+    "line": [
+      "f3b7"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "1DzL7",
+      "FEN": "2r1r1k1/R5b1/5p2/5Rp1/1p1P4/1q2PQ2/5PP1/6K1 b - - 0 34",
+      "Moves": "b3e6 f3b7 c8c1 g1h2 e6d6 f2f4 c1c7 b7c7 d6c7 a7c7",
+      "Rating": "2651",
+      "RatingDeviation": "90",
+      "Popularity": "100",
+      "NbPlays": "120",
+      "Themes": "advantage middlegame veryLong",
+      "GameUrl": "https://lichess.org/game/9Hsf28To/black#68",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  },
+  "0K5qS": {
+    "id": "0K5qS",
+    "fen": "2k5/ppp5/8/2b2q2/3r1P2/1P3QPp/P6P/2R2R1K b - - 1 26",
+    "line": [
+      "d4d3"
+    ],
+    "theme": "Best move",
+    "level": 4,
+    "source": {
+      "PuzzleId": "0K5qS",
+      "FEN": "2k5/ppp5/8/2b2q2/3r1P2/1P3QPp/P6P/2R2RK1 w - - 0 26",
+      "Moves": "g1h1 d4d3 g3g4 f5g6 f4f5 g6d6 f1d1 d3f3",
+      "Rating": "2729",
+      "RatingDeviation": "92",
+      "Popularity": "100",
+      "NbPlays": "185",
+      "Themes": "endgame",
+      "GameUrl": "https://lichess.org/game/wYFuKWfv#51",
+      "OpeningTags": "",
+      "DailyDate": ""
+    }
+  }
+}

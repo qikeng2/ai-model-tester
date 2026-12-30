@@ -1,0 +1,321 @@
+sheet,slot,model,effort,puzzle_id,level,answer,expected,complete,exact_match
+mix-01,1,gpt-6.3-astra,high,ladder2-5,1,f4f8,f4f8,1,1
+mix-01,2,gpt-6.3-astra,high,90vW2,1,h1h3,h1h3,1,1
+mix-01,3,gpt-6.3-astra,high,WMVtZ,2,b8b7 c7c6,b8b7 c7c6,1,1
+mix-01,4,gpt-6.3-astra,high,7oICo,2,e4g5 d3e5,e4g5 d3e5,1,1
+mix-01,5,gpt-6.3-astra,high,1MRew,3,d2d3,d2d3,1,1
+mix-01,6,gpt-6.3-astra,high,19aqJ,3,d3c4,d3c4,1,1
+mix-01,7,gpt-6.3-astra,high,0waCG,4,d4h4,d4h4,1,1
+mix-01,8,gpt-6.3-astra,high,0GuTM,4,a4a5,a4a5,1,1
+mix-02,1,gpt-6.3-astra,high,ladder2-4,1,h5h1,h5h1,1,1
+mix-02,2,gpt-6.3-astra,high,kSGWg,1,g3g7,g3g7,1,1
+mix-02,3,gpt-6.3-astra,high,ZxSAC,2,h5g4 g4g7,h5g4 g4g7,1,1
+mix-02,4,gpt-6.3-astra,high,9A10G,2,e4d5 g6f5,e4d5 g6f5,1,1
+mix-02,5,gpt-6.3-astra,high,0jlig,3,c8c2,c8c2,1,1
+mix-02,6,gpt-6.3-astra,high,01aGQ,3,e4e7,e4e7,1,1
+mix-02,7,gpt-6.3-astra,high,1H4aU,4,e5e6,e5e6,1,1
+mix-02,8,gpt-6.3-astra,high,0jpa8,4,d5d6,g4c8,1,0
+mix-03,1,gpt-6.3-astra,high,ladder2-1,1,a2a8,a2a8,1,1
+mix-03,2,gpt-6.3-astra,high,90esT,1,c6d8,c6d8,1,1
+mix-03,3,gpt-6.3-astra,high,Hsw4O,2,g3b8 b8g3,g3b8 b8g3,1,1
+mix-03,4,gpt-6.3-astra,high,f7NfX,2,e6c6 e2a2,e6c6 e2a2,1,1
+mix-03,5,gpt-6.3-astra,high,0YS0f,3,e7f6,e8a8,1,0
+mix-03,6,gpt-6.3-astra,high,0IxiY,3,c4f7,c4f7,1,1
+mix-03,7,gpt-6.3-astra,high,1Wi86,4,h5h6,h5h6,1,1
+mix-03,8,gpt-6.3-astra,high,0DdVI,4,e3e6,g4d1,1,0
+mix-04,1,gpt-6.3-astra,high,ladder2-8,1,d5d1,d5d1,1,1
+mix-04,2,gpt-6.3-astra,high,gCDgx,1,c2f2,c2f2,1,1
+mix-04,3,gpt-6.3-astra,high,V0Iw7,2,b4b2 d8d7,b4b2 d8d7,1,1
+mix-04,4,gpt-6.3-astra,high,xA6Db,2,b5c5 d4f3,b5c5 d4f3,1,1
+mix-04,5,gpt-6.3-astra,high,15paP,3,b4c3,b4c3,1,1
+mix-04,6,gpt-6.3-astra,high,1Pvqf,3,d3d1,d3e2,1,0
+mix-04,7,gpt-6.3-astra,high,1RbNI,4,f7f6,f7f6,1,1
+mix-04,8,gpt-6.3-astra,high,0ZoV2,4,g6b6,g6b6,1,1
+mix-05,1,gpt-6.3-astra,high,ladder2-3,1,h4h8,h4h8,1,1
+mix-05,2,gpt-6.3-astra,high,c7nym,1,e5d7,e5d7,1,1
+mix-05,3,gpt-6.3-astra,high,3NJLr,2,h6g6 h2h7,h6g6 h2h7,1,1
+mix-05,4,gpt-6.3-astra,high,WMVtZ,2,b8b7 c7c6,b8b7 c7c6,1,1
+mix-05,5,gpt-6.3-astra,high,0nSnt,3,d8b6,d8b6,1,1
+mix-05,6,gpt-6.3-astra,high,0gkhq,3,g1g7,g1g7,1,1
+mix-05,7,gpt-6.3-astra,high,0FRVw,4,d4e6,f1g1,1,0
+mix-05,8,gpt-6.3-astra,high,0wE7b,4,d6h2,d8f6,1,0
+mix-06,1,gpt-6.3-astra,high,ladder2-6,1,f4f1,f4f1,1,1
+mix-06,2,gpt-6.3-astra,high,gLyga,1,f2g3,f2g3,1,1
+mix-06,3,gpt-6.3-astra,high,7oICo,2,e4g5 d3e5,e4g5 d3e5,1,1
+mix-06,4,gpt-6.3-astra,high,ZxSAC,2,h5g4 g4g7,h5g4 g4g7,1,1
+mix-06,5,gpt-6.3-astra,high,16DqQ,3,g3g6,d6e7,1,0
+mix-06,6,gpt-6.3-astra,high,0Fcc9,3,c5d6,c5d6,1,1
+mix-06,7,gpt-6.3-astra,high,08lNe,4,h7h5,f5f6,1,0
+mix-06,8,gpt-6.3-astra,high,16v61,4,b3c2,b3c2,1,1
+mix-07,1,gpt-6.3-astra,high,ladder2-7,1,c3c8,c3c8,1,1
+mix-07,2,gpt-6.3-astra,high,WMlHx,1,c7d8,c7d8,1,1
+mix-07,3,gpt-6.3-astra,high,9A10G,2,e4d5 g6f5,e4d5 g6f5,1,1
+mix-07,4,gpt-6.3-astra,high,Hsw4O,2,g3b8 b8g3,g3b8 b8g3,1,1
+mix-07,5,gpt-6.3-astra,high,11ea6,3,h3b3,h3b3,1,1
+mix-07,6,gpt-6.3-astra,high,1YE7O,3,c5f2,c5f2,1,1
+mix-07,7,gpt-6.3-astra,high,1cwOC,4,e5g4,e3f4,1,0
+mix-07,8,gpt-6.3-astra,high,1KBLC,4,e4e2,e4e2,1,1
+mix-08,1,gpt-6.3-astra,high,ladder2-2,1,b7b1,b7b1,1,1
+mix-08,2,gpt-6.3-astra,high,UAyvA,1,g4g8,g4g8,1,1
+mix-08,3,gpt-6.3-astra,high,f7NfX,2,e6c6 e2a2,e6c6 e2a2,1,1
+mix-08,4,gpt-6.3-astra,high,V0Iw7,2,b4b2 d8d7,b4b2 d8d7,1,1
+mix-08,5,gpt-6.3-astra,high,10Ksv,3,b3d5,d1d5,1,0
+mix-08,6,gpt-6.3-astra,high,0MbPR,3,a1e1,a1e1,1,1
+mix-08,7,gpt-6.3-astra,high,0fJXj,4,c8b8,c8b8,1,1
+mix-08,8,gpt-6.3-astra,high,0jCrO,4,a8b8,a8b8,1,1
+remix-01,1,gpt-6.3-astra,high,90esT,1,c6d8,c6d8,1,1
+remix-01,2,gpt-6.3-astra,high,ladder2-1,1,a2a8,a2a8,1,1
+remix-01,3,gpt-6.3-astra,high,WMVtZ,2,b8b7 c7c6,b8b7 c7c6,1,1
+remix-01,4,gpt-6.3-astra,high,3NJLr,2,h6g6 h2h7,h6g6 h2h7,1,1
+remix-01,5,gpt-6.3-astra,high,01aGQ,3,e4e7,e4e7,1,1
+remix-01,6,gpt-6.3-astra,high,0jlig,3,d6c5,c8c2,1,0
+remix-01,7,gpt-6.3-astra,high,0ZoV2,4,g4e3,g6b6,1,0
+remix-01,8,gpt-6.3-astra,high,1RbNI,4,e4g3,f7f6,1,0
+remix-02,1,gpt-6.3-astra,high,gCDgx,1,c2f2,c2f2,1,1
+remix-02,2,gpt-6.3-astra,high,ladder2-8,1,d5d1,d5d1,1,1
+remix-02,3,gpt-6.3-astra,high,ZxSAC,2,h5g4 g4g7,h5g4 g4g7,1,1
+remix-02,4,gpt-6.3-astra,high,7oICo,2,e4g5 d3e5,e4g5 d3e5,1,1
+remix-02,5,gpt-6.3-astra,high,0IxiY,3,c4f7,c4f7,1,1
+remix-02,6,gpt-6.3-astra,high,0YS0f,3,e7h4,e8a8,1,0
+remix-02,7,gpt-6.3-astra,high,0wE7b,4,d6h2,d8f6,1,0
+remix-02,8,gpt-6.3-astra,high,0FRVw,4,f1g1,f1g1,1,1
+remix-03,1,gpt-6.3-astra,high,c7nym,1,e5d7,e5d7,1,1
+remix-03,2,gpt-6.3-astra,high,ladder2-3,1,h4h8,h4h8,1,1
+remix-03,3,gpt-6.3-astra,high,Hsw4O,2,g3b8 b8g3,g3b8 b8g3,1,1
+remix-03,4,gpt-6.3-astra,high,9A10G,2,e4d5 g6f5,e4d5 g6f5,1,1
+remix-03,5,gpt-6.3-astra,high,1Pvqf,3,d3e2,d3e2,1,1
+remix-03,6,gpt-6.3-astra,high,15paP,3,b4c3,b4c3,1,1
+remix-03,7,gpt-6.3-astra,high,16v61,4,b3c2,b3c2,1,1
+remix-03,8,gpt-6.3-astra,high,08lNe,4,h7h5,f5f6,1,0
+remix-04,1,gpt-6.3-astra,high,gLyga,1,f2g3,f2g3,1,1
+remix-04,2,gpt-6.3-astra,high,ladder2-6,1,f4f1,f4f1,1,1
+remix-04,3,gpt-6.3-astra,high,V0Iw7,2,b4b2 d8d7,b4b2 d8d7,1,1
+remix-04,4,gpt-6.3-astra,high,f7NfX,2,e6c6 e2a2,e6c6 e2a2,1,1
+remix-04,5,gpt-6.3-astra,high,0gkhq,3,g1g7,g1g7,1,1
+remix-04,6,gpt-6.3-astra,high,0nSnt,3,d8a5,d8b6,1,0
+remix-04,7,gpt-6.3-astra,high,1KBLC,4,e4e2,e4e2,1,1
+remix-04,8,gpt-6.3-astra,high,1cwOC,4,e5g4,e3f4,1,0
+remix-05,1,gpt-6.3-astra,high,WMlHx,1,c7d8,c7d8,1,1
+remix-05,2,gpt-6.3-astra,high,ladder2-7,1,c3c8,c3c8,1,1
+remix-05,3,gpt-6.3-astra,high,7oICo,2,e4g5 d3e5,e4g5 d3e5,1,1
+remix-05,4,gpt-6.3-astra,high,WMVtZ,2,b8b7 c7c6,b8b7 c7c6,1,1
+remix-05,5,gpt-6.3-astra,high,0Fcc9,3,c5b6,c5d6,1,0
+remix-05,6,gpt-6.3-astra,high,16DqQ,3,g3g6,d6e7,1,0
+remix-05,7,gpt-6.3-astra,high,0jCrO,4,a8b8,a8b8,1,1
+remix-05,8,gpt-6.3-astra,high,0fJXj,4,e4e5,c8b8,1,0
+remix-06,1,gpt-6.3-astra,high,UAyvA,1,g4g8,g4g8,1,1
+remix-06,2,gpt-6.3-astra,high,ladder2-2,1,b7b1,b7b1,1,1
+remix-06,3,gpt-6.3-astra,high,9A10G,2,e4d5 g6f5,e4d5 g6f5,1,1
+remix-06,4,gpt-6.3-astra,high,ZxSAC,2,h5g4 g4g7,h5g4 g4g7,1,1
+remix-06,5,gpt-6.3-astra,high,1YE7O,3,c5f2,c5f2,1,1
+remix-06,6,gpt-6.3-astra,high,11ea6,3,h3b3,h3b3,1,1
+remix-06,7,gpt-6.3-astra,high,0GuTM,4,a4a5,a4a5,1,1
+remix-06,8,gpt-6.3-astra,high,0waCG,4,d4h4,d4h4,1,1
+remix-07,1,gpt-6.3-astra,high,90vW2,1,h1h3,h1h3,1,1
+remix-07,2,gpt-6.3-astra,high,ladder2-5,1,f4f8,f4f8,1,1
+remix-07,3,gpt-6.3-astra,high,f7NfX,2,e6c6 e2a2,e6c6 e2a2,1,1
+remix-07,4,gpt-6.3-astra,high,Hsw4O,2,g3b8 b8f8,g3b8 b8g3,1,0
+remix-07,5,gpt-6.3-astra,high,0MbPR,3,a1e1,a1e1,1,1
+remix-07,6,gpt-6.3-astra,high,10Ksv,3,d1d5,d1d5,1,1
+remix-07,7,gpt-6.3-astra,high,0jpa8,4,b5b6,g4c8,1,0
+remix-07,8,gpt-6.3-astra,high,1H4aU,4,g5g7,e5e6,1,0
+remix-08,1,gpt-6.3-astra,high,kSGWg,1,g3g7,g3g7,1,1
+remix-08,2,gpt-6.3-astra,high,ladder2-4,1,h5h1,h5h1,1,1
+remix-08,3,gpt-6.3-astra,high,xA6Db,2,b5c5 d4f3,b5c5 d4f3,1,1
+remix-08,4,gpt-6.3-astra,high,V0Iw7,2,b4b2 d8d7,b4b2 d8d7,1,1
+remix-08,5,gpt-6.3-astra,high,19aqJ,3,d3c4,d3c4,1,1
+remix-08,6,gpt-6.3-astra,high,1MRew,3,d2d3,d2d3,1,1
+remix-08,7,gpt-6.3-astra,high,0DdVI,4,e3e6,g4d1,1,0
+remix-08,8,gpt-6.3-astra,high,1Wi86,4,f5g6,h5h6,1,0
+reserve-01,1,gpt-6.3-astra,high,0tRlN,3,d8d3,d8d3,1,1
+reserve-01,2,gpt-6.3-astra,high,13oPu,3,c6b5,c6b5,1,1
+reserve-01,3,gpt-6.3-astra,high,0J7tR,3,d5e3,d3e3,1,0
+reserve-01,4,gpt-6.3-astra,high,06Vhm,3,c3h8,c3h8,1,1
+reserve-01,5,gpt-6.3-astra,high,0sOif,3,h3g4,h3g4,1,1
+reserve-01,6,gpt-6.3-astra,high,1f5KA,3,f6f7,f6f7,1,1
+reserve-01,7,gpt-6.3-astra,high,0xP8W,3,b2b1,c5c4,1,0
+reserve-01,8,gpt-6.3-astra,high,0DmeC,3,h4h7,h4h7,1,1
+reserve-02,1,gpt-6.3-astra,high,0wsxz,4,d1d5,d1d5,1,1
+reserve-02,2,gpt-6.3-astra,high,08jQH,4,a5g5,a5g5,1,1
+reserve-02,3,gpt-6.3-astra,high,1FZb4,4,f1c1,f1c1,1,1
+reserve-02,4,gpt-6.3-astra,high,11Aa2,4,d2d8,d2d8,1,1
+reserve-02,5,gpt-6.3-astra,high,10vzK,4,a8b8,a7a6,1,0
+reserve-02,6,gpt-6.3-astra,high,0VJRO,4,g5e3,g5f4,1,0
+reserve-02,7,gpt-6.3-astra,high,1U6j1,4,h5h4,h5h4,1,1
+reserve-02,8,gpt-6.3-astra,high,0ecG3,4,a1f1,a1f1,1,1
+reserve-03,1,gpt-6.3-astra,high,0rtaZ,3,b7b5,b7b5,1,1
+reserve-03,2,gpt-6.3-astra,high,1T9oP,3,g5g4,g5g4,1,1
+reserve-03,3,gpt-6.3-astra,high,1ej7N,3,d6h2,d6h2,1,1
+reserve-03,4,gpt-6.3-astra,high,0Rpef,3,f1b5,b4a4,1,0
+reserve-03,5,gpt-6.3-astra,high,0VD5d,3,f6g4,f6g4,1,1
+reserve-03,6,gpt-6.3-astra,high,0bnBl,3,d3e3,d3e3,1,1
+reserve-03,7,gpt-6.3-astra,high,01A5W,3,f2e2,g3g6,1,0
+reserve-03,8,gpt-6.3-astra,high,0mWbA,3,c6e5,c6e5,1,1
+reserve-04,1,gpt-6.3-astra,high,0LKzU,4,f5f6,g5e4,1,0
+reserve-04,2,gpt-6.3-astra,high,09iOG,4,f1f7,f1f7,1,1
+reserve-04,3,gpt-6.3-astra,high,13lGl,4,b1b7,c7e6,1,0
+reserve-04,4,gpt-6.3-astra,high,05oHZ,4,c7a5,c7a5,1,1
+reserve-04,5,gpt-6.3-astra,high,0awck,4,h2h1,h8h3,1,0
+reserve-04,6,gpt-6.3-astra,high,0VS55,4,f6f7,c7f7,1,0
+reserve-04,7,gpt-6.3-astra,high,0OdHS,4,g4e4,g4e4,1,1
+reserve-04,8,gpt-6.3-astra,high,15TFy,4,h3h4,h6g5,1,0
+reserve-05,1,gpt-6.3-astra,high,1ULzM,3,f1f6,f1f6,1,1
+reserve-05,2,gpt-6.3-astra,high,0BTm6,3,h1h7,h1h7,1,1
+reserve-05,3,gpt-6.3-astra,high,0Aw0h,3,c5a4,c5a4,1,1
+reserve-05,4,gpt-6.3-astra,high,14OzI,3,g6f7,g6f7,1,1
+reserve-05,5,gpt-6.3-astra,high,04Lo8,3,h1h7,h1h7,1,1
+reserve-05,6,gpt-6.3-astra,high,1e6yW,3,b5c7,b5c7,1,1
+reserve-05,7,gpt-6.3-astra,high,0xV1B,3,c8c1,c8c1,1,1
+reserve-05,8,gpt-6.3-astra,high,1PLsE,3,e5e7,e5e7,1,1
+reserve-06,1,gpt-6.3-astra,high,0whlv,4,f4h5,f4h5,1,1
+reserve-06,2,gpt-6.3-astra,high,1KH74,4,d8b6,d8b6,1,1
+reserve-06,3,gpt-6.3-astra,high,1S5uZ,4,f4f5,f4f5,1,1
+reserve-06,4,gpt-6.3-astra,high,0Dl4g,4,d5f6,d5f6,1,1
+reserve-06,5,gpt-6.3-astra,high,0vuKs,4,e2d2,c3b5,1,0
+reserve-06,6,gpt-6.3-astra,high,1aF3v,4,f6f7,f1d1,1,0
+reserve-06,7,gpt-6.3-astra,high,0TsJd,4,a8f8,g6f8,1,0
+reserve-06,8,gpt-6.3-astra,high,111H1,4,h4f2,h4f2,1,1
+reserve-07,1,gpt-6.3-astra,high,1BCVX,3,h4d4,h4d4,1,1
+reserve-07,2,gpt-6.3-astra,high,0g35P,3,g4d4,g4d4,1,1
+reserve-07,3,gpt-6.3-astra,high,004Op,3,d8d1,d8d1,1,1
+reserve-07,4,gpt-6.3-astra,high,0hSle,3,f3g5,c4d5,1,0
+reserve-07,5,gpt-6.3-astra,high,19O0c,3,c6e4,c6e4,1,1
+reserve-07,6,gpt-6.3-astra,high,0YMIh,3,e5c6,e5c6,1,1
+reserve-07,7,gpt-6.3-astra,high,0Rqqa,3,h5e8,h5e8,1,1
+reserve-07,8,gpt-6.3-astra,high,1Es1L,3,a5b5,a5b5,1,1
+reserve-08,1,gpt-6.3-astra,high,0t3hW,4,f4e5,f4e5,1,1
+reserve-08,2,gpt-6.3-astra,high,0DUKK,4,e6h6,e6f6,1,0
+reserve-08,3,gpt-6.3-astra,high,1B0Y8,4,c7g3,g8h8,1,0
+reserve-08,4,gpt-6.3-astra,high,0Xug9,4,g5g4,g5g4,1,1
+reserve-08,5,gpt-6.3-astra,high,1EtuE,4,f5g4,e2b2,1,0
+reserve-08,6,gpt-6.3-astra,high,0KqWA,4,e4d5,e4d5,1,1
+reserve-08,7,gpt-6.3-astra,high,1DzL7,4,f3b7,f3b7,1,1
+reserve-08,8,gpt-6.3-astra,high,0K5qS,4,d4d3,d4d3,1,1
+mix-01,1,gpt-6.3-astra,low,ladder2-5,1,f4f8,f4f8,1,1
+mix-01,2,gpt-6.3-astra,low,90vW2,1,h1h3,h1h3,1,1
+mix-01,3,gpt-6.3-astra,low,WMVtZ,2,b8b7 c7c6,b8b7 c7c6,1,1
+mix-01,4,gpt-6.3-astra,low,7oICo,2,e4g5 d3e5,e4g5 d3e5,1,1
+mix-01,5,gpt-6.3-astra,low,1MRew,3,d2d3,d2d3,1,1
+mix-01,6,gpt-6.3-astra,low,19aqJ,3,d3c4,d3c4,1,1
+mix-01,7,gpt-6.3-astra,low,0waCG,4,e5e6,d4h4,1,0
+mix-01,8,gpt-6.3-astra,low,0GuTM,4,a4a5,a4a5,1,1
+mix-02,1,gpt-6.3-astra,low,ladder2-4,1,h5h1,h5h1,1,1
+mix-02,2,gpt-6.3-astra,low,kSGWg,1,g3g7,g3g7,1,1
+mix-02,3,gpt-6.3-astra,low,ZxSAC,2,h5f5 d4e6,h5g4 g4g7,1,0
+mix-02,4,gpt-6.3-astra,low,9A10G,2,e4d5 g6f5,e4d5 g6f5,1,1
+mix-02,5,gpt-6.3-astra,low,0jlig,3,d7b5,c8c2,1,0
+mix-02,6,gpt-6.3-astra,low,01aGQ,3,e4e7,e4e7,1,1
+mix-02,7,gpt-6.3-astra,low,1H4aU,4,f2f8,e5e6,1,0
+mix-02,8,gpt-6.3-astra,low,0jpa8,4,c4e5,g4c8,1,0
+mix-03,1,gpt-6.3-astra,low,ladder2-1,1,a2a8,a2a8,1,1
+mix-03,2,gpt-6.3-astra,low,90esT,1,c6d8,c6d8,1,1
+mix-03,3,gpt-6.3-astra,low,Hsw4O,2,g3b8 b8f8,g3b8 b8g3,1,0
+mix-03,4,gpt-6.3-astra,low,f7NfX,2,e6d7 e2a2,e6c6 e2a2,1,0
+mix-03,5,gpt-6.3-astra,low,0YS0f,3,e7b4,e8a8,1,0
+mix-03,6,gpt-6.3-astra,low,0IxiY,3,c4f7,c4f7,1,1
+mix-03,7,gpt-6.3-astra,low,1Wi86,4,f5g6,h5h6,1,0
+mix-03,8,gpt-6.3-astra,low,0DdVI,4,e3e6,g4d1,1,0
+mix-04,1,gpt-6.3-astra,low,ladder2-8,1,d5d1,d5d1,1,1
+mix-04,2,gpt-6.3-astra,low,gCDgx,1,c2f2,c2f2,1,1
+mix-04,3,gpt-6.3-astra,low,V0Iw7,2,b4b2 d8d7,b4b2 d8d7,1,1
+mix-04,4,gpt-6.3-astra,low,xA6Db,2,b5c5 d4f3,b5c5 d4f3,1,1
+mix-04,5,gpt-6.3-astra,low,15paP,3,b4c3,b4c3,1,1
+mix-04,6,gpt-6.3-astra,low,1Pvqf,3,d3d1,d3e2,1,0
+mix-04,7,gpt-6.3-astra,low,1RbNI,4,e4g3,f7f6,1,0
+mix-04,8,gpt-6.3-astra,low,0ZoV2,4,g4e3,g6b6,1,0
+mix-05,1,gpt-6.3-astra,low,ladder2-3,1,h4h8,h4h8,1,1
+mix-05,2,gpt-6.3-astra,low,c7nym,1,e5d7,e5d7,1,1
+mix-05,3,gpt-6.3-astra,low,3NJLr,2,h6g6 h2h7,h6g6 h2h7,1,1
+mix-05,4,gpt-6.3-astra,low,WMVtZ,2,b8b7 c7c6,b8b7 c7c6,1,1
+mix-05,5,gpt-6.3-astra,low,0nSnt,3,d8b6,d8b6,1,1
+mix-05,6,gpt-6.3-astra,low,0gkhq,3,d3e2,g1g7,1,0
+mix-05,7,gpt-6.3-astra,low,0FRVw,4,f7e8,f1g1,1,0
+mix-05,8,gpt-6.3-astra,low,0wE7b,4,d6h2,d8f6,1,0
+mix-06,1,gpt-6.3-astra,low,ladder2-6,1,f4f1,f4f1,1,1
+mix-06,2,gpt-6.3-astra,low,gLyga,1,f2g3,f2g3,1,1
+mix-06,3,gpt-6.3-astra,low,7oICo,2,e4g5 d3e5,e4g5 d3e5,1,1
+mix-06,4,gpt-6.3-astra,low,ZxSAC,2,f1b5 b2b4,h5g4 g4g7,1,0
+mix-06,5,gpt-6.3-astra,low,16DqQ,3,g3g6,d6e7,1,0
+mix-06,6,gpt-6.3-astra,low,0Fcc9,3,c5d6,c5d6,1,1
+mix-06,7,gpt-6.3-astra,low,08lNe,4,f5f6,f5f6,1,1
+mix-06,8,gpt-6.3-astra,low,16v61,4,e7g6,b3c2,1,0
+mix-07,1,gpt-6.3-astra,low,ladder2-7,1,c3c8,c3c8,1,1
+mix-07,2,gpt-6.3-astra,low,WMlHx,1,c7d8,c7d8,1,1
+mix-07,3,gpt-6.3-astra,low,9A10G,2,e4d5 e3f3,e4d5 g6f5,1,0
+mix-07,4,gpt-6.3-astra,low,Hsw4O,2,e1e8 g3g7,g3b8 b8g3,1,0
+mix-07,5,gpt-6.3-astra,low,11ea6,3,g7g6,h3b3,1,0
+mix-07,6,gpt-6.3-astra,low,1YE7O,3,c5f2,c5f2,1,1
+mix-07,7,gpt-6.3-astra,low,1cwOC,4,e5g4,e3f4,1,0
+mix-07,8,gpt-6.3-astra,low,1KBLC,4,d3c3,e4e2,1,0
+mix-08,1,gpt-6.3-astra,low,ladder2-2,1,b7b1,b7b1,1,1
+mix-08,2,gpt-6.3-astra,low,UAyvA,1,g4g8,g4g8,1,1
+mix-08,3,gpt-6.3-astra,low,f7NfX,2,e6c6 c6b5,e6c6 e2a2,1,0
+mix-08,4,gpt-6.3-astra,low,V0Iw7,2,b4b2 d8d7,b4b2 d8d7,1,1
+mix-08,5,gpt-6.3-astra,low,10Ksv,3,d1d5,d1d5,1,1
+mix-08,6,gpt-6.3-astra,low,0MbPR,3,h7h8,a1e1,1,0
+mix-08,7,gpt-6.3-astra,low,0fJXj,4,e4e5,c8b8,1,0
+mix-08,8,gpt-6.3-astra,low,0jCrO,4,a8b8,a8b8,1,1
+mix-01,1,deepseek-v4.1-flash-1214,off,ladder2-5,1,d7d8,f4f8,1,0
+mix-01,2,deepseek-v4.1-flash-1214,off,90vW2,1,h1h2,h1h3,1,0
+mix-01,3,deepseek-v4.1-flash-1214,off,WMVtZ,2,d7f5 g8h8,b8b7 c7c6,1,0
+mix-01,4,deepseek-v4.1-flash-1214,off,7oICo,2,g1g7 h7h8,e4g5 d3e5,1,0
+mix-01,5,deepseek-v4.1-flash-1214,off,1MRew,3,c6c5,d2d3,1,0
+mix-01,6,deepseek-v4.1-flash-1214,off,19aqJ,3,g1g8,d3c4,1,0
+mix-01,7,deepseek-v4.1-flash-1214,off,0waCG,4,d4d5,d4h4,1,0
+mix-01,8,deepseek-v4.1-flash-1214,off,0GuTM,4,b7b8,a4a5,1,0
+mix-02,1,deepseek-v4.1-flash-1214,off,ladder2-4,1,a2a1,h5h1,1,0
+mix-02,2,deepseek-v4.1-flash-1214,off,kSGWg,1,g3h7,g3g7,1,0
+mix-02,3,deepseek-v4.1-flash-1214,off,ZxSAC,2,h5g6 d4c6,h5g4 g4g7,1,0
+mix-02,4,deepseek-v4.1-flash-1214,off,9A10G,2,e4h7 g6g7,e4d5 g6f5,1,0
+mix-02,5,deepseek-v4.1-flash-1214,off,0jlig,3,f4e2,c8c2,1,0
+mix-02,6,deepseek-v4.1-flash-1214,off,01aGQ,3,e4e7,e4e7,1,1
+mix-02,7,deepseek-v4.1-flash-1214,off,1H4aU,4,g5g7,e5e6,1,0
+mix-02,8,deepseek-v4.1-flash-1214,off,0jpa8,4,g4g6,g4c8,1,0
+mix-03,1,deepseek-v4.1-flash-1214,off,ladder2-1,1,h7h8,a2a8,1,0
+mix-03,2,deepseek-v4.1-flash-1214,off,90esT,1,c6d8,c6d8,1,1
+mix-03,3,deepseek-v4.1-flash-1214,off,Hsw4O,2,g3g6,g3b8 b8g3,0,0
+mix-03,4,deepseek-v4.1-flash-1214,off,f7NfX,2,e1e8,e6c6 e2a2,0,0
+mix-03,5,deepseek-v4.1-flash-1214,off,0YS0f,3,e7f6,e8a8,1,0
+mix-03,6,deepseek-v4.1-flash-1214,off,0IxiY,3,b3b8,c4f7,1,0
+mix-03,7,deepseek-v4.1-flash-1214,off,1Wi86,4,e5g7,h5h6,1,0
+mix-03,8,deepseek-v4.1-flash-1214,off,0DdVI,4,g4c8,g4d1,1,0
+mix-04,1,deepseek-v4.1-flash-1214,off,ladder2-8,1,b2b1,d5d1,1,0
+mix-04,2,deepseek-v4.1-flash-1214,off,gCDgx,1,c2c1,c2f2,1,0
+mix-04,3,deepseek-v4.1-flash-1214,off,V0Iw7,2,b4d2 e4f5,b4b2 d8d7,1,0
+mix-04,4,deepseek-v4.1-flash-1214,off,xA6Db,2,b5e8 e5f3,b5c5 d4f3,1,0
+mix-04,5,deepseek-v4.1-flash-1214,off,15paP,3,d5f6,b4c3,1,0
+mix-04,6,deepseek-v4.1-flash-1214,off,1Pvqf,3,d3e4,d3e2,1,0
+mix-04,7,deepseek-v4.1-flash-1214,off,1RbNI,4,e8e2,f7f6,1,0
+mix-04,8,deepseek-v4.1-flash-1214,off,0ZoV2,4,g6e4,g6b6,1,0
+mix-05,1,deepseek-v4.1-flash-1214,off,ladder2-3,1,a7a8,h4h8,1,0
+mix-05,2,deepseek-v4.1-flash-1214,off,c7nym,1,e5f7,e5d7,1,0
+mix-05,3,deepseek-v4.1-flash-1214,off,3NJLr,2,h6h8 g6h8,h6g6 h2h7,1,0
+mix-05,4,deepseek-v4.1-flash-1214,off,WMVtZ,2,d7c6 d3f3,b8b7 c7c6,1,0
+mix-05,5,deepseek-v4.1-flash-1214,off,0nSnt,3,d8g8,d8b6,1,0
+mix-05,6,deepseek-v4.1-flash-1214,off,0gkhq,3,d6f7,g1g7,1,0
+mix-05,7,deepseek-v4.1-flash-1214,off,0FRVw,4,f7g7,f1g1,1,0
+mix-05,8,deepseek-v4.1-flash-1214,off,0wE7b,4,e6g7,d8f6,1,0
+mix-06,1,deepseek-v4.1-flash-1214,off,ladder2-6,1,e2e1,f4f1,1,0
+mix-06,2,deepseek-v4.1-flash-1214,off,gLyga,1,d1d8,f2g3,1,0
+mix-06,3,deepseek-v4.1-flash-1214,off,7oICo,2,h5h6 g1h1,e4g5 d3e5,1,0
+mix-06,4,deepseek-v4.1-flash-1214,off,ZxSAC,2,d4c6 d7d8,h5g4 g4g7,1,0
+mix-06,5,deepseek-v4.1-flash-1214,off,16DqQ,3,f6f8,d6e7,1,0
+mix-06,6,deepseek-v4.1-flash-1214,off,0Fcc9,3,c1c8,c5d6,1,0
+mix-06,7,deepseek-v4.1-flash-1214,off,08lNe,4,h7e7,f5f6,1,0
+mix-06,8,deepseek-v4.1-flash-1214,off,16v61,4,f5h5,b3c2,1,0
+mix-07,1,deepseek-v4.1-flash-1214,off,ladder2-7,1,c3c8,c3c8,1,1
+mix-07,2,deepseek-v4.1-flash-1214,off,WMlHx,1,c7d8,c7d8,1,1
+mix-07,3,deepseek-v4.1-flash-1214,off,9A10G,2,g6g7 g7f8,e4d5 g6f5,1,0
+mix-07,4,deepseek-v4.1-flash-1214,off,Hsw4O,2,g3g7 g7f8,g3b8 b8g3,1,0
+mix-07,5,deepseek-v4.1-flash-1214,off,11ea6,3,g7h7,h3b3,1,0
+mix-07,6,deepseek-v4.1-flash-1214,off,1YE7O,3,d6f4,c5f2,1,0
+mix-07,7,deepseek-v4.1-flash-1214,off,1cwOC,4,e3f2,e3f4,1,0
+mix-07,8,deepseek-v4.1-flash-1214,off,1KBLC,4,e4h1,e4e2,1,0
+mix-08,1,deepseek-v4.1-flash-1214,off,ladder2-2,1,b7b1,b7b1,1,1
+mix-08,2,deepseek-v4.1-flash-1214,off,UAyvA,1,h6h7,g4g8,1,0
+mix-08,3,deepseek-v4.1-flash-1214,off,f7NfX,2,e6b3 g1g8,e6c6 e2a2,1,0
+mix-08,4,deepseek-v4.1-flash-1214,off,V0Iw7,2,b4f2 d3f4,b4b2 d8d7,1,0
+mix-08,5,deepseek-v4.1-flash-1214,off,10Ksv,3,h4h6,d1d5,1,0
+mix-08,6,deepseek-v4.1-flash-1214,off,0MbPR,3,h7g7,a1e1,1,0
+mix-08,7,deepseek-v4.1-flash-1214,off,0fJXj,4,e4e3,c8b8,1,0
+mix-08,8,deepseek-v4.1-flash-1214,off,0jCrO,4,e5b2,a8b8,1,0

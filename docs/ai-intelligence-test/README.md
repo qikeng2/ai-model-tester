@@ -8,6 +8,8 @@ GPT-6.3 Astra High solved **36 of 37 positions** in Codex, including all eight o
 
 On a [second run in local Codex](follow-up/README.md), GPT-6.3 Astra High solved **37/37**. The follow-up also includes **DeepSeek V4.1 Flash 1214 via Ant Digital** with separate replies and scores. The tables below use the first pass.
 
+[Explore 96 harder candidate positions](challenge-bank/README.md) in a separate study. The [offline picker](challenge-bank/picker.html) can build a fresh eight-puzzle prompt from those boards.
+
 ## Scores on distinct boards
 
 The three repeated puzzles count once each. Gained and lost count changes on the same puzzle ID compared with the [earlier runs](archive-attempts.csv), restricted to the 37 boards in this study. Each row represents a model and a requested effort setting. The [summary CSV](summary.csv) also includes token counts.

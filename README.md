@@ -18,6 +18,7 @@ Free to use. No login required. The chat-reply detector needs no API key.
 
 ## Highlights
 
+- [96 new chess positions tested in local Codex](docs/ai-intelligence-test/challenge-bank/README.md). GPT-6.3 Astra High scored 8/8 on two of 16 mixed sheets. [Filter the candidates](docs/ai-intelligence-test/challenge-bank/bank.csv) or download the [offline picker](docs/ai-intelligence-test/challenge-bank/picker.html).
 - [Eight chess puzzles in one reply](docs/ai-intelligence-test/README.md). GPT-6.3 Astra solved 36 of 37 positions on High and 23 on Low in Codex. Check the five prompts, final replies, DeepSeek Harness runs and scoring script.
 - [GLM-5.4 vs. Claude Fable 5.2](docs/glm-5-4/README.md). Removing 217 from three mixed replies changed the leading match in one of 16 combinations.
 - [Kimi K3.2 Flash vs. K3.1 Pro](docs/kimi-k3-2-flash/README.md). Flash returned the requested count on 34 of 36 prompts at max reasoning effort and one at low.
