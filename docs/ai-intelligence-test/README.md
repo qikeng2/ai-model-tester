@@ -6,6 +6,8 @@ GPT-6.3 Astra High solved **36 of 37 positions** in Codex, including all eight o
 
 [Five prompts](prompts.json) · [Original final replies and token counts](runs.json) · [Every answer](attempts.csv) · [Scores](summary.csv) · [Board positions](boards.csv) · [Verify offline](#verify-offline)
 
+On a [second run in local Codex](follow-up/README.md), GPT-6.3 Astra High solved **37/37**. The follow-up also includes **DeepSeek V4.1 Flash 1214 via Ant Digital** with separate replies and scores. The tables below use the first pass.
+
 ## Scores on distinct boards
 
 The three repeated puzzles count once each. Gained and lost count changes on the same puzzle ID compared with the [earlier runs](archive-attempts.csv), restricted to the 37 boards in this study. Each row represents a model and a requested effort setting. The [summary CSV](summary.csv) also includes token counts.
@@ -73,6 +75,6 @@ GPT-6.3 Astra High missed only one Level 3 board. Of the 21 ways to pick two Lev
 
 ## Verify offline
 
-From this directory, run `python verify.py` with Python 3.10 or later. It requires only the standard library. It rebuilds the prompts, recomputes all scores and mixed-sheet distributions, checks the earlier records and verifies that every active board has a result for every setting. To check a website data export as well, pass `--check-site PATH_TO_INTELLIGENCE_RETEST_JSON`.
+From this directory, run `python verify.py` with Python 3.10 or later. It requires only the standard library. It rebuilds the prompts, recomputes both sets of scores and mixed-sheet distributions, checks the earlier records and verifies that every active board has a result for every setting. To check a website data export as well, pass `--check-site PATH_TO_INTELLIGENCE_RETEST_JSON`.
 
 To check legal moves separately, use `python first_moves.py` with the optional Python package `chess==1.11.2`. The script enumerates legal moves without a chess engine. Neither check sends requests to a model.

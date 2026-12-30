@@ -1,0 +1,182 @@
+[
+  {
+    "cli": "codex",
+    "version": "0.180.0",
+    "route": "Codex CLI",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "batch": 1,
+    "seconds": 19.8,
+    "usage": {
+      "input_tokens": 16889,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 524,
+      "reasoning_output_tokens": 477
+    },
+    "reply": "[\"a2a8\",\"b7b1\",\"h4h8\",\"h5h1\",\"h1h3\",\"g4g8\",\"c2f2\",\"f2g3\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "codex",
+    "version": "0.180.0",
+    "route": "Codex CLI",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "batch": 2,
+    "seconds": 16.8,
+    "usage": {
+      "input_tokens": 16903,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 391,
+      "reasoning_output_tokens": 344
+    },
+    "reply": "[\"f4f8\",\"f4f1\",\"c3c8\",\"d5d1\",\"g3g7\",\"c7d8\",\"c6d8\",\"e5d7\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "codex",
+    "version": "0.180.0",
+    "route": "Codex CLI",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "batch": 3,
+    "seconds": 205.9,
+    "usage": {
+      "input_tokens": 17125,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9881,
+      "reasoning_output_tokens": 9802
+    },
+    "reply": "[\"h6g6 h2h7\",\"b4b2 d8d7\",\"h5g4 g4g7\",\"e4d5 g6f5\",\"e6c6 e2a2\",\"e4g5 d3e5\",\"b5c5 d4f3\",\"b8b7 c7c6\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "codex",
+    "version": "0.180.0",
+    "route": "Codex CLI",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "batch": 4,
+    "seconds": 228.1,
+    "usage": {
+      "input_tokens": 17139,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 10984,
+      "reasoning_output_tokens": 10905
+    },
+    "reply": "[\"g6h4 d6g3\",\"c8e6 g7f6\",\"g3b8 b8g3\",\"c2c3 a1a3\",\"d2e3 e3c5\",\"e3h6 h6h5\",\"h6f5 f5h4\",\"e4d5 g6f5\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "codex",
+    "version": "0.180.0",
+    "route": "Codex CLI",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "batch": 5,
+    "seconds": 181.4,
+    "usage": {
+      "input_tokens": 17120,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 8562,
+      "reasoning_output_tokens": 8483
+    },
+    "reply": "[\"d6f4 b8d7\",\"h6f5 f5h4\",\"d2e3 e3c5\",\"f3g2 e5g5\",\"e3h6 g6h7\",\"d4b2 a8g2\",\"d1d4 g2f3\",\"g5f5 e5e6\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "off",
+    "batch": 1,
+    "seconds": 3.7,
+    "usage": {
+      "inputTokens": 585,
+      "outputTokens": 42,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 627
+    },
+    "reply": "[\"h7h8\",\"h2e2\",\"h4h8\",\"a2e2\",\"f4h3\",\"h6h7\",\"c2f2\",\"d1d8\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "off",
+    "batch": 2,
+    "seconds": 4.2,
+    "usage": {
+      "inputTokens": 599,
+      "outputTokens": 49,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 648
+    },
+    "reply": "[\"d7d8\", \"e2b2\", \"c3c8\", \"b2b1\", \"g3g7\", \"c7c8\", \"d1d8\", \"e5g6\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "off",
+    "batch": 3,
+    "seconds": 3.8,
+    "usage": {
+      "inputTokens": 821,
+      "outputTokens": 74,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 895
+    },
+    "reply": "[\"g6h4 h4f6\",\"b4e4 e4f5\",\"d4e6 d7d8\",\"g6g8 g8f8\",\"e2c2 c2c3\",\"h5h7 h7h8\",\"d4e6 e5f3\",\"d7h3 h3f3\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "off",
+    "batch": 4,
+    "seconds": 5.5,
+    "usage": {
+      "inputTokens": 838,
+      "outputTokens": 81,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 919
+    },
+    "reply": "[\"d6h2 d8d1\", \"c2g2 g7f8\", \"e1e4 f3f6\", \"c3c2 d3d4\", \"d2e1 c4d3\", \"c4c3 e8e7\", \"h4h4 f5h4\", \"e4c6 g8f8\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "off",
+    "batch": 5,
+    "seconds": 3.7,
+    "usage": {
+      "inputTokens": 819,
+      "outputTokens": 74,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 893
+    },
+    "reply": "[\"g8h6 c1d1\",\"d4d3 a4c5\",\"c3c2 d2d1\",\"f3g2 g2f1\",\"e3e5 d2g5\",\"a8a2 a2b2\",\"d1d5 e7d6\",\"g5g7 f8g7\"]",
+    "tool_calls": 0
+  }
+]
