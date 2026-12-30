@@ -134,19 +134,14 @@ def reconstruct(*, follow_up=False):
                for r in read_csv("attempts.csv") if r["selected"] == "1"}
     runs = load("follow-up/runs.json" if follow_up else "runs.json")
     index = {(r["model"], r["effort"], r["batch"]): r for r in runs}
-    unscored = {("deepseek-v4.1-flash-1214", "low", 4)} if follow_up else set()
-    expected = {(m, e, p["batch"]) for _, m, _, e in settings for p in prompts}
-    assert len(runs) == len(index) and set(index) == expected - unscored
+    assert len(runs) == len(index) == len(settings) * len(prompts)
     rows, summary, selected, replays = [], [], {}, []
     for cli, model, title, effort in settings:
-        partial_setting = any((model, effort) == item[:2] for item in unscored)
         batch_scores = []
         unique_scores = {}
         input_tokens = output_tokens = 0
         for prompt in prompts:
             b = prompt["batch"]
-            if (model, effort, b) in unscored:
-                continue
             run = index[model, effort, b]
             assert run["cli"] == cli and run["tool_calls"] == 0
             assert run["version"] == {"codex": "0.180.0", "dsh": "0.2.2-rc.1"}[cli]
@@ -171,17 +166,13 @@ def reconstruct(*, follow_up=False):
                 first = int(moves[0] == solution[0])
                 played = " ".join(moves if first else moves[:1])
                 key = (model, effort, pid)
-                keep = int(not partial_setting and key not in selected)
-                if not partial_setting:
-                    selected.setdefault(key, played)
+                keep = int(key not in selected)
+                selected.setdefault(key, played)
                 unique_scores.setdefault(pid, hit)
                 rows.append(dict(model=title, effort=effort, batch=b, level=prompt["level"],
                                  slot=slot, puzzle_id=pid, answer=answer, target=" ".join(solution),
                                  first_correct=first, score=hit, selected=keep, scored_moves=played))
             batch_scores.append(score)
-        if partial_setting:
-            assert len(unique_scores) == 32
-            continue
         assert len(unique_scores) == 37
         mate = sum(v for p, v in unique_scores.items() if boards[p]["mixed_level"] == "1")
         total = sum(unique_scores.values())
@@ -198,15 +189,15 @@ def reconstruct(*, follow_up=False):
                             mate_in_one=mate, two_move=total-mate, solved=total, boards=len(unique_scores),
                             earlier_solved=sum(previous.values()), gained=gains, lost=losses,
                             input_tokens=input_tokens, output_tokens=output_tokens))
-    assert len(selected) == 37 * len(summary) and len(rows) == 8 * len(runs)
-    if follow_up:
-        return rows, summary, None, replays
+    assert len(selected) == 37 * len(settings) and len(rows) == 40 * len(settings)
     export = {
         "models": [dict(model=t, effort=e) for _, _, t, e in settings],
         "puzzles": [dict(id=pid, fen=row["starting_fen"], line=row["solution_with_reply"].split(),
                          moves=[selected[m, e, pid] for _, m, _, e in settings])
                     for pid, row in boards.items()],
     }
+    if follow_up:
+        return rows, summary, export, replays
     hard = next(row for row in summary if row["model"] == "GPT-6.3 Astra" and row["effort"] == "high")
     assert hard["solved"] == 36 and hard["batch_5"] == 8 and hard["earlier_solved"] == 29
     assert [x["puzzle_id"] for x in rows if x["model"] == hard["model"]
@@ -241,5 +232,5 @@ if __name__ == "__main__":
     validate("follow-up/mixed-replay.csv", replays)
     for row in summary:
         print("Follow-up", row["model"], row["effort"], row["solved"], "/", row["boards"])
-    print(f"Verified {len(attempts)//8} follow-up replies and {len(attempts)} answers.")
+    print(f"Verified {len(FOLLOW_UP)*5} follow-up replies and {len(attempts)} answers.")
     runpy.run_path(str(HERE / "verify_archive.py"))

@@ -6,12 +6,11 @@ GPT-6.3 Astra High scored **37/37** on a fresh pass through the five prompts in 
 
 ## Scores
 
-**Partial Low data.** The [raw file](runs.json) contains four Ant Digital Low replies for sheets 1, 2, 3 and 5, with 8, 8, 2 and 3 matches respectively. Sheet 4 has no complete answer in this snapshot. The [slot table](attempts.csv) includes the 32 returned answers with `selected=0` for this incomplete setting. It is excluded from the 37-board comparison and mixed replay.
-
 | Follow-up model | Effort | Sheet 1 | Sheet 2 | Sheet 3 | Sheet 4 | Sheet 5 | Distinct | First pass | Perfect mixed sets in replay |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | GPT-6.3 Astra | high | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 | 37/37 | 36/37 | 100.00% |
 | DeepSeek V4.1 Flash 1214 (Ant Digital) | high | 8/8 | 8/8 | 4/8 | 3/8 | 2/8 | 24/37 | 28/37 | 0.00% |
+| DeepSeek V4.1 Flash 1214 (Ant Digital) | low | 8/8 | 8/8 | 2/8 | 3/8 | 3/8 | 22/37 | 25/37 | 0.00% |
 | DeepSeek V4.1 Flash 1214 (Ant Digital) | off | 2/8 | 2/8 | 0/8 | 0/8 | 0/8 | 4/37 | 3/37 | 0.00% |
 
 For Codex we repeated the same model ID and effort. For DeepSeek we changed from the official `deepseek-flash` alias to `deepseek-v4.1-flash-1214` on Ant Digital through DSH. The first-pass column for DeepSeek uses the official route at the same requested effort. The alias may resolve to a different revision. A difference between these two runs cannot establish an endpoint effect.
@@ -22,6 +21,7 @@ For Codex we repeated the same model ID and effort. For DeepSeek we changed from
 | --- | --- | ---: | --- | --- |
 | GPT-6.3 Astra | high | 36 | `J8LXs` | None |
 | DeepSeek V4.1 Flash 1214 (Ant Digital) | high | 25 | `f7NfX`, `Hsw4O` | `ZxSAC`, `7oICo`, `avNWk`, `C8Sed`, `7Ca0q`, `rFXdD` |
+| DeepSeek V4.1 Flash 1214 (Ant Digital) | low | 25 | `3NJLr` | `V0Iw7`, `9A10G`, `f7NfX`, `bbc6W` |
 | DeepSeek V4.1 Flash 1214 (Ant Digital) | off | 5 | `ladder2-3`, `gCDgx`, `ladder2-7` | `ladder2-2`, `UAyvA` |
 
 We compared the full submitted moves on the first appearance of each board by sheet number. The three duplicate boards still have both answers in [attempts.csv](attempts.csv). The first pass remains the reference for the ranking export. The two runs are kept separate throughout.

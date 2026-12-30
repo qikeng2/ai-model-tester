@@ -253,6 +253,26 @@
     "route": "Ant Digital",
     "model": "deepseek-v4.1-flash-1214",
     "effort": "low",
+    "batch": 4,
+    "seconds": 5891.6,
+    "usage": {
+      "inputTokens": 95,
+      "outputTokens": 130418,
+      "cacheReadTokens": 768,
+      "cacheWriteTokens": 0,
+      "totalTokens": 131281
+    },
+    "reply": "[\"g6h4 b6b3\",\"c8e6 a1c1\",\"g3b8 b8g3\",\"c2c3 d3c3\",\"c7c5 c5d5\",\"e3h6 g4g6\",\"h6f5 f5h4\",\"e4d5 g6f5\"]",
+    "tool_calls": 0,
+    "usage_source": "DSH assistant/message session event",
+    "transport_retries_across_attempts": 4
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
     "batch": 5,
     "seconds": 1205.1,
     "usage": {
