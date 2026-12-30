@@ -6,9 +6,9 @@ GPT-6.3 Astra High solved **36 of 37 positions** in Codex, including all eight o
 
 [Five prompts](prompts.json) · [Original final replies and token counts](runs.json) · [Every answer](attempts.csv) · [Scores](summary.csv) · [Board positions](boards.csv) · [Verify offline](#verify-offline)
 
-On a [second run in local Codex](follow-up/README.md), GPT-6.3 Astra High solved **37/37**. The follow-up also includes **DeepSeek V4.1 Flash 1214 via Ant Digital** with separate replies and scores. The tables below use the first pass.
-
 [Explore 96 harder candidate positions](challenge-bank/README.md) in a separate study. The [offline picker](challenge-bank/picker.html) can build a fresh eight-puzzle prompt from those boards.
+
+On a [second run in local Codex](follow-up/README.md), GPT-6.3 Astra High solved **37/37**. The follow-up also includes **DeepSeek V4.1 Flash 1214 via Ant Digital** with separate replies and scores. Across both Codex High passes, nine of ten fixed sheets scored 8/8. The tables below use the first pass.
 
 ## Scores on distinct boards
 
@@ -45,6 +45,8 @@ The initial DeepSeek High attempts on sheets 3, 4 and 5 were interrupted before 
 Five eight-puzzle prompts are the minimum needed to cover 37 positions. The single-level pools overlap. Puzzle `9A10G` appears on sheets 3 and 4, and `tiimh` and `4GWC9` appear on sheets 4 and 5. For each repeated ID the lower sheet number supplies the leaderboard entry, independent of completion time or score. Both answers remain in [attempts.csv](attempts.csv). Among the 18 paired observations, **11** had identical answers and **3** changed score. A single pass gives limited evidence about repeatability.
 
 Each point requires an exact match to the recorded UCI line. For a three-ply solution the model supplies moves one and three. The middle move belongs to the opponent. A wrong opener ends the scored line, even when the reply contains both moves. The column `answer` preserves the submitted moves, `scored_moves` records the portion used for comparison and `selected` flags the 222 entries used for the distinct-board scores. The scorer does not search for alternative winning lines.
+
+The five sheet scores above come directly from each reply. A ranking reconstructed for those same eight puzzle IDs can differ on repeated boards. For example, DeepSeek High solved `tiimh` on sheet 4 and missed it on sheet 5. Sheet 5 scored 4/8 as submitted. Replaying its eight IDs with the selected moves gives 5/8.
 
 ## How much does a stated reply reveal?
 

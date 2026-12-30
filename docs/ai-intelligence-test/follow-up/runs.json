@@ -15,7 +15,8 @@
       "reasoning_output_tokens": 477
     },
     "reply": "[\"a2a8\",\"b7b1\",\"h4h8\",\"h5h1\",\"h1h3\",\"g4g8\",\"c2f2\",\"f2g3\"]",
-    "tool_calls": 0
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
   },
   {
     "cli": "codex",
@@ -33,7 +34,8 @@
       "reasoning_output_tokens": 344
     },
     "reply": "[\"f4f8\",\"f4f1\",\"c3c8\",\"d5d1\",\"g3g7\",\"c7d8\",\"c6d8\",\"e5d7\"]",
-    "tool_calls": 0
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
   },
   {
     "cli": "codex",
@@ -51,7 +53,8 @@
       "reasoning_output_tokens": 9802
     },
     "reply": "[\"h6g6 h2h7\",\"b4b2 d8d7\",\"h5g4 g4g7\",\"e4d5 g6f5\",\"e6c6 e2a2\",\"e4g5 d3e5\",\"b5c5 d4f3\",\"b8b7 c7c6\"]",
-    "tool_calls": 0
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
   },
   {
     "cli": "codex",
@@ -69,7 +72,8 @@
       "reasoning_output_tokens": 10905
     },
     "reply": "[\"g6h4 d6g3\",\"c8e6 g7f6\",\"g3b8 b8g3\",\"c2c3 a1a3\",\"d2e3 e3c5\",\"e3h6 h6h5\",\"h6f5 f5h4\",\"e4d5 g6f5\"]",
-    "tool_calls": 0
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
   },
   {
     "cli": "codex",
@@ -87,7 +91,180 @@
       "reasoning_output_tokens": 8483
     },
     "reply": "[\"d6f4 b8d7\",\"h6f5 f5h4\",\"d2e3 e3c5\",\"f3g2 e5g5\",\"e3h6 g6h7\",\"d4b2 a8g2\",\"d1d4 g2f3\",\"g5f5 e5e6\"]",
-    "tool_calls": 0
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "batch": 1,
+    "seconds": 163.4,
+    "usage": {
+      "inputTokens": 610,
+      "outputTokens": 15885,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 16495
+    },
+    "reply": "[\"a2a8\",\"b7b1\",\"h4h8\",\"h5h1\",\"h1h3\",\"g4g8\",\"c2f2\",\"f2g3\"]",
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "batch": 2,
+    "seconds": 177.0,
+    "usage": {
+      "inputTokens": 624,
+      "outputTokens": 15129,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 15753
+    },
+    "reply": "[\"f4f8\",\"f4f1\",\"c3c8\",\"d5d1\",\"g3g7\",\"c7d8\",\"c6d8\",\"e5d7\"]",
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "batch": 3,
+    "seconds": 3478.8,
+    "usage": {
+      "inputTokens": 78,
+      "outputTokens": 128032,
+      "cacheReadTokens": 768,
+      "cacheWriteTokens": 0,
+      "totalTokens": 128878
+    },
+    "reply": "[\"h6g6 h2h7\",\"f7f5 b4c3\",\"h5f5 d4e6\",\"e4d5 g6f5\",\"e6c6 e2a2\",\"e4g5 g5f7\",\"b5c5 e2f3\",\"b8b7 c7c6\"]",
+    "tool_calls": 0,
+    "usage_source": "DSH assistant/message session event",
+    "transport_retries_across_attempts": 1
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "batch": 4,
+    "seconds": 1261.4,
+    "usage": {
+      "inputTokens": 863,
+      "outputTokens": 111644,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 112507
+    },
+    "reply": "[\"g6h4 b6b4\",\"a1c1 c1f1\",\"g3b8 b8g3\",\"d3c3 c2c3\",\"d2e3 e3c5\",\"g4h4 h4h5\",\"h6f5 f5h4\",\"g6e6 e3f3\"]",
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "batch": 5,
+    "seconds": 1526.2,
+    "usage": {
+      "inputTokens": 844,
+      "outputTokens": 128914,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 129758
+    },
+    "reply": "[\"d6f4 h3f3\",\"h6f5 f5h4\",\"c7c5 c5b5\",\"g6g2 f3g2\",\"e3h6 h6h7\",\"d4b2 a8g2\",\"d1e2 g2f3\",\"g5f5 f5d7\"]",
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "batch": 1,
+    "seconds": 112.8,
+    "usage": {
+      "inputTokens": 610,
+      "outputTokens": 18383,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 18993
+    },
+    "reply": "[\"a2a8\",\"b7b1\",\"h4h8\",\"h5h1\",\"h1h3\",\"g4g8\",\"c2f2\",\"f2g3\"]",
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "batch": 2,
+    "seconds": 83.5,
+    "usage": {
+      "inputTokens": 624,
+      "outputTokens": 15164,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 15788
+    },
+    "reply": "[\"f4f8\",\"f4f1\",\"c3c8\",\"d5d1\",\"g3g7\",\"c7d8\",\"c6d8\",\"e5d7\"]",
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "batch": 3,
+    "seconds": 1685.6,
+    "usage": {
+      "inputTokens": 846,
+      "outputTokens": 157304,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 158150
+    },
+    "reply": "[\"h6g6 h2h7\",\"d8d7 b4c3\",\"h5g4 g4g7\",\"e4d5 g6d6\",\"e6e8 e8e4\",\"e4f6 f6d7\",\"b5c5 e2f3\",\"b8b7 b7c8\"]",
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "batch": 5,
+    "seconds": 1205.1,
+    "usage": {
+      "inputTokens": 76,
+      "outputTokens": 101942,
+      "cacheReadTokens": 768,
+      "cacheWriteTokens": 0,
+      "totalTokens": 102786
+    },
+    "reply": "[\"d6f4 h3f3\",\"h6f5 f5h4\",\"c7c5 c5d5\",\"f3g2 e5g5\",\"e3h6 h6h7\",\"d4b2 a8g2\",\"d1d2 g2f3\",\"g5f5 f5f7\"]",
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
   },
   {
     "cli": "dsh",
@@ -105,7 +282,8 @@
       "totalTokens": 627
     },
     "reply": "[\"h7h8\",\"h2e2\",\"h4h8\",\"a2e2\",\"f4h3\",\"h6h7\",\"c2f2\",\"d1d8\"]",
-    "tool_calls": 0
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
   },
   {
     "cli": "dsh",
@@ -123,7 +301,8 @@
       "totalTokens": 648
     },
     "reply": "[\"d7d8\", \"e2b2\", \"c3c8\", \"b2b1\", \"g3g7\", \"c7c8\", \"d1d8\", \"e5g6\"]",
-    "tool_calls": 0
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
   },
   {
     "cli": "dsh",
@@ -141,7 +320,8 @@
       "totalTokens": 895
     },
     "reply": "[\"g6h4 h4f6\",\"b4e4 e4f5\",\"d4e6 d7d8\",\"g6g8 g8f8\",\"e2c2 c2c3\",\"h5h7 h7h8\",\"d4e6 e5f3\",\"d7h3 h3f3\"]",
-    "tool_calls": 0
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
   },
   {
     "cli": "dsh",
@@ -159,7 +339,8 @@
       "totalTokens": 919
     },
     "reply": "[\"d6h2 d8d1\", \"c2g2 g7f8\", \"e1e4 f3f6\", \"c3c2 d3d4\", \"d2e1 c4d3\", \"c4c3 e8e7\", \"h4h4 f5h4\", \"e4c6 g8f8\"]",
-    "tool_calls": 0
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
   },
   {
     "cli": "dsh",
@@ -177,6 +358,7 @@
       "totalTokens": 893
     },
     "reply": "[\"g8h6 c1d1\",\"d4d3 a4c5\",\"c3c2 d2d1\",\"f3g2 g2f1\",\"e3e5 d2g5\",\"a8a2 a2b2\",\"d1d5 e7d6\",\"g5g7 f8g7\"]",
-    "tool_calls": 0
+    "tool_calls": 0,
+    "transport_retries_across_attempts": 0
   }
 ]

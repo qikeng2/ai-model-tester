@@ -1,5 +1,7 @@
 model,effort,source,score_0,score_1,score_2,score_3,score_4,score_5,score_6,score_7,score_8,sets,mean,perfect_pct
 GPT-6.3 Astra,high,first-pass,0,0,0,0,0,0,0,82944,207360,290304,7.7143,71.43
 GPT-6.3 Astra,high,follow-up,0,0,0,0,0,0,0,0,290304,290304,8.0000,100.00
+DeepSeek V4.1 Flash,high,first-pass,0,0,0,4608,36096,95232,100608,46080,7680,290304,5.5873,2.65
+DeepSeek V4.1 Flash 1214 (Ant Digital),high,follow-up,0,0,15360,74240,111616,69888,17920,1280,0,290304,4.0159,0.00
 DeepSeek V4.1 Flash,off,first-pass,190512,90720,9072,0,0,0,0,0,0,290304,0.3750,0.00
 DeepSeek V4.1 Flash 1214 (Ant Digital),off,follow-up,163296,108864,18144,0,0,0,0,0,0,290304,0.5000,0.00

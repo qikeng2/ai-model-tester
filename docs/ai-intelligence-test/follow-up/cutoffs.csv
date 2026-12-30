@@ -1,0 +1,2 @@
+model,effort,batch,session_created_utc,ended_at_utc,status,input_tokens,output_tokens,cache_read_tokens,cache_write_tokens,total_tokens,reply,score
+deepseek-v4.1-flash-1214,low,4,2026-12-30T12:50:46.550Z,2026-12-30T13:23:53.392Z,max-tokens,863,256000,0,0,256863,,

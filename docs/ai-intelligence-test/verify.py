@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+from datetime import datetime
 import json
 import re
 import runpy
@@ -20,6 +21,8 @@ CONFIGS = [
 ]
 FOLLOW_UP = [
     ("codex", "gpt-6.3-astra", "GPT-6.3 Astra", "high"),
+    ("dsh", "deepseek-v4.1-flash-1214", "DeepSeek V4.1 Flash 1214 (Ant Digital)", "high"),
+    ("dsh", "deepseek-v4.1-flash-1214", "DeepSeek V4.1 Flash 1214 (Ant Digital)", "low"),
     ("dsh", "deepseek-v4.1-flash-1214", "DeepSeek V4.1 Flash 1214 (Ant Digital)", "off"),
 ]
 UCI = re.compile(r"[a-h][1-8][a-h][1-8][qrbn]?")
@@ -110,23 +113,46 @@ def reconstruct(*, follow_up=False):
         assert row["model"] == "deepseek-flash" and row["effort"] == "high"
         assert row["status"] == "interrupted" and not any(row[k] for k in ("reply", "score", "usage"))
     if follow_up:
+        for row in read_csv("follow-up/cutoffs.csv"):
+            assert row["status"] == "max-tokens" and not (row["score"] or row["reply"])
+            assert row["model"] == "deepseek-v4.1-flash-1214" and row["effort"] in ("high", "low")
+            assert int(row["total_tokens"]) == sum(int(row[k]) for k in (
+                "input_tokens", "output_tokens", "cache_read_tokens", "cache_write_tokens"))
+        retries = Counter()
+        session_retries = Counter()
+        for row in read_csv("follow-up/retries.csv"):
+            k = (row["model"], row["effort"], int(row["batch"]))
+            assert k[0] == "deepseek-v4.1-flash-1214" and k[1] in {"high", "low"} and k[2] in range(1, 6)
+            retries[k] += 1
+            session_retries[k, row["session_created_utc"]] += 1
+            assert session_retries[k, row["session_created_utc"]] == int(row["retry_number"]) and row["reason"] == "TRANSPORT"
+            times = [datetime.fromisoformat(row[field].replace("Z", "+00:00"))
+                     for field in ("session_created_utc", "failed_at_utc", "restarted_at_utc")]
+            assert times[0] < times[1] < times[2]
+            assert not any(row[field] for field in ("reply", "usage", "score"))
         old = {(r["model"], r["effort"], r["puzzle_id"]): int(r["score"])
                for r in read_csv("attempts.csv") if r["selected"] == "1"}
     runs = load("follow-up/runs.json" if follow_up else "runs.json")
     index = {(r["model"], r["effort"], r["batch"]): r for r in runs}
-    assert len(runs) == len(index) == len(settings) * len(prompts)
+    unscored = {("deepseek-v4.1-flash-1214", "low", 4)} if follow_up else set()
+    expected = {(m, e, p["batch"]) for _, m, _, e in settings for p in prompts}
+    assert len(runs) == len(index) and set(index) == expected - unscored
     rows, summary, selected, replays = [], [], {}, []
     for cli, model, title, effort in settings:
+        partial_setting = any((model, effort) == item[:2] for item in unscored)
         batch_scores = []
         unique_scores = {}
         input_tokens = output_tokens = 0
         for prompt in prompts:
             b = prompt["batch"]
+            if (model, effort, b) in unscored:
+                continue
             run = index[model, effort, b]
             assert run["cli"] == cli and run["tool_calls"] == 0
             assert run["version"] == {"codex": "0.180.0", "dsh": "0.2.2-rc.1"}[cli]
             if follow_up:
                 assert run["route"] == ("Codex CLI" if cli == "codex" else "Ant Digital")
+                assert run["transport_retries_across_attempts"] == retries[model, effort, b]
             usage = run["usage"]
             inp = usage["input_tokens" if cli == "codex" else "inputTokens"]
             out = usage["output_tokens" if cli == "codex" else "outputTokens"]
@@ -145,13 +171,17 @@ def reconstruct(*, follow_up=False):
                 first = int(moves[0] == solution[0])
                 played = " ".join(moves if first else moves[:1])
                 key = (model, effort, pid)
-                keep = int(key not in selected)
-                selected.setdefault(key, played)
+                keep = int(not partial_setting and key not in selected)
+                if not partial_setting:
+                    selected.setdefault(key, played)
                 unique_scores.setdefault(pid, hit)
                 rows.append(dict(model=title, effort=effort, batch=b, level=prompt["level"],
                                  slot=slot, puzzle_id=pid, answer=answer, target=" ".join(solution),
                                  first_correct=first, score=hit, selected=keep, scored_moves=played))
             batch_scores.append(score)
+        if partial_setting:
+            assert len(unique_scores) == 32
+            continue
         assert len(unique_scores) == 37
         mate = sum(v for p, v in unique_scores.items() if boards[p]["mixed_level"] == "1")
         total = sum(unique_scores.values())
@@ -168,15 +198,15 @@ def reconstruct(*, follow_up=False):
                             mate_in_one=mate, two_move=total-mate, solved=total, boards=len(unique_scores),
                             earlier_solved=sum(previous.values()), gained=gains, lost=losses,
                             input_tokens=input_tokens, output_tokens=output_tokens))
-    assert len(selected) == 37 * len(settings) and len(rows) == 40 * len(settings)
+    assert len(selected) == 37 * len(summary) and len(rows) == 8 * len(runs)
+    if follow_up:
+        return rows, summary, None, replays
     export = {
         "models": [dict(model=t, effort=e) for _, _, t, e in settings],
         "puzzles": [dict(id=pid, fen=row["starting_fen"], line=row["solution_with_reply"].split(),
                          moves=[selected[m, e, pid] for _, m, _, e in settings])
                     for pid, row in boards.items()],
     }
-    if follow_up:
-        return rows, summary, export, replays
     hard = next(row for row in summary if row["model"] == "GPT-6.3 Astra" and row["effort"] == "high")
     assert hard["solved"] == 36 and hard["batch_5"] == 8 and hard["earlier_solved"] == 29
     assert [x["puzzle_id"] for x in rows if x["model"] == hard["model"]
@@ -211,5 +241,5 @@ if __name__ == "__main__":
     validate("follow-up/mixed-replay.csv", replays)
     for row in summary:
         print("Follow-up", row["model"], row["effort"], row["solved"], "/", row["boards"])
-    print(f"Verified {len(FOLLOW_UP)*5} follow-up replies and {len(attempts)} answers.")
+    print(f"Verified {len(attempts)//8} follow-up replies and {len(attempts)} answers.")
     runpy.run_path(str(HERE / "verify_archive.py"))
