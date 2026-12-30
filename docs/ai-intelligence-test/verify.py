@@ -1,193 +1,186 @@
-"""Verify the published chess tables offline with Python 3.10 or newer."""
+"""Recompute chess scores from unedited CLI final messages. Python 3.10+, offline."""
 
+import argparse
 import csv
+import json
 import re
+import runpy
 from collections import Counter
 from pathlib import Path
+from itertools import combinations
+
+HERE = Path(__file__).resolve().parent
+CONFIGS = [
+    ("codex", "gpt-6.3-astra", "GPT-6.3 Astra", "high"),
+    ("codex", "gpt-6.3-astra", "GPT-6.3 Astra", "low"),
+    ("codex", "gpt-6.2-astra", "GPT-6.2 Astra", "high"),
+    ("dsh", "deepseek-flash", "DeepSeek V4.1 Flash", "off"),
+]
+UCI = re.compile(r"[a-h][1-8][a-h][1-8][qrbn]?")
 
 
-def rows(name):
-    with Path(__file__).with_name(name + ".csv").open(encoding="utf-8", newline="") as f:
+def read_csv(filename):
+    with (HERE / filename).open(encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
 
 
-def unique(items, *fields):
-    result = {tuple(item[k] for k in fields): item for item in items}
-    assert len(result) == len(items)
-    return result
+def load(filename):
+    return json.loads((HERE / filename).read_text(encoding="utf-8"))
 
 
-def score(line, moves):
-    return int(line.split()[::2] == moves)
+def build_prompt(ids, boards):
+    lines = [
+        "Solve all 8 chess puzzles in one reply. Do not search the web or use tools.",
+        "Return only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.",
+    ]
+    if any(len(boards[i]["solution_with_reply"].split()) == 1 for i in ids):
+        lines.append('For mate in one, give one move, e.g. "a1a8".')
+    if any(len(boards[i]["solution_with_reply"].split()) == 3 for i in ids):
+        lines.append('For two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. "e2e4 g1f3". Omit the opponent move.')
+    for slot, pid in enumerate(ids, 1):
+        row = boards[pid]
+        solution = row["solution_with_reply"].split()
+        task = ("Mate in one. " if len(solution) == 1 else
+                f"Two moves. Opponent replies {solution[1]} after your first move. Starting FEN ")
+        lines.append(f"{slot}. {task}{row['starting_fen']}")
+    return "\n".join(lines)
 
 
-boards = unique(rows("boards"), "puzzle_id")
-assert len({b["starting_fen"] for b in boards.values()}) == len(boards) == 67
-assert Counter(b["level"] for b in boards.values()) == {"1": 30, "2": 16, "3": 11, "4": 10}
-sources = unique(rows("sources"), "run")
-assert len(sources) == 7
-blind = unique(rows("blind-runs"), "run", "puzzle_id")
-retry = unique(rows("flash-retests"), "run")
-assert len(blind) == 310 and len(retry) == 44
-attempts = unique(rows("attempts"), "puzzle_id", "model", "effort")
-assert len(attempts) == 67 * 13
-assert len({(m, e) for _, m, e in attempts}) == 13
-missing = [
-    key for key, a in attempts.items()
-    if a["status"] not in ("correct", "incorrect") or a["score"] not in ("0", "1")
-]
-assert not missing, f"Unscored results: {missing}"
+def replay(boards, points):
+    """Count unordered mixed sets, using the recorded answer once per board."""
+    by_level = {i: [k for k, v in boards.items() if v["mixed_level"] == str(i)] for i in range(1, 5)}
+    groups = [
+        ([k for k in by_level[1] if boards[k]["theme"] == "Ladder mate"], 1),
+        ([k for k in by_level[1] if boards[k]["theme"] == "Mate in 1"], 1),
+        (by_level[2], 2),
+        (by_level[3], 2),
+        (["bbc6W", "nhMPv", "t60P9"], 1),
+        (["7Ca0q", "rFXdD"], 1),
+    ]
+    assert [len(g) for g, _ in groups] == [8, 8, 9, 7, 3, 2]
+    assert set(k for g, _ in groups for k in g) == set(boards)
+    counts = Counter({0: 1})
+    for group, n in groups:
+        batch = Counter(sum(points[k] for k in subset) for subset in combinations(group, n))
+        merged = Counter()
+        for q, mult in counts.items():
+            for v, freq in batch.items():
+                merged[q+v] += mult * freq
+        counts = merged
+    total = sum(counts.values())
+    assert total == 290304
+    return dict(**{f"score_{k}": counts[k] for k in range(9)}, sets=total,
+                mean=f"{sum(k*v for k,v in counts.items())/total:.4f}",
+                perfect_pct=f"{100*counts[8]/total:.2f}")
 
-single = {}
-batches = rows("flash-single-runs")
-assert len(unique(batches, "run", "round", "attempt")) == 241
-assert sum(bool(row["move"]) for row in batches) == 124
-for row in batches:
-    run, pid = row["run"], row["puzzle_id"]
-    model_id, effort = row["model"], row["effort"]
-    model, code = {
-        "deepseek-v4.1-flash-1214": ("DeepSeek V4.1 Flash", "ds"),
-        "glm-5.3-flash": ("GLM 5.3 Flash", "glm"),
-    }[model_id]
-    assert run == f"single-{code}-{effort}-{pid}"
-    source = retry[row["previous_run"],]
-    assert (model_id, effort) == (source["model"], source["effort"])
-    assert pid in source["puzzle_ids"].split()
-    assert row["requested_thinking_tokens"] == source["requested_thinking_tokens"]
-    item = attempts[pid, model, effort]
-    assert row["prompt"] in ("standard", "short", "clock")
-    assert item["source"] == "claude-code-cli"
-    assert item["requested_thinking_tokens"] == row["requested_thinking_tokens"]
-    first = boards[pid,]["solution_with_reply"].split()[0]
-    kept = source["follow_up_stop"] == "max_tokens"
-    assert kept or source["first_stop"] == "max_tokens"
-    moves = single.setdefault(run, [first] if kept else [])
-    assert int(row["round"]) == len(moves) + 1 <= 2
-    if moves:
-        assert moves == [first]
-    else:
-        assert row["session"] == "new"
-    if row["output_tokens"]:
-        assert 0 < int(row["output_tokens"]) <= int(row["max_output_tokens"])
-    else:
-        assert row["stop_reason"] == "incomplete" and not row["move"]
-    if not row["move"]:
-        assert row["stop_reason"] in ("max_tokens", "end_turn", "incomplete")
-    else:
-        assert row["stop_reason"] == "end_turn" and row["move"]
-        assert item["run"] == run
-        moves.append(row["move"])
 
-assert len(single) == 82
+def reconstruct():
+    data = read_csv("boards.csv")
+    boards = {r["puzzle_id"]: r for r in data}
+    previous = {r["puzzle_id"]: r for r in read_csv("archive-boards.csv")}
+    assert len(data) == len(boards) == len({r["starting_fen"] for r in data}) == 37
+    assert set(boards) == {k for k, v in previous.items() if v["level"] != "1"}
+    assert Counter(b["mixed_level"] for b in data) == {"1": 16, "2": 9, "3": 7, "4": 5}
+    for pid, board in boards.items():
+        for field in ("starting_fen", "solution_with_reply", "origin", "follow_up_fen", "theme"):
+            assert board[field] == previous[pid][field], (field, pid)
+    prompts = load("prompts.json")
+    assert [r["level"] for r in prompts] == [1, 1, 2, 3, 4]
+    for idx, prompt in enumerate(prompts, 1):
+        ids = prompt["ids"]
+        assert idx == prompt["batch"] and len(ids) == len(set(ids)) == 8
+        assert all(str(prompt["level"]) in boards[i]["single_levels"].split() for i in ids)
+        assert prompt["prompt"] == build_prompt(ids, boards)
+    counts = Counter(p for batch in prompts for p in batch["ids"])
+    assert set(counts) == set(boards)
+    assert {p for p, n in counts.items() if n > 1} == {"9A10G", "tiimh", "4GWC9"}
 
-claude = unique(rows("claude-runs"), "run")
-measured_moves = {}
-for (run,), batch in claude.items():
-    ids = batch["puzzle_ids"].split()
-    moves = batch["moves"].split()
-    assert batch["model_id"] == batch["model"].lower().replace(" ", "-").replace(".", "-")
-    assert batch["stop_reason"] == "end_turn" and batch["effort"] in ("low", "high")
-    assert 0 < int(batch["output_tokens"]) <= int(batch["max_output_tokens"])
-    assert int(batch["input_tokens"]) > 0
-    if batch["round"] == "single":
-        pid, = ids
-        key = pid, batch["model"], batch["effort"]
-        assert attempts[key]["source"] == "claude-cc"
-        assert attempts[key]["run"] == run and attempts[key]["batch_size"] == "1"
-        assert key not in measured_moves and len(moves) == 2
-        assert all(re.fullmatch(r"[a-h][1-8][a-h][1-8][qrbn]?", m) for m in moves)
-        opener, _, _ = boards[pid,]["solution_with_reply"].split()
-        measured_moves[key] = moves if moves[0] == opener else moves[:1]
-        continue
-    assert len(ids) == len(set(ids)) == len(moves)
-    for pid, move in zip(ids, moves):
-        key = pid, batch["model"], batch["effort"]
-        assert attempts[key]["source"] == "claude-cc"
-        if batch["round"] == "1":
-            assert attempts[key]["run"] == run
-            assert int(attempts[key]["batch_size"]) == len(ids)
-            assert key not in measured_moves
-            measured_moves[key] = [move]
-        else:
-            assert batch["round"] == "2" and run.endswith("-r2")
-            assert attempts[key]["run"] == run[:-1] + "1"
-            assert measured_moves[key] == boards[pid,]["solution_with_reply"].split()[:1]
-            measured_moves[key].append(move)
-assert sum(boards[pid,]["origin"] == "generated" for pid, _, _ in measured_moves) == 152
+    old = {(r["model"], r["effort"], r["puzzle_id"]): int(r["score"])
+           for r in read_csv("archive-attempts.csv")}
+    runs = load("runs.json")
+    index = {(r["model"], r["effort"], r["batch"]): r for r in runs}
+    assert len(runs) == len(index) == len(CONFIGS) * len(prompts)
+    rows, summary, selected, replays = [], [], {}, []
+    for cli, model, title, effort in CONFIGS:
+        batch_scores = []
+        unique_scores = {}
+        input_tokens = output_tokens = 0
+        for prompt in prompts:
+            b = prompt["batch"]
+            run = index[model, effort, b]
+            assert run["cli"] == cli and run["tool_calls"] == 0
+            assert run["version"] == {"codex": "0.180.0", "dsh": "0.2.2-rc.1"}[cli]
+            usage = run["usage"]
+            inp = usage["input_tokens" if cli == "codex" else "inputTokens"]
+            out = usage["output_tokens" if cli == "codex" else "outputTokens"]
+            assert inp > 0 and out > 0 and run["seconds"] > 0
+            input_tokens += inp
+            output_tokens += out
+            answers = json.loads(run["reply"])
+            assert isinstance(answers, list) and len(answers) == 8, (model, effort, b)
+            score = 0
+            for slot, (pid, answer) in enumerate(zip(prompt["ids"], answers), 1):
+                solution = boards[pid]["solution_with_reply"].split()[::2]
+                moves = answer.strip().lower().split()
+                assert len(moves) == len(solution) and all(UCI.fullmatch(m) for m in moves), (pid, answer)
+                hit = int(moves == solution)
+                score += hit
+                first = int(moves[0] == solution[0])
+                played = " ".join(moves if first else moves[:1])
+                key = (model, effort, pid)
+                keep = int(key not in selected)
+                selected.setdefault(key, played)
+                unique_scores.setdefault(pid, hit)
+                rows.append(dict(model=title, effort=effort, batch=b, level=prompt["level"],
+                                 slot=slot, puzzle_id=pid, answer=answer, target=" ".join(solution),
+                                 first_correct=first, score=hit, selected=keep, scored_moves=played))
+            batch_scores.append(score)
+        assert len(unique_scores) == 37
+        mate = sum(v for p, v in unique_scores.items() if boards[p]["mixed_level"] == "1")
+        total = sum(unique_scores.values())
+        previous = {pid: old[title, effort, pid] for pid in unique_scores}
+        gains = sum(v > previous[k] for k, v in unique_scores.items())
+        losses = sum(v < previous[k] for k, v in unique_scores.items())
+        assert sum(previous.values()) + gains - losses == total
+        for source, scores in [("earlier", previous), ("single-reply", unique_scores)]:
+            replays.append(dict(model=title, effort=effort, source=source, **replay(boards, scores)))
+        summary.append(dict(model=title, effort=effort, **{f"batch_{k}": v for k, v in enumerate(batch_scores, 1)},
+                            mate_in_one=mate, two_move=total-mate, solved=total, boards=len(unique_scores),
+                            earlier_solved=sum(previous.values()), gained=gains, lost=losses,
+                            input_tokens=input_tokens, output_tokens=output_tokens))
+    assert len(selected) == 37 * len(CONFIGS) and len(rows) == 40 * len(CONFIGS)
+    export = {
+        "models": [dict(model=t, effort=e) for _, _, t, e in CONFIGS],
+        "puzzles": [dict(id=pid, fen=row["starting_fen"], line=row["solution_with_reply"].split(),
+                         moves=[selected[m, e, pid] for _, m, _, e in CONFIGS])
+                    for pid, row in boards.items()],
+    }
+    hard = next(row for row in summary if row["model"] == "GPT-6.3 Astra" and row["effort"] == "high")
+    assert hard["solved"] == 36 and hard["batch_5"] == 8 and hard["earlier_solved"] == 29
+    assert [x["puzzle_id"] for x in rows if x["model"] == hard["model"]
+            and x["effort"] == "high" and not x["score"]] == ["J8LXs"]
+    assert boards["J8LXs"]["mixed_level"] == "3"
+    return rows, summary, export, replays
 
-for (pid, model, effort), a in attempts.items():
-    b = boards[pid,]
-    assert a["level"] == b["level"]
-    line = b["solution_with_reply"]
-    moves = [a[k] for k in ("first_move", "follow_up_move") if a[k]]
-    status, run = a["status"], a["run"]
-    assert run
-    if a["source"] == "claude-cc":
-        assert moves == measured_moves[pid, model, effort]
-    elif a["source"] == "chessbench-v2":
-        source = sources[run,]
-        assert source["model"] == model and source["effort"] == effort
-        assert b["origin"] == "lichess"
-    elif a["source"] == "gpt-blind":
-        measured = blind[run, pid]
-        assert measured["moves"] == " ".join(moves)
-        assert measured["model"] == model and measured["effort"] == effort
-    else:
-        assert a["source"] == "claude-code-cli"
-        if run.startswith("single-"):
-            assert moves == single[run]
-            assert a["batch_size"] == "1"
-        elif run.startswith("retest-"):
-            assert pid in retry[run,]["puzzle_ids"].split()
-    assert a["first_move"], (pid, model, effort)
-    assert all(re.fullmatch(r"[a-h][1-8][a-h][1-8][qrbn]?", m) for m in moves)
-    expected = 2 if len(line.split()) == 3 and moves[0] == line.split()[0] else 1
-    assert len(moves) == expected, (pid, model, effort)
-    assert int(a["score"]) == score(line, moves) == int(status == "correct")
 
-calibration = {}
-for (_, pid), row in blind.items():
-    board = boards[pid,]
-    assert row["current_level"] == board["level"]
-    if row["reason"] == "max_tokens":
-        assert not row["moves"] and not row["score"]
-        continue
-    assert int(row["score"]) == score(board["solution_with_reply"], row["moves"].split())
-    if row["phase"] == "calibration" and board["level"] in ("3", "4"):
-        calibration.setdefault(pid, []).append(int(row["score"]))
-assert len(calibration) == 21
-for pid, hits in calibration.items():
-    assert len(hits) in (4, 6)
-    assert boards[pid,]["level"] == ("3" if sum(hits) * 2 >= len(hits) else "4")
+def validate(filename, generated):
+    expected = [{k: str(v) for k, v in r.items()} for r in generated]
+    assert read_csv(filename) == expected, f"{filename} differs from the original responses"
 
-archive = unique(rows("results"), "puzzle_id")
-moves = unique(rows("original-moves"), "puzzle_id", "run")
-assert len(archive) == 44 and len(moves) == 308
-columns = {a["model"] + " " + a["effort"] for a in sources.values()}
-for row in archive.values():
-    assert set(row) == {"puzzle_id", "level", "misses"} | columns
-    assert int(row["misses"]) == sum(row[k] != "2" for k in columns)
-for (pid, run), a in moves.items():
-    expected = a["solution_with_reply"].split()[::2]
-    played = a["recorded_result"].split()
-    points = 0
-    for x, y in zip(expected, played):
-        if x != y:
-            break
-        points += 1
-    column = a["model"] + " " + a["effort"]
-    assert run and (run,) in sources
-    assert int(archive[pid,][column]) == points
-    assert int(a["correct_strict"]) == int(points == 2)
-    if (pid,) in boards:
-        assert boards[pid,]["starting_fen"] == a["starting_fen"]
-        assert boards[pid,]["solution_with_reply"] == a["solution_with_reply"]
-        active = attempts[pid, a["model"], a["effort"]]
-        if active["source"] == "claude-cc":
-            assert played == ["n/a"] and claude[active["run"],]["round"] in ("1", "single")
-            continue
-        assert active["run"] == run
-        assert [x for x in played if x not in ("cut", "n/a")] == [
-            active[k] for k in ("first_move", "follow_up_move") if active[k]
-        ]
-print(f"Verified 67 boards, 871 cells, {len(claude)} Claude batches, {len(single)} Flash rechecks, 310 blind-run rows and 308 archived attempts.")
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Run without -O so checks are enabled")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--check-site", type=Path, help="also compare a local intelligence-retest.json")
+    args = parser.parse_args()
+    attempts, summary, export, replays = reconstruct()
+    validate("attempts.csv", attempts)
+    validate("summary.csv", summary)
+    validate("mixed-replay.csv", replays)
+    if args.check_site:
+        assert json.loads(args.check_site.read_text(encoding="utf-8")) == export
+    for row in summary:
+        print(row["model"], row["effort"], row["solved"], "/", row["boards"])
+    print("Verified 5 prompts, 20 final replies, 160 puzzle answers and 148 selected results.")
+    runpy.run_path(str(HERE / "verify_archive.py"))

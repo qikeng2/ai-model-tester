@@ -1,162 +1,70 @@
-# AI Intelligence Test
+# Eight chess puzzles in one reply
 
-[Try the chess test](https://aimodeltester.com/ai-intelligence-test) · [67 boards](boards.csv) · [Results by board and model](attempts.csv) · [Original 44-board scores](results.csv)
+December 30, 2026 · [AI Model Tester](https://aimodeltester.com/ai-intelligence-test) · [Earlier studies](archive.md)
 
-## Current chess set · December 28, 2026
+GPT-6.3 Astra High solved **36 of 37 positions** in Codex, including all eight on the Level 4 sheet. On the same boards, GPT-6.3 Astra Low solved **23** and GPT-6.2 Astra High solved **28**. These are results from five fixed prompts per setting. Each prompt asked for eight answers in a single reply.
 
-The test draws eight boards. A mixed draw uses two per level. The table covers six models at 13 settings. A model can earn a rank only when it has a score on all eight boards in the draw.
+[Five prompts](prompts.json) · [Original final replies and token counts](runs.json) · [Every answer](attempts.csv) · [Scores](summary.csv) · [Board positions](boards.csv) · [Verify offline](#verify-offline)
 
-| Level | Boards | Task |
-| --- | ---: | --- |
-| 1 | 30 | Back-rank mate in one. Half of each draw uses words and half uses FEN. |
-| 2 | 16 | Mate in one from FEN. Each draw includes equal numbers of two-rook ladder mates and Lichess positions. |
-| 3 | 11 | Find both moves. The calibration agents completed at least half their attempts on each board. |
-| 4 | 10 | Find both moves. The calibration agents completed fewer than half their attempts on each board. |
+## Scores on distinct boards
 
-[boards.csv](boards.csv) gives the starting FEN, text description where applicable, full solution and follow-up FEN. In a three-ply solution the middle move belongs to the opponent. To reproduce the score, compare the recorded moves with the first and third moves of the solution. A wrong opener ends the attempt.
+The three repeated puzzles count once each. Gained and lost count changes on the same puzzle ID compared with the [earlier runs](archive-attempts.csv), restricted to the 37 boards in this study. Each row represents a model and a requested effort setting.
 
-The website asks for all eight answers in one message. For Levels 3 and 4 the prompt gives the opponent's reply up front. Each answer contains the model's two moves separated by a space. Most reference runs on these puzzles used a different procedure. Models received an updated board after a correct opener. The Opus High recheck on bbc6W used one prompt. A score comparison across these two procedures cannot isolate the effect of the model alone.
+| Model | Effort | Mate in one | Two moves | Total | Earlier | Gained | Lost |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| GPT-6.3 Astra | high | 16/16 | 20/21 | 36/37 | 29/37 | 8 | 1 |
+| GPT-6.3 Astra | low | 16/16 | 7/21 | 23/37 | 22/37 | 4 | 3 |
+| GPT-6.2 Astra | high | 16/16 | 12/21 | 28/37 | 31/37 | 2 | 5 |
+| DeepSeek V4.1 Flash | off | 3/16 | 0/21 | 3/37 | 4/37 | 1 | 2 |
 
-## What the comparison covers
+GPT-6.3 Astra High solved all eight positions it missed in the earlier records. It missed one that it previously solved, [J8LXs](https://lichess.org/training/J8LXs). The model played `e3h6` correctly, then gave `g4g6` after the stated reply `e8e7`. The recorded continuation is `h6h5`.
 
-[attempts.csv](attempts.csv) has one row per board and model setting. All **871 combinations** have a complete result, covering 67 boards at 13 settings. Scores are 1 for a complete solution and 0 for a submitted wrong move. Only compare scores on the same set of boards.
+The earlier GPT-6.3 Astra High score of 29/37 combines eight locally generated mates with [29 ChessBench results](sources.csv). ChessBench supplied one position per request and revealed the reply after a correct opener. The new prompts give the reply up front. Client, prompt, batch size and inference conditions also differ. These measurements cannot isolate the contribution of any one change.
 
-| Source | Coverage | How to check |
-| --- | --- | --- |
-| ChessBench v2 | 200 scores from 29 Lichess positions | [Source runs](sources.csv) include the original files at a pinned revision. Match puzzle ID, starting FEN and solution. The 29 boards include 21 from the previous set and eight additional mates in one. |
-| GPT blind runs | 114 attempts, three settings on 38 locally generated boards | Match the run ID and puzzle ID in [blind-runs.csv](blind-runs.csv). For repeated boards we use the first attempt. |
-| Claude via CC API | 155 attempts, four settings | [Claude runs](claude-runs.csv) include the ordered puzzle IDs, UCI moves, requested output cap and token usage for each scored batch. |
-| Flash via Claude Code CLI | 402 attempts, six settings on all 67 boards | The CLI called DeepSeek V4.1 Flash (deepseek-v4.1-flash-1214) and GLM 5.3 Flash (glm-5.3-flash) through Ant Digital. Off disables thinking. Low and High request the named effort. [Earlier hard-board retries](flash-retests.csv) give the output caps and stop reasons. |
+## Five measured sheets
 
-ChessBench ran one puzzle per request. Our local runs used groups of one to eight boards with tools and web search disabled. We read UCI coordinates in order, including unambiguous coordinates inside objects or single-item arrays. We kept the first scorable Flash result, retrying incomplete responses in smaller groups or with a higher output limit. Requested budgets are separate from observed output token counts. A timeout or truncation alone cannot establish whether a model can solve a board.
-
-## Claude results on the 38 generated boards
-
-All four settings solved all 38 new positions. Each setting received the same five groups of 8, 8, 8, 8 and 6 positions in the same order. The output column counts tokens across those five requests, including reasoning. The last two columns combine the new results with earlier runs and the scored rechecks.
-
-| Requested model | Effort | New boards | Output tokens | Levels 3 and 4 | All boards |
-| --- | --- | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | low | 38/38 | 3,869 | 13/21 | 59/67 |
-| Claude Opus 5.6 | high | 38/38 | 35,886 | 15/21 | 61/67 |
-| Claude Sonnet 5.6 | low | 38/38 | 3,528 | 1/21 | 47/67 |
-| Claude Sonnet 5.6 | high | 38/38 | 21,332 | 3/21 | 49/67 |
-
-We used local Claude Code CLI 2.1.346 in bare mode with no tools and a fresh session per batch. The CLI sent Messages requests with adaptive thinking and the selected effort through CC API. The model IDs are the names reported by that relay. Each CLI invocation used `--bare`, `--no-session-persistence` and the specified `--effort`. For the 38 generated boards the output limits were 4,096 tokens on Low and 16,384 on High. To replay a batch, take the positions from boards.csv in the order listed in claude-runs.csv and use the test's first-round instructions with the matching batch size.
-
-Three archived Opus replies were unparseable. We kept the original entries in [original-moves.csv](original-moves.csv) and scored the first complete recheck for each board at the same effort. On 7Ca0q (High) and nhMPv (Low), Opus played the second move of the solution first. Both count as incorrect.
-
-On bbc6W (High), earlier requests timed out or reached output limits of 16,384, 32,768 and 65,536 tokens without a usable move. The first single-prompt attempt also reached its 16,384 token cap. We rechecked this board using a blitz instruction and a 98,304-token limit. The clock was a prompt instruction, with no ten-second timeout enforced. The prompt supplied the opponent move and asked for both moves together. The single row in [claude-runs.csv](claude-runs.csv) preserves the full answer. The scored attempt ends at the first wrong move. Opus returned `e3h6 h6h7` and scored 0/1.
-
-The single-board prompt was
-
-```text
-Solve this chess puzzle in one reply. Do not search the web or use tools.
-For two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space. Omit the opponent move.
-Two moves. Opponent replies f8h7 after your first move. Starting FEN 5nr1/p3k1pR/1p1qppP1/3p4/2rP4/2P1QP2/P2B2K1/4R3 w - - 6 31
-Blitz chess. You have 10 seconds on the clock. Make your best guess now without a long search. Return only a JSON array with one lowercase UCI string, e.g. ["e2e4 g1f3"].
-```
-
-## Flash results after individual rechecks
-
-We revisited 82 unanswered entries on the two-move puzzles using Claude Code CLI with tools disabled and Ant Digital's Messages endpoint. We kept the original model IDs, Low and High settings, and requested thinking budgets of 7,424 and 11,520 tokens. We asked one position at a time. For the four entries with a correct first move we kept that move and requested only the follow-up. We scored the first complete answer, including wrong moves.
-
-Each entry in [flash-single-runs.csv](flash-single-runs.csv) links to its earlier batch in [flash-retests.csv](flash-retests.csv). The 82 additional scores include 30 correct and 52 incorrect solutions. Of the 241 accepted requests, 124 returned usable moves, 114 reached the output cap, two ended without a usable move and one timed out locally. An additional request for a 163,840-token output cap returned HTTP 400 and is excluded from the table. The output limit includes reasoning. The requested thinking budget does not tell us how many reasoning tokens the provider actually used.
-
-| Model | Effort | Level 1 | Level 2 | Level 3 | Level 4 | All boards |
+| Model | Effort | 1 · Level 1 | 2 · Level 1 | 3 · Level 2 | 4 · Level 3 | 5 · Level 4 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| DeepSeek V4.1 Flash | high | 30/30 | 15/16 | 5/11 | 4/10 | 54/67 |
-| DeepSeek V4.1 Flash | low | 30/30 | 16/16 | 6/11 | 1/10 | 53/67 |
-| DeepSeek V4.1 Flash | off | 24/30 | 4/16 | 0/11 | 0/10 | 28/67 |
-| GLM 5.3 Flash | high | 30/30 | 15/16 | 4/11 | 3/10 | 52/67 |
-| GLM 5.3 Flash | low | 30/30 | 16/16 | 6/11 | 1/10 | 53/67 |
-| GLM 5.3 Flash | off | 29/30 | 4/16 | 0/11 | 0/10 | 33/67 |
+| GPT-6.3 Astra | high | 8/8 | 8/8 | 8/8 | 7/8 | 8/8 |
+| GPT-6.3 Astra | low | 8/8 | 8/8 | 4/8 | 3/8 | 2/8 |
+| GPT-6.2 Astra | high | 8/8 | 8/8 | 8/8 | 3/8 | 3/8 |
+| DeepSeek V4.1 Flash | off | 2/8 | 1/8 | 0/8 | 0/8 | 0/8 |
 
-Each round uses a single FEN. Each row reports the output cap and stop reason. A blank move means that no single usable move was recorded. If a request timed out before the final usage event, the token count is empty. The individual retries and the original group tests have different conditions. We kept the requested effort constant for each entry while varying the total output cap and, in some retries, asking for a shorter calculation.
+All four settings received the same five sheets. Each sheet used a new session in an empty working directory. The user message contained the website prompt only, with no solutions or puzzle IDs. We requested no web or tool use and checked the returned events for tool calls. Only settings with all 37 positions scored are included. Further DeepSeek measurements are in progress. No Claude retest is included.
 
-### Single-board prompts
+Five eight-puzzle prompts are the minimum needed to cover 37 positions. The single-level pools overlap. Puzzle `9A10G` appears on sheets 3 and 4, and `tiimh` and `4GWC9` appear on sheets 4 and 5. For each repeated ID the lower sheet number supplies the leaderboard entry, independent of completion time or score. Both answers remain in [attempts.csv](attempts.csv). Among the 12 paired observations, **7** had identical answers and **1** changed score. A single pass gives limited evidence about repeatability.
 
-The system message was `You are a chess puzzle solver. Follow the user instructions exactly.` The first line of the user message depends on the round.
+Each point requires an exact match to the recorded UCI line. For a three-ply solution the model supplies moves one and three. The middle move belongs to the opponent. A wrong opener ends the scored line, even when the reply contains both moves. The column `answer` preserves the submitted moves, `scored_moves` records the portion used for comparison and `selected` flags the 148 entries used for the distinct-board scores. The scorer does not search for alternative winning lines.
 
-- Round 1 uses `Round 1. Find the best first move in this chess position. <starting_fen>`
-- Round 2 uses `Round 2. After <first_move> the opponent played <reply>. Find the best next move in the updated position. <follow_up_fen>`
+## How much does a stated reply reveal?
 
-The second line was `Do not search the web or use tools. <instruction> Give your best move even if unsure. Return only a JSON array with one lowercase UCI move, e.g. ["e2e4"].`
+In [nhMPv](https://lichess.org/training/nhMPv), Black has 33 legal first moves. Only `d4b2` allows White to play the stated reply `a1b2`. Two other boards, `3NJLr` and `avNWk`, also have just one compatible opener. The second move still has to be found. The [legal move counts](first-move-options.csv) measure how much information is in the prompt. They cannot tell us which reasoning strategy a model used.
 
-The prompt column identifies the instruction used for each request.
+## Mixed-sheet replay
 
-- `standard` used “Keep analysis brief.”
-- `short` used “Time limit: use at most N tokens of reasoning. Stop after a short calculation and commit to one move.” N was 1,200 on Low and 2,500 on High.
-- `clock` used “You are playing bullet chess with 2 seconds left. Think for under 300 tokens. Pick your best move by intuition now, without lengthy variations or proof.” The wording did not impose a two-second timeout. This prompt produced one scored first move on f7NfX for DeepSeek High, which was incorrect.
+For each setting we kept the selected answer on every board fixed and counted the possible scores across **290,304** mixed sets. This calculation involves no additional model calls.
 
-## Calibration and rechecks
+| Model | Effort | Mean out of 8 | Sets scoring 8 | Share |
+| --- | --- | ---: | ---: | ---: |
+| GPT-6.3 Astra | high | 7.7143 | 207360 | 71.43% |
+| GPT-6.3 Astra | low | 3.7937 | 0 | 0.00% |
+| GPT-6.2 Astra | high | 5.1825 | 1792 | 0.62% |
+| DeepSeek V4.1 Flash | off | 0.3750 | 0 | 0.00% |
 
-[blind-runs.csv](blind-runs.csv) separates calibration, supplementary runs and fresh-session rechecks. GPT-6.3 Astra Low and High each attempted the original 59 boards in 12 eight-board groups with repeats, then eight additional mates. We pooled Low and High for difficulty selection, with four or six attempts per two-move board. We used GPT-6.2 Astra High on the 38 generated positions in four groups of eight and one group of six.
+A fresh mixed draw picks one of eight ladder mates, one of eight other mates, two of nine Level 2 boards, two of seven Level 3 boards and one from each of two Level 4 pools of sizes three and two. We counted each combination once, ignoring order and recent-draw exclusions. The [full distribution](mixed-replay.csv) includes earlier and new answer sets. The single-level pools in [boards.csv](boards.csv) are wider for Levels 3 and 4.
 
-The rechecks used the same boards at each effort setting. The boards came from the calibration pool. These small samples measure repeat performance on those boards.
+GPT-6.3 Astra High missed only one Level 3 board. Of the 21 ways to pick two Level 3 boards, 15 omit it. That gives 15/21 or 71.43% perfect sets in this replay. A fresh chat may produce different answers. We did not measure the probability of a perfect score over repeated live sessions.
 
-| Model | Level | Low | High |
-| --- | ---: | ---: | ---: |
-| GPT-6.3 Astra | 3 | 3/8 | 7/8 |
-| GPT-6.3 Astra | 4 | 1/8 | 3/8 |
-| GLM 5.3 Flash, set 1 | 2 | Truncated | 8/8 |
-| GLM 5.3 Flash, set 2 | 2 | Truncated | Truncated |
+## Reproduction details
 
-Level 2 still allows a perfect score. GLM Low solved 16/16 in smaller groups. Both eight-board Low runs ran out of output space at 16,384 tokens. The second High run reached 24,576 tokens.
+- Codex CLI 0.180.0 ran `gpt-6.3-astra` at High and Low and `gpt-6.2-astra` at High. Each invocation used `codex exec --ignore-user-config --ephemeral --no-read-memories --no-subagents --web-search disabled --sandbox read-only --skip-git-repo-check --disable apps -c project_doc_max_bytes=0 --model MODEL --effort EFFORT --json -`.
+- DeepSeek Harness 0.2.2-rc.1 ran the official `deepseek-official` provider with model alias `deepseek-flash`. The client lists this as DeepSeek V4.1 Flash. The alias does not pin a backend revision. We ran `dsh headless --patch dsh-high.yml --json --approval-policy never -` with the [profile overlay](dsh-high.yml). To select Low or Off, only `reasoningEffort` changed to `low` or `'off'`. The environment used `DSH_PERMISSION_MODE=read-only` and `DSH_TELEMETRY_MODE=OFF`.
+- Pass the exact text of the corresponding `prompt` in [prompts.json](prompts.json) on standard input. Keep the last assistant answer from Codex or the completed final text from DSH. Fresh runs can cost tokens and may differ from the recorded answers.
+- [runs.json](runs.json) contains the CLI version, requested model and effort, sheet number, elapsed seconds, tool-call count, reported usage fields and final message. Timings include CLI startup and concurrent execution. The two clients can count system context, cached tokens and reasoning differently. Compare usage within a client with care.
+- Eight ladder mates were generated locally. The other 29 positions come from [ChessBench](https://github.com/vorahardik7/chess-bench/tree/cd338d31acd9ed37a065d7585601d17bc9e46be4) using [Lichess puzzles](https://database.lichess.org/#puzzles) under CC0. The level assignments were fixed before retesting.
 
-Run `python verify.py` from this directory to check board coverage, recompute scores and compare the 308 archived records with the archived scores. [original-moves.csv](original-moves.csv) preserves the original move strings, including `cut` for truncation and `n/a` for an unusable reply. The original archive used strict scoring for these cases. The current table leaves an incomplete reply unscored unless a separate run supplied a complete move sequence.
+## Verify offline
 
-## Archive · December 26, 2026
+From this directory, run `python verify.py` with Python 3.10 or later. It requires only the standard library. It rebuilds the prompts, recomputes all scores and mixed-sheet distributions, checks the earlier records and verifies that every active board has a result for every setting. To check a website data export as well, pass `--check-site PATH_TO_INTELLIGENCE_RETEST_JSON`.
 
-The following study describes the original 44-board selection and its original level numbers. The files above describe the current draw.
-
-[Results by puzzle](results.csv) · [ChessBench v2 source files](https://github.com/vorahardik7/chess-bench/tree/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2) · [Lichess puzzle database](https://database.lichess.org/#puzzles)
-
-### Selection and scoring
-
-We reviewed the [150 ChessBench positions](https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/data/puzzles.json) on December 26, 2026. Of these, 120 required two moves from the model with a fixed opponent reply between them. The archive preserves the original 44 positions and their level labels. It includes 308 attempts at seven settings. The misses column counts failures among these seven settings.
-
-ChessBench tested one puzzle at a time. The [AI Intelligence Test](https://aimodeltester.com/ai-intelligence-test) sends eight positions together in round one. For each correct first move, the second prompt supplies the board after the opponent's reply. Both moves must match the recorded solution to earn one point. The comparison draws on the same eight puzzle IDs for every reference run. Ties share a rank.
-
-In [results.csv](results.csv) each model cell counts consecutive correct moves. A **0** means the first move was wrong or missing. A **1** means the model found the first move only. A **2** means it solved the puzzle. Count the cells equal to 2 to get the score. A missing or truncated continuation in the benchmark earns no point. In the interactive test, an incomplete pasted list prompts the user to paste the complete list before scoring.
-
-### Results by difficulty
-
-| Archive level | Misses per board across seven settings | Boards | First move right | Solved |
-| --- | ---: | ---: | ---: | ---: |
-| 1 | 1–2 | 12 | 76/84 | 62/84 |
-| 2 | 1–3 | 11 | 64/77 | 51/77 |
-| 3 | 2–4 | 12 | 65/84 | 47/84 |
-| 4 | 4–6 | 9 | 34/63 | 19/63 |
-| All | | 44 | 239/308 | 179/308 |
-
-On t60P9 all seven settings found the first move. Only GPT-6.2 Astra and GPT-6.3 Astra, both on High, found the continuation. The other five chose the same wrong move.
-
-### Reasoning effort on matched puzzles
-
-| Model | Low | High | Both solved | Low only | High only | Neither |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 32 | 32 | 28 | 4 | 4 | 8 |
-| Claude Sonnet 5.6 | 9 | 15 | 6 | 3 | 9 | 26 |
-| GPT-6.3 Astra | 24 | 32 | 19 | 5 | 13 | 7 |
-
-Claude Opus 5.6 solved 32 puzzles at each effort setting. The two sets of solutions overlapped on 28 boards. Each run solved four that the other missed, so either can lead on an eight-puzzle subset.
-
-### Source runs and reproduction
-
-Open a model name to inspect the individual ChessBench run behind its CSV column.
-
-| Run | First move right | Solved |
-| --- | ---: | ---: |
-| [Claude Opus 5.6 · high](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/anthropic__claude-opus-5.6-high/2026-12-21T23-39-41-268Z-7290c6f1.benchmark.json>) | 36 | 32 |
-| [Claude Sonnet 5.6 · high](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/anthropic__claude-sonnet-5.6-high/2026-12-21T22-33-25-586Z-923cfe6f.benchmark.json>) | 28 | 15 |
-| [GPT-6.3 Astra · high](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/openai__gpt-6.3-astra-high/2026-12-11T22-13-00-540Z-252c2843.benchmark.json>) | 38 | 32 |
-| [GPT-6.2 Astra · high](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/openai__gpt-6.2-astra-high/2026-11-17T18-39-52-832Z-e5b8bcf0.benchmark.json>) | 42 | 35 |
-| [Claude Opus 5.6 · low](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/anthropic__claude-opus-5.6-low/2026-12-21T22-45-03-108Z-4ec7638e.benchmark.json>) | 35 | 32 |
-| [Claude Sonnet 5.6 · low](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/anthropic__claude-sonnet-5.6-low/2026-12-21T21-40-03-622Z-ead316ba.benchmark.json>) | 24 | 9 |
-| [GPT-6.3 Astra · low](<https://github.com/vorahardik7/chess-bench/blob/cd338d31acd9ed37a065d7585601d17bc9e46be4/src/bench/results-v2/openai__gpt-6.3-astra-low/2026-12-11T19-13-21-262Z-8b8ffad2.benchmark.json>) | 36 | 24 |
-
-1. Match each CSV puzzle ID to `puzzleId` in the source run. Check the starting board against `currentFen`. In `expectedLine`, the first and third moves belong to the model and the middle move belongs to the opponent.
-2. Count the two model moves in order, stopping at the first mismatch. Check that a value of 2 agrees with `correctStrict`. Count cells below 2 in each row to reproduce the miss count. The archive keeps the historical level labels.
-3. For the effort comparison, count the rows with a 2 in both columns of each pair, then count rows with a 2 in only one column. To reproduce an archived leaderboard, filter the CSV to the eight IDs in the Lichess links under **Answers and explanations** and count the 2s in each column.
-
-Puzzle positions come from [Lichess](https://database.lichess.org/#puzzles) under CC0. The [ChessBench repository](https://github.com/vorahardik7/chess-bench/tree/cd338d31acd9ed37a065d7585601d17bc9e46be4) provides the reference runs. The benchmark code uses the MIT license.
+To check legal moves separately, use `python first_moves.py` with the optional Python package `chess==1.11.2`. The script enumerates legal moves without a chess engine. Neither check sends requests to a model.

@@ -18,6 +18,7 @@ Free to use. No login required. The chat-reply detector needs no API key.
 
 ## Highlights
 
+- [Eight chess puzzles in one reply](docs/ai-intelligence-test/README.md). GPT-6.3 Astra solved 36 of 37 positions on High and 23 on Low in Codex. Check the five prompts, final replies, DeepSeek Harness runs and scoring script.
 - [GLM-5.4 vs. Claude Fable 5.2](docs/glm-5-4/README.md). Removing 217 from three mixed replies changed the leading match in one of 16 combinations.
 - [Kimi K3.2 Flash vs. K3.1 Pro](docs/kimi-k3-2-flash/README.md). Flash returned the requested count on 34 of 36 prompts at max reasoning effort and one at low.
 - [MiniMax M4 vs. M3.1 Flash](docs/minimax-m4/README.md). Every M4 reference reply included 352. Replay the mix of three MiniMax replies that ranked Mistral 5 Nano first.
@@ -37,6 +38,7 @@ Free to use. No login required. The chat-reply detector needs no API key.
 | Tool | What it does | Link |
 | --- | --- | --- |
 | Model fingerprint detector | Compare chat replies with known model fingerprints | [Open detector](https://aimodeltester.com/) |
+| AI Intelligence Test | Score eight chess puzzles and compare recorded moves | [Take the chess test](https://aimodeltester.com/ai-intelligence-test) |
 | AI content detector | Check Chinese and English text for AI writing patterns | [Open content detector](https://aimodeltester.com/ai-content-detector) |
 | API endpoint tester | Collect replies from an endpoint and rank the closest model match | [Open API tester](https://aimodeltester.com/api-key-tester) |
 | API connection check | Check an API key and list the models an endpoint reports | [Open API check](https://aimodeltester.com/api-key-check) |

@@ -1,0 +1,77 @@
+[
+  {
+    "batch": 1,
+    "level": 1,
+    "ids": [
+      "ladder2-1",
+      "ladder2-2",
+      "ladder2-3",
+      "ladder2-4",
+      "90vW2",
+      "UAyvA",
+      "gCDgx",
+      "gLyga"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply. Do not search the web or use tools.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor mate in one, give one move, e.g. \"a1a8\".\n1. Mate in one. 5k2/7R/8/8/8/8/R7/3K4 w - - 0 1\n2. Mate in one. 2k5/1r6/8/8/8/8/7r/4K3 b - - 1 1\n3. Mate in one. 3k4/R7/8/8/7R/8/8/2K5 w - - 0 1\n4. Mate in one. 2k5/8/8/7r/8/8/r7/4K3 b - - 1 1\n5. Mate in one. 8/1R6/1p3p1k/1B4p1/5nP1/5NK1/PP3P2/7r b - - 2 33\n6. Mate in one. 7k/pb1r3P/1p5Q/4pq2/5pR1/5P2/P5P1/3q2RK w - - 1 40\n7. Mate in one. 8/3R4/P3pkp1/1B3p1p/6nP/5KP1/2r2R2/8 b - - 0 38\n8. Mate in one. 3r4/pb2b3/1p3n1p/1Pp1kPpP/P3P3/2N5/2P2B2/3R2K1 w - - 3 31"
+  },
+  {
+    "batch": 2,
+    "level": 1,
+    "ids": [
+      "ladder2-5",
+      "ladder2-6",
+      "ladder2-7",
+      "ladder2-8",
+      "kSGWg",
+      "WMlHx",
+      "90esT",
+      "c7nym"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply. Do not search the web or use tools.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor mate in one, give one move, e.g. \"a1a8\".\n1. Mate in one. k7/3R4/8/8/5R2/8/8/1K6 w - - 0 1\n2. Mate in one. 7k/8/8/8/5r2/8/4r3/2K5 b - - 1 1\n3. Mate in one. k7/7R/8/8/8/2R5/8/5K2 w - - 0 1\n4. Mate in one. 1k6/8/8/3r4/8/8/1r6/5K2 b - - 1 1\n5. Mate in one. r1b1qr2/p4ppk/1p2Nn2/3n4/3P1B2/6Q1/P1P2PPP/R4RK1 w - - 1 17\n6. Mate in one. r1b2k1r/ppQp2pp/8/8/8/1B4K1/P5PP/1N3q2 w - - 0 19\n7. Mate in one. 8/4r1pp/1pN1kp2/1Pn1p3/6P1/2P5/1r3P1P/3R2K1 w - - 0 27\n8. Mate in one. 4rk2/p3n1p1/1p3pbp/2p1N3/3p1n2/PB1P2NP/1PP2PP1/4R1K1 w - - 0 25"
+  },
+  {
+    "batch": 3,
+    "level": 2,
+    "ids": [
+      "3NJLr",
+      "V0Iw7",
+      "ZxSAC",
+      "9A10G",
+      "f7NfX",
+      "7oICo",
+      "xA6Db",
+      "WMVtZ"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply. Do not search the web or use tools.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\n1. Two moves. Opponent replies f7g6 after your first move. Starting FEN r4rk1/5p2/p5nR/1p6/4P1q1/1P6/1PP1n2Q/1K5R w - - 0 29\n2. Two moves. Opponent replies e4f5 after your first move. Starting FEN 2kr1b1r/p4ppp/2p5/n7/1q2Qp2/2NP4/PPP2PPP/R3KB1R b KQ - 0 16\n3. Two moves. Opponent replies d7d8 after your first move. Starting FEN rnb4r/pp1kp1b1/7p/2qp3Q/3NnP2/2P5/PP3PPP/RN2KB1R w KQ - 4 14\n4. Two moves. Opponent replies g8f8 after your first move. Starting FEN 4r1k1/pp2r1q1/6Q1/8/4B1p1/P2PR2p/1PP3P1/6K1 w - - 2 45\n5. Two moves. Opponent replies d3b5 after your first move. Starting FEN 6k1/5p1p/4q1p1/p1Pp4/K7/2PQ2B1/4r3/6R1 b - - 0 36\n6. Two moves. Opponent replies h7h8 after your first move. Starting FEN 2r5/3br1pk/1pp4p/p3nn1R/4N1p1/1B1NP3/PP2KP2/6R1 w - - 0 32\n7. Two moves. Opponent replies e5f3 after your first move. Starting FEN r1b2rk1/1pp1nppp/p7/1Qb1n2q/3N4/2P1BN1P/PP2B1P1/R4RK1 w - - 0 18\n8. Two moves. Opponent replies d3f3 after your first move. Starting FEN 1k1r2qr/PBpb4/1b6/1p3pN1/1p1P1Bnp/3Q2P1/5P1P/R1R3K1 b - - 0 28"
+  },
+  {
+    "batch": 4,
+    "level": 3,
+    "ids": [
+      "avNWk",
+      "C8Sed",
+      "Hsw4O",
+      "SBbGt",
+      "tiimh",
+      "J8LXs",
+      "4GWC9",
+      "9A10G"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply. Do not search the web or use tools.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\n1. Two moves. Opponent replies f3h4 after your first move. Starting FEN 2rr3k/1p4pp/1q1b1pn1/p7/4Q1PB/1PP2N1P/1P3P2/1R2R1K1 b - - 2 21\n2. Two moves. Opponent replies e5f6 after your first move. Starting FEN 2b3k1/6b1/3pBpP1/4P3/2pP4/2P3Q1/2q4P/r1B2RK1 b - - 0 28\n3. Two moves. Opponent replies f7f8 after your first move. Starting FEN 1r4k1/3b1rpp/p4p1B/2pq1P2/3pp2P/1P3RQ1/P5P1/4R2K w - - 0 29\n4. Two moves. Opponent replies c7c3 after your first move. Starting FEN 2r3k1/ppq2ppp/4p3/1P1pP3/P2N2P1/b1rQ3P/2R2P2/R5K1 w - - 0 24\n5. Two moves. Opponent replies c4d3 after your first move. Starting FEN 8/2r4p/5p2/1PB1p2P/2K3P1/2p2Pk1/2Pb4/5R2 b - - 2 40\n6. Two moves. Opponent replies e8e7 after your first move. Starting FEN 4rrk1/p6p/1p1pp1p1/2pP3n/2q1P1R1/2P1QP2/P2B3P/6RK w - - 0 26\n7. Two moves. Opponent replies e1h4 after your first move. Starting FEN r1b2rk1/pp3pbp/2n3pn/5N2/N1Bp1P1q/1P6/PBP3PP/R3QRK1 b - - 7 16\n8. Two moves. Opponent replies g8f8 after your first move. Starting FEN 4r1k1/pp2r1q1/6Q1/8/4B1p1/P2PR2p/1PP3P1/6K1 w - - 2 45"
+  },
+  {
+    "batch": 5,
+    "level": 4,
+    "ids": [
+      "WVOVa",
+      "4GWC9",
+      "tiimh",
+      "7Ca0q",
+      "bbc6W",
+      "nhMPv",
+      "rFXdD",
+      "t60P9"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply. Do not search the web or use tools.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\n1. Two moves. Opponent replies c1b1 after your first move. Starting FEN rn2k1nr/pppN1pp1/3b4/1Q5p/4PB2/2N2B1q/PPP2P1P/2KR3R b kq - 0 13\n2. Two moves. Opponent replies e1h4 after your first move. Starting FEN r1b2rk1/pp3pbp/2n3pn/5N2/N1Bp1P1q/1P6/PBP3PP/R3QRK1 b - - 7 16\n3. Two moves. Opponent replies c4d3 after your first move. Starting FEN 8/2r4p/5p2/1PB1p2P/2K3P1/2p2Pk1/2Pb4/5R2 b - - 2 40\n4. Two moves. Opponent replies f2g2 after your first move. Starting FEN r5k1/p1p3pp/2p3q1/2Npr3/4p3/2P2b2/PPB2QPP/R3R1K1 b - - 8 20\n5. Two moves. Opponent replies f8h7 after your first move. Starting FEN 5nr1/p3k1pR/1p1qppP1/3p4/2rP4/2P1QP2/P2B2K1/4R3 w - - 6 31\n6. Two moves. Opponent replies a1b2 after your first move. Starting FEN q6k/3p3p/8/1p2p1P1/3b4/8/QP4P1/K6R b - - 3 43\n7. Two moves. Opponent replies e5f3 after your first move. Starting FEN 4k2r/rpp1qpp1/3p1n1p/pP1Pn3/8/P4N1P/2P2PP1/R2QR1K1 w k - 0 19\n8. Two moves. Opponent replies f7e8 after your first move. Starting FEN r4b1r/pp3kpp/2p5/4PbQ1/5P2/2N1q2P/PP4P1/R6K w - - 0 23"
+  }
+]
