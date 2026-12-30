@@ -258,6 +258,91 @@
     "cli": "dsh",
     "version": "0.2.2-rc.1",
     "model": "deepseek-flash",
+    "effort": "high",
+    "batch": 1,
+    "seconds": 82.8,
+    "usage": {
+      "inputTokens": 600,
+      "outputTokens": 16244,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 16844
+    },
+    "reply": "[\"a2a8\",\"b7b1\",\"h4h8\",\"h5h1\",\"h1h3\",\"g4g8\",\"c2f2\",\"f2g3\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "model": "deepseek-flash",
+    "effort": "high",
+    "batch": 2,
+    "seconds": 81.8,
+    "usage": {
+      "inputTokens": 614,
+      "outputTokens": 17136,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 17750
+    },
+    "reply": "[\"f4f8\",\"f4f1\",\"c3c8\",\"d5d1\",\"g3g7\",\"c7d8\",\"c6d8\",\"e5d7\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "model": "deepseek-flash",
+    "effort": "high",
+    "batch": 3,
+    "seconds": 927.8,
+    "usage": {
+      "inputTokens": 196,
+      "outputTokens": 183905,
+      "cacheReadTokens": 640,
+      "cacheWriteTokens": 0,
+      "totalTokens": 184741
+    },
+    "reply": "[\"h6g6 h2h7\",\"f7f5 d8d7\",\"h5g4 g4g7\",\"e4d5 g6f5\",\"e6c6 e2e4\",\"e4g5 d3e5\",\"b5c5 e2f3\",\"b8b7 c7c6\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "model": "deepseek-flash",
+    "effort": "high",
+    "batch": 4,
+    "seconds": 754.9,
+    "usage": {
+      "inputTokens": 213,
+      "outputTokens": 150509,
+      "cacheReadTokens": 640,
+      "cacheWriteTokens": 0,
+      "totalTokens": 151362
+    },
+    "reply": "[\"g6h4 d6g3\",\"c8e6 g7f6\",\"g3b8 f3g3\",\"c2c3 d3e3\",\"d2e3 e3c5\",\"e3h6 g4g6\",\"h6f5 f5h4\",\"e4d5 g6f5\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "model": "deepseek-flash",
+    "effort": "high",
+    "batch": 5,
+    "seconds": 737.4,
+    "usage": {
+      "inputTokens": 194,
+      "outputTokens": 148816,
+      "cacheReadTokens": 640,
+      "cacheWriteTokens": 0,
+      "totalTokens": 149650
+    },
+    "reply": "[\"d6f4 h3f3\",\"h6f5 f5h4\",\"c7c5 e5e4\",\"f3g2 e5g5\",\"e3h6 h6h7\",\"d4b2 a8g2\",\"d1d4 g2f3\",\"e5e6 g5d7\"]",
+    "tool_calls": 0
+  },
+  {
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "model": "deepseek-flash",
     "effort": "low",
     "batch": 1,
     "seconds": 81.9,

@@ -2,5 +2,6 @@ model,effort,batch_1,batch_2,batch_3,batch_4,batch_5,mate_in_one,two_move,solved
 GPT-6.3 Astra,high,8,8,8,7,8,16,20,36,37,29,8,1,85146,36396
 GPT-6.3 Astra,low,8,8,4,3,2,16,7,23,37,22,4,3,83008,4650
 GPT-6.2 Astra,high,8,8,8,3,3,16,12,28,37,31,2,5,92703,26597
+DeepSeek V4.1 Flash,high,8,8,5,5,4,16,12,28,37,24,7,3,1817,516610
 DeepSeek V4.1 Flash,low,8,8,4,2,4,16,9,25,37,23,6,4,3737,538678
 DeepSeek V4.1 Flash,off,2,1,0,0,0,3,0,3,37,4,1,2,3612,301

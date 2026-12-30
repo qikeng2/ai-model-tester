@@ -1,0 +1,4 @@
+cli,version,provider,model,effort,batch,session_created_utc,status,reply,usage,score
+dsh,0.2.2-rc.1,deepseek-official,deepseek-flash,high,3,2026-12-30T12:26:32+00:00,interrupted,,,
+dsh,0.2.2-rc.1,deepseek-official,deepseek-flash,high,4,2026-12-30T12:27:14+00:00,interrupted,,,
+dsh,0.2.2-rc.1,deepseek-official,deepseek-flash,high,5,2026-12-30T12:21:47+00:00,interrupted,,,

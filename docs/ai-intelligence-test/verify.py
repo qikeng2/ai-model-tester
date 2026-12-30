@@ -14,6 +14,7 @@ CONFIGS = [
     ("codex", "gpt-6.3-astra", "GPT-6.3 Astra", "high"),
     ("codex", "gpt-6.3-astra", "GPT-6.3 Astra", "low"),
     ("codex", "gpt-6.2-astra", "GPT-6.2 Astra", "high"),
+    ("dsh", "deepseek-flash", "DeepSeek V4.1 Flash", "high"),
     ("dsh", "deepseek-flash", "DeepSeek V4.1 Flash", "low"),
     ("dsh", "deepseek-flash", "DeepSeek V4.1 Flash", "off"),
 ]
@@ -98,6 +99,11 @@ def reconstruct():
 
     old = {(r["model"], r["effort"], r["puzzle_id"]): int(r["score"])
            for r in read_csv("archive-attempts.csv")}
+    partial = read_csv("interrupted.csv")
+    assert [int(r["batch"]) for r in partial] == [3, 4, 5]
+    for row in partial:
+        assert row["model"] == "deepseek-flash" and row["effort"] == "high"
+        assert row["status"] == "interrupted" and not any(row[k] for k in ("reply", "score", "usage"))
     runs = load("runs.json")
     index = {(r["model"], r["effort"], r["batch"]): r for r in runs}
     assert len(runs) == len(index) == len(CONFIGS) * len(prompts)
@@ -183,5 +189,5 @@ if __name__ == "__main__":
         assert json.loads(args.check_site.read_text(encoding="utf-8")) == export
     for row in summary:
         print(row["model"], row["effort"], row["solved"], "/", row["boards"])
-    print("Verified 5 prompts, 25 final replies, 200 puzzle answers and 185 selected results.")
+    print("Verified 5 prompts, 30 final replies, 240 puzzle answers and 222 selected results.")
     runpy.run_path(str(HERE / "verify_archive.py"))
