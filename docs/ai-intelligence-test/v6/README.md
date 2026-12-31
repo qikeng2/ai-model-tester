@@ -44,6 +44,7 @@ The L1 sheets column counts the eight mixed sheets on which a model solved at le
 | GLM 5.3 Flash | medium | 14/16 | 8/8 | 1/9 | 0/16 | 0/16 | 15/57 | 1.972 | 0.000% |
 | GLM 5.3 Flash | low | 8/16 | 5/8 | 0/9 | 0/16 | 0/16 | 8/57 | 1.000 | 0.000% |
 | Grok 4.7 | high | 14/16 | 8/8 | 1/9 | 4/16 | 0/16 | 19/57 | 2.472 | 0.000% |
+| Grok 4.7 | low | 15/16 | 8/8 | 2/9 | 9/16 | 3/16 | 29/57 | 3.819 | 0.018% |
 
 Each mixed sheet contains two puzzles per level. The eight sheets cover 57 distinct positions in 64 slots per setting. We keep the first complete reply in the requested format for each sheet, including its wrong answers. When a position appears more than once we take the lowest sheet number. The [attempt table](attempts.csv) marks those rows with `selected=1`. A wrong first move ends the comparison on that puzzle. The raw reply preserves any second move. As on the website, case and trailing check or mate markers do not affect scoring. Each point requires an exact match with the recorded UCI solution. Level 2 requires both moves. Alternative lines receive no engine evaluation.
 
@@ -65,6 +66,7 @@ The table counts replies from the eight mixed prompts. We requested eight string
 | z-ai/glm-5.3-flash | medium | 25 | 4/8 | 8/8 | 8/8 |
 | z-ai/glm-5.3-flash | low | 43 | 1/8 | 8/8 | 8/8 |
 | grok-4.7 | high | 8 | 8/8 | 8/8 | 8/8 |
+| grok-4.7 | low | 8 | 7 confirmed, 1 unknown | 8/8 | 8/8 |
 
 A setting needs eight complete sheets to enter the comparison. An incomplete reply earns no sheet score. Scores therefore measure chess accuracy conditional on following the requested format. See the sheet scores for format failures and the original replies for missing moves.
 
@@ -109,11 +111,13 @@ The mixed sheets from the earlier candidate study produced 12/16 at Level 3 and 
 
 For the new checks, we built a mixed sheet by taking slot 1 from sheet 1, slot 2 from sheet 3, then slots 3 to 8 from sheets 5, 7, 2, 4, 6 and 8 respectively. For the two Level 4 sheets we split all 16 positions in their original order. These three checks do not enter the displayed rankings. See the [sheet scores](summary.csv).
 
-## Grok 4.7 High
+## Grok 4.7 High and Low
 
-We started a new private chat in the Grok web app for each of the [eight mixed prompts](opus-prompts.json). The model and thinking level use the leaderboard labels. We left the requested model ID blank because these runs used the web app. The app did not report token counts. We recorded the first complete answer on each sheet, including illegal moves. The interface showed no tool activity on the scored replies. We could not inspect server-side tools.
+We ran all [eight mixed prompts](opus-prompts.json) at each thinking level. Each run started in a new private chat in the Grok web app. The model and thinking level use the leaderboard labels. We left the requested model ID blank because these runs used the web app. The app did not report token counts. We recorded the first complete answer on each sheet, including illegal moves. The interface showed no tool activity on the scored replies. We could not inspect server-side tools.
 
-The first request on sheet 8 ended without a final answer. We used the same prompt in a new private chat for that sheet. A separate Build Beta trial on sheet 1 also ended without an answer. Both failures are in [unscored requests](unscored-requests.json). Neither supplied a score.
+At High, the first request on sheet 8 ended without a final answer. We used the same prompt in a new private chat for that sheet. A separate Build Beta trial on sheet 1 also ended without an answer. Both failures are in [unscored requests](unscored-requests.json). Neither supplied a score.
+
+At Low, we captured only six answers on the first try at sheet 1. We could not verify the full reply, so we excluded the partial text and sent the same prompt in a new chat. A usage limit interrupted sheet 5 before a reply arrived. We resumed with the same prompt after the limit reset. The [request log](unscored-requests.json) preserves both events. Neither affected the scores.
 
 ## Claude Opus 5.6 follow-up
 
@@ -133,7 +137,7 @@ The format check for these fixed runs requires the JSON requested by the prompt.
 
 ## How to reproduce
 
-- Start each prompt in a fresh session. For command-line runs use an empty working directory. See the client-specific checks above. We kept 146 final replies, including 63 that failed the format check.
+- Start each prompt in a fresh session. For command-line runs use an empty working directory. See the client-specific checks above. We kept 154 final replies, including 63 that failed the format check.
 - We ran the final prompts in fresh sessions. Each run record contains the SHA-256 digest of the exact UTF-8 user prompt with LF line breaks and no trailing newline. The [original prompts](prompts.json) have a longer opening sentence. Grok used the [current website prompts](opus-prompts.json), which start with “Solve all 8 chess puzzles in one reply.” The rules and positions on the eight mixed sheets are otherwise identical. Random draws can combine positions from several sheets. The providers and system instructions differ across clients.
 - We used Codex CLI 0.180.0 with the [same isolation options](../README.md#reproduction-details) for the GPT settings. Each invocation received one prompt over standard input, with web search, memory reads, subagents and project documentation disabled.
 - We requested deepseek-v4.1-flash-1214 at High, Low and Off in DeepSeek Harness 0.2.2-rc.1. After quota errors, we kept the completed sets and retried the missing ones with a second connection. Those measurements carry the flag `supplement`. Both connections requested the same model ID and used the same prompts. The service change limits comparisons across settings.

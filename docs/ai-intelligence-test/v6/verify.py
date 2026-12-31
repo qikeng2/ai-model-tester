@@ -31,6 +31,7 @@ MODES = [
     (GLM, "default"),
     *[(GLM, effort) for effort in GLM_EFFORTS],
     (GROK, "high"),
+    (GROK, "low"),
 ]
 NAMES = {
     "gpt-6.3-astra": "GPT-6.3 Astra",
@@ -408,7 +409,7 @@ def rebuild(
             assert r["visible_tool_activity"] is False
             assert r["protocol"] == "independent-v2"
             assert r["prompt_sha256"] == prompt_id(site_prompt(sheets[sheet]))
-            assert r["effort"] == "high" and r["usage"] == {}
+            assert r["effort"] in ("high", "low") and r["usage"] == {}
         else:
             assert r["seconds"] > 0 and r["tool_calls"] == 0
             assert r["prompt_sha256"] == hashes[sheet]
@@ -698,17 +699,31 @@ def main():
     )
     evidence = runs + read(ROOT / "unscored-requests.json")
     web = [r for r in runs if r["model"] == GROK]
-    assert [r["sheet"] for r in web] == list(prompts)[:8]
-    assert {"model": NAMES[GROK], "effort": "high"} in site["models"]
+    for effort in ("high", "low"):
+        subset = [r for r in web if r["effort"] == effort]
+        assert [r["sheet"] for r in subset] == list(prompts)[:8]
+        assert {"model": NAMES[GROK], "effort": effort} in site["models"]
+    web_hashes = {r["sheet"]: r["prompt_sha256"] for r in web}
     build = [r for r in evidence if r.get("mode") == "Build Beta"]
     assert len(build) == 1 and build[0]["status"] == "NO_FINAL_REPLY"
     assert "reply" not in build[0] and "score" not in build[0]
-    assert build[0]["prompt_sha256"] == web[0]["prompt_sha256"]
-    retry = [r for r in read(ROOT / "unscored-requests.json") if r.get("model") == GROK]
-    assert all(r["effort"] == "high" for r in retry)
-    assert len(retry) == 1 and retry[0]["sheet"] == "mix-08"
-    assert retry[0]["status"] == "NO_FINAL_REPLY" and "score" not in retry[0]
-    assert retry[0]["prompt_sha256"] == web[-1]["prompt_sha256"]
+    assert build[0]["prompt_sha256"] == web_hashes["mix-01"]
+    unscored = [
+        r for r in read(ROOT / "unscored-requests.json") if r.get("model") == GROK
+    ]
+    assert [(r["effort"], r["sheet"], r["status"]) for r in unscored] == [
+        ("high", "mix-08", "NO_FINAL_REPLY"),
+        ("low", "mix-01", "INCOMPLETE_CAPTURE"),
+        ("low", "mix-05", "NO_FINAL_REPLY"),
+    ]
+    for r in unscored:
+        assert r["prompt_sha256"] == web_hashes[r["sheet"]]
+        assert "reply" not in r and "score" not in r
+        if r["status"] == "INCOMPLETE_CAPTURE":
+            positions = [boards[k] for k in prompts[r["sheet"]]["ids"]]
+            assert not score(r["captured_text"], positions)[1]
+        else:
+            assert r["status"] == "NO_FINAL_REPLY"
     for row in site["incomplete"]:
         assert any(
             NAMES.get(r.get("model")) == row["model"]

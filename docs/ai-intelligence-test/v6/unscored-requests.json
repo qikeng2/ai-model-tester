@@ -303,5 +303,28 @@
     "private_chat": true,
     "status": "NO_FINAL_REPLY",
     "message": "Something went wrong"
+  },
+  {
+    "sheet": "mix-01",
+    "protocol": "independent-v2",
+    "prompt_sha256": "3a8d9bfb7b48e20125f4a530a30a7c903fb8e29a4a40d8b0cc076a97877a5f5c",
+    "client": "Grok web",
+    "model": "grok-4.7",
+    "effort": "low",
+    "private_chat": true,
+    "visible_tool_activity": false,
+    "status": "INCOMPLETE_CAPTURE",
+    "captured_text": "\"f4a4\", \"h1h3\", \"b8b7 c7c6\", \"e4g5 d3e5\", \"d2d3\", \"f6d8\","
+  },
+  {
+    "sheet": "mix-05",
+    "protocol": "independent-v2",
+    "prompt_sha256": "c1889a2593982cc2d593252be607e211e26294d388d6db8f71a955a187601c04",
+    "client": "Grok web",
+    "model": "grok-4.7",
+    "effort": "low",
+    "private_chat": true,
+    "status": "NO_FINAL_REPLY",
+    "reason": "USAGE_LIMIT"
   }
 ]
