@@ -43,7 +43,7 @@ The L1 sheets column counts the eight mixed sheets on which a model solved at le
 | GLM 5.3 Flash | high | 14/16 | 8/8 | 1/9 | 0/16 | 0/16 | 15/57 | 1.972 | 0.000% |
 | GLM 5.3 Flash | medium | 14/16 | 8/8 | 1/9 | 0/16 | 0/16 | 15/57 | 1.972 | 0.000% |
 | GLM 5.3 Flash | low | 8/16 | 5/8 | 0/9 | 0/16 | 0/16 | 8/57 | 1.000 | 0.000% |
-| Grok | Expert | 14/16 | 8/8 | 1/9 | 4/16 | 0/16 | 19/57 | 2.472 | 0.000% |
+| Grok 4.7 | high | 14/16 | 8/8 | 1/9 | 4/16 | 0/16 | 19/57 | 2.472 | 0.000% |
 
 Each mixed sheet contains two puzzles per level. The eight sheets cover 57 distinct positions in 64 slots per setting. We keep the first complete reply in the requested format for each sheet, including its wrong answers. When a position appears more than once we take the lowest sheet number. The [attempt table](attempts.csv) marks those rows with `selected=1`. A wrong first move ends the comparison on that puzzle. The raw reply preserves any second move. As on the website, case and trailing check or mate markers do not affect scoring. Each point requires an exact match with the recorded UCI solution. Level 2 requires both moves. Alternative lines receive no engine evaluation.
 
@@ -64,7 +64,7 @@ The table counts replies from the eight mixed prompts. We requested eight string
 | z-ai/glm-5.3-flash | high | 16 | 3/8 | 8/8 | 8/8 |
 | z-ai/glm-5.3-flash | medium | 25 | 4/8 | 8/8 | 8/8 |
 | z-ai/glm-5.3-flash | low | 43 | 1/8 | 8/8 | 8/8 |
-| grok-web | Expert | 8 | 8/8 | 8/8 | 8/8 |
+| grok-4.7 | high | 8 | 8/8 | 8/8 | 8/8 |
 
 A setting needs eight complete sheets to enter the comparison. An incomplete reply earns no sheet score. Scores therefore measure chess accuracy conditional on following the requested format. See the sheet scores for format failures and the original replies for missing moves.
 
@@ -109,11 +109,11 @@ The mixed sheets from the earlier candidate study produced 12/16 at Level 3 and 
 
 For the new checks, we built a mixed sheet by taking slot 1 from sheet 1, slot 2 from sheet 3, then slots 3 to 8 from sheets 5, 7, 2, 4, 6 and 8 respectively. For the two Level 4 sheets we split all 16 positions in their original order. These three checks do not enter the displayed rankings. See the [sheet scores](summary.csv).
 
-## Grok web test
+## Grok 4.7 High
 
-We selected Expert in the Grok web app and started a new private chat for each of the [eight mixed prompts](opus-prompts.json). The mode name is the label shown in the app. The interface did not identify a specific model version or report token counts. The identifier grok-web in the data refers to the web client. We recorded the first complete answer on each sheet, including illegal moves. The interface showed no tool activity on the scored replies. We could not inspect server-side tools.
+We started a new private chat in the Grok web app for each of the [eight mixed prompts](opus-prompts.json). The model and thinking level use the leaderboard labels. We left the requested model ID blank because these runs used the web app. The app did not report token counts. We recorded the first complete answer on each sheet, including illegal moves. The interface showed no tool activity on the scored replies. We could not inspect server-side tools.
 
-Expert's first request on sheet 8 ended without a final answer. We used the same prompt in a new private chat for that sheet. A separate Build Beta trial on sheet 1 also ended without an answer. Both failures are in [unscored requests](unscored-requests.json). Neither supplied a score.
+The first request on sheet 8 ended without a final answer. We used the same prompt in a new private chat for that sheet. A separate Build Beta trial on sheet 1 also ended without an answer. Both failures are in [unscored requests](unscored-requests.json). Neither supplied a score.
 
 ## Claude Opus 5.6 follow-up
 

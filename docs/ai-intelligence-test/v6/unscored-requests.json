@@ -298,7 +298,8 @@
     "protocol": "independent-v2",
     "prompt_sha256": "4a940faead6b0c23445ea79ad6bea41ce68e0811c0d531e815b8ae7f285de349",
     "client": "Grok web",
-    "mode": "Expert",
+    "model": "grok-4.7",
+    "effort": "high",
     "private_chat": true,
     "status": "NO_FINAL_REPLY",
     "message": "Something went wrong"

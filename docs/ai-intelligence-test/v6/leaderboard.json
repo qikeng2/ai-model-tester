@@ -37,8 +37,8 @@
       "effort": "low"
     },
     {
-      "model": "Grok",
-      "effort": "expert"
+      "model": "Grok 4.7",
+      "effort": "high"
     }
   ],
   "puzzles": [
