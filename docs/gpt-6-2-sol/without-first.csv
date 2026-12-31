@@ -1,0 +1,17 @@
+group,reply_1,reply_2,reply_3,first_choice,sol_rank,astra_rank,sol_confidence_pct,astra_confidence_pct,first_choice_confidence_pct,second_choice
+1,gpt-6.2-sol,gpt-6.2-sol,gpt-6.2-sol,gpt-6.2-sol,1,4,99.2,0.0,99.2,gpt-6-astra
+1,gpt-6.2-astra,gpt-6.2-sol,gpt-6.2-sol,gpt-6.2-sol,1,2,91.4,6.4,91.4,gpt-6.2-astra
+1,gpt-6.2-sol,gpt-6.2-astra,gpt-6.2-sol,gpt-6.2-sol,1,3,92.1,2.3,92.1,gpt-6.3-astra
+1,gpt-6.2-astra,gpt-6.2-astra,gpt-6.2-sol,gpt-6.2-astra,3,1,4.3,89.0,89.0,gpt-6.3-astra
+1,gpt-6.2-sol,gpt-6.2-sol,gpt-6.2-astra,gpt-6.2-sol,1,3,95.6,1.7,95.6,gpt-6-astra
+1,gpt-6.2-astra,gpt-6.2-sol,gpt-6.2-astra,gpt-6.2-astra,2,1,3.5,95.9,95.9,gpt-6.2-sol
+1,gpt-6.2-sol,gpt-6.2-astra,gpt-6.2-astra,gpt-6.2-astra,2,1,19.1,73.3,73.3,gpt-6.2-sol
+1,gpt-6.2-astra,gpt-6.2-astra,gpt-6.2-astra,gpt-6.2-astra,3,1,0.0,99.8,99.8,gpt-6.3-astra
+2,gpt-6.2-sol,gpt-6.2-sol,gpt-6.2-sol,gpt-6.2-sol,1,5,99.9,0.0,99.9,gpt-6.3-astra
+2,gpt-6.2-astra,gpt-6.2-sol,gpt-6.2-sol,gpt-6.2-sol,1,3,97.2,0.8,97.2,gpt-6.3-astra
+2,gpt-6.2-sol,gpt-6.2-astra,gpt-6.2-sol,gpt-6.2-sol,1,4,78.5,4.4,78.5,gpt-6.3-astra
+2,gpt-6.2-astra,gpt-6.2-astra,gpt-6.2-sol,gpt-6.2-astra,4,1,0.4,94.1,94.1,gpt-6.3-astra
+2,gpt-6.2-sol,gpt-6.2-sol,gpt-6.2-astra,gpt-6.2-sol,1,3,97.5,1.1,97.5,gpt-6.3-astra
+2,gpt-6.2-astra,gpt-6.2-sol,gpt-6.2-astra,gpt-6.2-astra,3,1,2.7,93.8,93.8,gpt-6.3-astra
+2,gpt-6.2-sol,gpt-6.2-astra,gpt-6.2-astra,gpt-6.2-astra,3,1,0.5,96.6,96.6,gpt-6.3-astra
+2,gpt-6.2-astra,gpt-6.2-astra,gpt-6.2-astra,gpt-6.2-astra,5,1,0.0,99.8,99.8,gpt-6.3-astra
