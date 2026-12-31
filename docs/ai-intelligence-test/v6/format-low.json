@@ -1,0 +1,142 @@
+{
+  "model": "z-ai/glm-5.3-flash",
+  "reasoning_effort": "low",
+  "thinking_token_budget": 8192,
+  "suffix": "\nFINAL ANSWER ONLY. Return exactly one JSON array with 8 strings. Replace every MOVE below with your best lowercase UCI move, even if uncertain.\n[\"MOVE\",\"MOVE\",\"MOVE MOVE\",\"MOVE MOVE\",\"MOVE\",\"MOVE\",\"MOVE\",\"MOVE\"]\nCheck before sending: answers 3 and 4 each contain TWO of your moves separated by a space. Leave out the opponent reply. Each other answer contains ONE move. There must be 10 moves total. No commentary, Markdown or placeholders.",
+  "plan": "All eight mixed sheets in order. First final reply per sheet, at most three requests if transport fails. No retries for malformed answers. Separate from leaderboard.",
+  "used_in_rankings": false,
+  "paired": [
+    {
+      "sheet": "mix-01",
+      "base_sha256": "63ee715e005ee93583a9f801282d7fb6c7d8d43f4452d1a94626e50098fd7dfb",
+      "base_format": "invalid_json",
+      "variant_sha256": "c3969a0a00e11476039a8747e6bf947f8f633c676937e4fee7c9bc30cfedeaf7",
+      "variant_format": "invalid_json",
+      "reply": "[\"f4f8\",\"g6h4? ...\", ...][\"f4f8\",\"h3g4\",\"d3d6 e8d8\",\"h5h8\",\"g5g4\",\"f6c6\",\"e3a3\",\"f7g7\"]",
+      "usage": {
+        "input_tokens": 840,
+        "output_tokens": 922,
+        "total_tokens": 1762,
+        "reasoning_output_tokens": 859
+      },
+      "seconds": 11.3
+    },
+    {
+      "sheet": "mix-02",
+      "base_sha256": "11ed334be05d6056b703435867c522bf79ed165efe40131f0664454d4ddab0a0",
+      "base_format": "complete",
+      "variant_sha256": "01fd163c65f2b0eede95f2f45f720edd0a45af53025e235dcc364ae324078e8f",
+      "variant_format": "missing_second_move",
+      "reply": "[\"h5h1\",\"g3g7\",\"f1a6 h5f7\",\"e4h7\",\"f6g4\",\"e4e8\",\"e4c5\",\"c2e4\"]",
+      "usage": {
+        "input_tokens": 828,
+        "output_tokens": 8239,
+        "total_tokens": 9067,
+        "reasoning_output_tokens": 8192
+      },
+      "seconds": 82.1
+    },
+    {
+      "sheet": "mix-03",
+      "base_sha256": "842384778aab8b553573399c780e747adf395deb1185f2fe2eb8664cd16ae179",
+      "base_format": "missing_second_move",
+      "variant_sha256": "855d5896013cbbe860f336ab99767c4408c7f91eb8cb4b28cf05acad071f9053",
+      "variant_format": "missing_second_move",
+      "reply": "[\"a2a8\",\"c6d8\",\"f5f6 f3f7\",\"c3d5\",\"b2b7\",\"d1e5\",\"c3f6\",\"f5e6\"]",
+      "usage": {
+        "input_tokens": 837,
+        "output_tokens": 8239,
+        "total_tokens": 9076,
+        "reasoning_output_tokens": 8192
+      },
+      "seconds": 91.2
+    },
+    {
+      "sheet": "mix-04",
+      "base_sha256": "17c19cd17f8ba5733a2c39f59a829453c797c99d7e0602136d83592d4988d8cc",
+      "base_format": "array_shape",
+      "variant_sha256": "966c287d3b7882a56bb5f441e193a7a30a2902b28316d6318b610f816bbbac34",
+      "variant_format": "other_move_format",
+      "reply": "[\"b2b1\",\"c2f2\",\"d3e4 e4f5 d1f3\",\"c5c4 e5f3 b5c4\",\"e5g6\",\"e3f3\",\"d4d6\",\"e3g5\"]",
+      "usage": {
+        "input_tokens": 835,
+        "output_tokens": 8251,
+        "total_tokens": 9086,
+        "reasoning_output_tokens": 8191
+      },
+      "seconds": 77.9
+    },
+    {
+      "sheet": "mix-05",
+      "base_sha256": "7ec759f6d740daeaa8c8a0ac9d5fb450273c5413ee9d6a253a83e36cceac8690",
+      "base_format": "other_move_format",
+      "variant_sha256": "eb26279a2f5e1b488c2c8fafa44b3b878370f924c6dd364e20055d1624d6eed8",
+      "variant_format": "complete",
+      "reply": "[\"h4h8\",\"b3f7\",\"h2h6 g2g4\",\"g5f3 c1a1\",\"a2a4\",\"d3f5\",\"c7c8\",\"a7a8\"]",
+      "usage": {
+        "input_tokens": 856,
+        "output_tokens": 8243,
+        "total_tokens": 9099,
+        "reasoning_output_tokens": 8192
+      },
+      "seconds": 72.6
+    },
+    {
+      "sheet": "mix-06",
+      "base_sha256": "9567f21b2610e5f5b5b8d955d698edac5db89c3bda359fac13ca9da4f2ce473c",
+      "base_format": "invalid_json",
+      "variant_sha256": "c270ca6645582a266672259f0130616349f23fae43b318b5a450c586cf41179a",
+      "variant_format": "complete",
+      "reply": "[\"e2e1\",\"d1d5\",\"e5g6 e4f6\",\"h5h7 d4f5\",\"f3f4\",\"d3d4\",\"g6h7\",\"h4f6\"]",
+      "usage": {
+        "input_tokens": 843,
+        "output_tokens": 8243,
+        "total_tokens": 9086,
+        "reasoning_output_tokens": 8192
+      },
+      "seconds": 65.1
+    },
+    {
+      "sheet": "mix-07",
+      "base_sha256": "455cca3ff7e9f41a4ff1a9dc3b83e5bc218b0244137b8c42871bb3064d207ee6",
+      "base_format": "other_move_format",
+      "variant_sha256": "bb95f04ddaf8905db6c44ce5156196ade399551c64e0d78fe9fbc55c096622d3",
+      "variant_format": "complete",
+      "reply": "[\"a8a7\",\"c7f7\",\"g6f7 e4h7\",\"g3f6 f3g4\",\"h3h7\",\"g7f5\",\"f3f1\",\"a8a1\"]",
+      "usage": {
+        "input_tokens": 822,
+        "output_tokens": 51,
+        "total_tokens": 873,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 1.9
+    },
+    {
+      "sheet": "mix-08",
+      "base_sha256": "5f71b7e9f4e2ea84bb7b6e5f19783b6994f5460e4884e5be7ec140337ab5f009",
+      "base_format": "missing_second_move",
+      "variant_sha256": "f346d9f4d84790632a78d9028b2023caf2338eb4e62f8fae4d5da829a91e6bc3",
+      "variant_format": "complete",
+      "reply": "[\"b7b1\",\"g4g8\",\"d5d4 e2a2\",\"a5c4 c4d2\",\"h4h7\",\"h7h8+\",\"c5d3\",\"b1b5\"]",
+      "usage": {
+        "input_tokens": 814,
+        "output_tokens": 8244,
+        "total_tokens": 9058,
+        "reasoning_output_tokens": 8192
+      },
+      "seconds": 64.2
+    }
+  ],
+  "unscored": [
+    {
+      "sheet": "mix-02",
+      "attempt": 1,
+      "status": "stream_error"
+    },
+    {
+      "sheet": "mix-04",
+      "attempt": 1,
+      "status": "stream_error"
+    }
+  ]
+}

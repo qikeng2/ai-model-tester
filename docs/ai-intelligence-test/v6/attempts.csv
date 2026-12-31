@@ -103,14 +103,14 @@ mix-04,gpt-6.2-astra,gpt-6.2-astra,high,1,5,15paP,3,b4c3,b4c3,1,1,b4c3,1
 mix-04,gpt-6.2-astra,gpt-6.2-astra,high,1,6,1Pvqf,3,d3d1,d3e2,1,0,d3d1,1
 mix-04,gpt-6.2-astra,gpt-6.2-astra,high,1,7,1XxqD,4,g3h5,b2b4,1,0,g3h5,1
 mix-04,gpt-6.2-astra,gpt-6.2-astra,high,1,8,1H4aU,4,e5e6,e5e6,1,1,e5e6,1
-mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,1,ladder2-5,1,f4f8,f4f8,1,1,f4f8,0
-mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,2,90vW2,1,h1h3,h1h3,1,1,h1h3,0
-mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,3,WMVtZ,2,b8b7 b7c8,b8b7 c7c6,1,0,b8b7 b7c8,0
-mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,4,7oICo,2,e4g5 g5f7,e4g5 d3e5,1,0,e4g5 g5f7,0
-mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,5,1MRew,3,d2d3,d2d3,1,1,d2d3,0
-mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,6,19aqJ,3,g1g7,d3c4,1,0,g1g7,0
-mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,7,0DdVI,4,e3e6,g4d1,1,0,e3e6,0
-mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,8,0FRVw,4,d4e6,f1g1,1,0,d4e6,0
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,1,ladder2-5,1,f4f8,f4f8,1,1,f4f8,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,2,90vW2,1,h1h3,h1h3,1,1,h1h3,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,3,WMVtZ,2,b8b7 b7c8,b8b7 c7c6,1,0,b8b7 b7c8,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,4,7oICo,2,e4g5 g5f7,e4g5 d3e5,1,0,e4g5 g5f7,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,5,1MRew,3,d2d3,d2d3,1,1,d2d3,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,6,19aqJ,3,g1g7,d3c4,1,0,g1g7,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,7,0DdVI,4,e3e6,g4d1,1,0,e3e6,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,8,0FRVw,4,d4e6,f1g1,1,0,d4e6,1
 mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,1,ladder2-5,1,d7d8,f4f8,1,0,d7d8,0
 mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,2,90vW2,1,b7b8,h1h3,1,0,b7b8,0
 mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,3,WMVtZ,2,d3f3,b8b7 c7c6,0,0,,0
@@ -159,38 +159,6 @@ mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,2,5,15paP,3,b4c3,b4
 mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,2,6,1Pvqf,3,d3e3,d3e2,1,0,d3e3,1
 mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,2,7,1XxqD,4,e6d6,b2b4,1,0,e6d6,1
 mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,2,8,1H4aU,4,g5c5,e5e6,1,0,g5c5,1
-mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,1,ladder2-1,1,a2a8,a2a8,1,1,a2a8,1
-mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,2,90esT,1,c6d8,c6d8,1,1,c6d8,1
-mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,3,Hsw4O,2,g3b8 g7b7,g3b8 b8g3,1,0,g3b8 g7b7,1
-mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,4,f7NfX,2,c3b5 d3b3,e6c6 e2a2,1,0,c3b5,1
-mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,5,0YS0f,3,d4c3,e8a8,1,0,d4c3,1
-mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,6,0IxiY,3,c4f7,c4f7,1,1,c4f7,1
-mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,7,0wE7b,4,e6g8,d8f6,1,0,e6g8,1
-mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,8,1Wi86,4,f5h7,h5h6,1,0,f5h7,1
-mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,1
-mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,1
-mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,3,V0Iw7,2,f4f3 e2e4,b4b2 d8d7,1,0,f4f3,1
-mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,4,xA6Db,2,d4e6 g7g6,b5c5 d4f3,1,0,d4e6,1
-mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,5,15paP,3,f8c5,b4c3,1,0,f8c5,1
-mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,6,1Pvqf,3,f7f8,d3e2,1,0,f7f8,1
-mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,7,1XxqD,4,f4f7,b2b4,1,0,f4f7,1
-mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,8,1H4aU,4,f5f7,e5e6,1,0,f5f7,1
-mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,2,1,ladder2-5,1,f4f8,f4f8,1,1,f4f8,1
-mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,2,2,90vW2,1,h1h3,h1h3,1,1,h1h3,1
-mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,2,3,WMVtZ,2,h4g3 g3h2,b8b7 c7c6,1,0,h4g3,1
-mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,2,4,7oICo,2,f4g6 g6h7,e4g5 d3e5,1,0,f4g6,1
-mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,2,5,1MRew,3,g4f2,d2d3,1,0,g4f2,1
-mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,2,6,19aqJ,3,c3f6,d3c4,1,0,c3f6,1
-mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,2,7,0DdVI,4,e3e4,g4d1,1,0,e3e4,1
-mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,2,8,0FRVw,4,c1c6,f1g1,1,0,c1c6,1
-mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,4,1,ladder2-4,1,h5h1,h5h1,1,1,h5h1,1
-mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,4,2,kSGWg,1,g3g7,g3g7,1,1,g3g7,1
-mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,4,3,ZxSAC,2,f4f5 d4e6,h5g4 g4g7,1,0,f4f5,1
-mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,4,4,9A10G,2,e6g8 e6g8,e4d5 g6f5,1,0,e6g8,1
-mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,4,5,0jlig,3,f2f3,c8c2,1,0,f2f3,1
-mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,4,6,01aGQ,3,e4e7,e4e7,1,1,e4e7,1
-mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,4,7,0jpa8,4,c4e3,g4c8,1,0,c4e3,1
-mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,4,8,1KBLC,4,f8c5,e4e2,1,0,f8c5,1
 mix-05,gpt-6.3-astra,gpt-6.3-astra,high,1,1,ladder2-3,1,h4h8,h4h8,1,1,h4h8,1
 mix-05,gpt-6.3-astra,gpt-6.3-astra,high,1,2,c7nym,1,e5d7,e5d7,1,1,e5d7,1
 mix-05,gpt-6.3-astra,gpt-6.3-astra,high,1,3,3NJLr,2,h6g6 h2h7,h6g6 h2h7,1,1,h6g6 h2h7,1
@@ -303,6 +271,14 @@ mix-08,gpt-6.2-astra,gpt-6.2-astra,high,1,5,10Ksv,3,d1d5,d1d5,1,1,d1d5,1
 mix-08,gpt-6.2-astra,gpt-6.2-astra,high,1,6,0MbPR,3,a1e1,a1e1,1,1,a1e1,1
 mix-08,gpt-6.2-astra,gpt-6.2-astra,high,1,7,15Ato,4,a1g1,a1g1,1,1,a1g1,1
 mix-08,gpt-6.2-astra,gpt-6.2-astra,high,1,8,1EtuE,4,e2g2,e2b2,1,0,e2g2,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,1,ladder2-7,1,c3c8,c3c8,1,1,c3c8,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,2,WMlHx,1,c7d8,c7d8,1,1,c7d8,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,3,9A10G,2,e4d5 g6e8,e4d5 g6f5,1,0,e4d5 g6e8,0
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,4,Hsw4O,2,g3b8 b8g3,g3b8 b8g3,1,1,g3b8 b8g3,0
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,5,11ea6,3,g7g6,h3b3,1,0,g7g6,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,6,1YE7O,3,c5f2,c5f2,1,1,c5f2,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,7,1aNRI,4,d3g3,d3g3,1,1,d3g3,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,8,06Sro,4,d2e1,e3e2,1,0,d2e1,1
 mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,1,ladder2-6,1,e2e1,f4f1,1,0,e2e1,1
 mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,2,gLyga,1,f2b6,f2g3,1,0,f2b6,1
 mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,3,7oICo,2,h5g7 g1g7,e4g5 d3e5,1,0,h5g7,0
@@ -343,43 +319,507 @@ mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,5,10Ksv,3,h4f6,d1
 mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,6,0MbPR,3,h7g8,a1e1,1,0,h7g8,1
 mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,7,15Ato,4,b5c7,a1g1,1,0,b5c7,1
 mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,8,1EtuE,4,d3c1,e2b2,1,0,d3c1,1
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,1,ladder2-3,1,h4h8,h4h8,1,1,h4h8,0
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,2,c7nym,1,e5d7,e5d7,1,1,e5d7,0
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,3,3NJLr,2,hxh8 h6h8,h6g6 h2h7,0,0,,0
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,4,WMVtZ,2,d5f6 b4f3,b8b7 c7c6,1,0,d5f6,0
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,5,0nSnt,3,c1c5,d8b6,1,0,c1c5,0
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,6,0gkhq,3,c1h1,g1g7,1,0,c1h1,0
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,7,0VS55,4,c7c6,c7f7,1,0,c7c6,0
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,8,10vzK,4,a7a8,a7a6,1,0,a7a8,0
-mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,1,ladder2-6,1,f4f1,f4f1,1,1,f4f1,1
-mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,2,gLyga,1,d1d5,f2g3,1,0,d1d5,1
-mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,3,7oICo,2,f5f6 f6f7,e4g5 d3e5,1,0,f5f6,0
-mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,4,ZxSAC,2,h5h7 d4f5,h5g4 g4g7,1,0,h5h7,0
-mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,5,16DqQ,3,f3f4,d6e7,1,0,f3f4,1
-mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,6,0Fcc9,3,c1c7,c5d6,1,0,c1c7,1
-mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,7,15TFy,4,g3g4,h6g5,1,0,g3g4,1
-mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,8,0LKzU,4,f5g6,g5e4,1,0,f5g6,1
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,1,ladder2-3,1,h4h8,h4h8,1,1,h4h8,1
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,2,c7nym,1,e5d7,e5d7,1,1,e5d7,1
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,3,3NJLr,2,h6g6 h2h7,h6g6 h2h7,1,1,h6g6 h2h7,1
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,4,WMVtZ,2,g5f7 d3f3,b8b7 c7c6,1,0,g5f7,0
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,5,0nSnt,3,e1c3,d8b6,1,0,e1c3,1
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,6,0gkhq,3,d3a6,g1g7,1,0,d3a6,1
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,7,0VS55,4,c7d8,c7f7,1,0,c7d8,1
-mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,8,10vzK,4,e4d5,a7a6,1,0,e4d5,1
-mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,1,ladder2-2,1,b7b1,b7b1,1,1,b7b1,1
-mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,2,UAyvA,1,g4g8,g4g8,1,1,g4g8,1
-mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,3,f7NfX,2,e6c6 a2b2,e6c6 e2a2,1,0,e6c6 a2b2,0
-mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,4,V0Iw7,2,e4e2 d4f5,b4b2 d8d7,1,0,e4e2,0
-mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,5,10Ksv,3,h5f7,d1d5,1,0,h5f7,1
-mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,6,0MbPR,3,c5c4,a1e1,1,0,c5c4,1
-mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,7,15Ato,4,c6c4,a1g1,1,0,c6c4,1
-mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,1,8,1EtuE,4,c4e5,e2b2,1,0,c4e5,1
-mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,1,ladder2-7,1,c3c8,c3c8,1,1,c3c8,1
-mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,2,WMlHx,1,c7d8,c7d8,1,1,c7d8,1
-mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,3,9A10G,2,e3e7 f3f7,e4d5 g6f5,1,0,e3e7,0
-mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,4,Hsw4O,2,h6g7 h7h8,g3b8 b8g3,1,0,h6g7,0
-mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,5,11ea6,3,d1d5,h3b3,1,0,d1d5,1
-mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,6,1YE7O,3,c6d4,c5f2,1,0,c6d4,1
-mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,7,1aNRI,4,a6b7,d3g3,1,0,a6b7,1
-mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,8K,3,8,06Sro,4,e4g2,e3e2,1,0,e4g2,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,1,ladder2-1,1,a2a8,a2a8,1,1,a2a8,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,2,90esT,1,c6d8,c6d8,1,1,c6d8,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,3,Hsw4O,2,g3g6 g6g7,g3b8 b8g3,1,0,g3g6,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,4,f7NfX,2,e6c6 e2a2,e6c6 e2a2,1,1,e6c6 e2a2,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,5,0YS0f,3,f3h3,e8a8,1,0,f3h3,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,6,0IxiY,3,b3b5,c4f7,1,0,b3b5,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,7,0wE7b,4,d8e7,d8f6,1,0,d8e7,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,8,1Wi86,4,f5g6,h5h6,1,0,f5g6,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,3,V0Iw7,2,b4b2 d8d7,b4b2 d8d7,1,1,b4b2 d8d7,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,4,xA6Db,2,b5c5 d4f3,b5c5 d4f3,1,1,b5c5 d4f3,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,5,15paP,3,g4e2,b4c3,1,0,g4e2,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,6,1Pvqf,3,d3d1,d3e2,1,0,d3d1,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,7,1XxqD,4,g3h5,b2b4,1,0,g3h5,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,8,1H4aU,4,f2f8,e5e6,1,0,f2f8,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,1,ladder2-6,1,f4f1,f4f1,1,1,f4f1,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,2,gLyga,1,f2g3,f2g3,1,1,f2g3,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,3,7oICo,2,e4g5 g5f7,e4g5 d3e5,1,0,e4g5 g5f7,0
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,4,ZxSAC,2,h5g4 g4g7,h5g4 g4g7,1,1,h5g4 g4g7,0
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,5,16DqQ,3,d6e7,d6e7,1,1,d6e7,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,6,0Fcc9,3,c5b6,c5d6,1,0,c5b6,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,7,15TFy,4,h3h4,h6g5,1,0,h3h4,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,8,0LKzU,4,f1a1,g5e4,1,0,f1a1,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,1,ladder2-2,1,b7b1,b7b1,1,1,b7b1,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,2,UAyvA,1,g4g8,g4g8,1,1,g4g8,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,3,f7NfX,2,e6c6 e2a2,e6c6 e2a2,1,1,e6c6 e2a2,0
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,4,V0Iw7,2,b4b2 d8d7,b4b2 d8d7,1,1,b4b2 d8d7,0
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,5,10Ksv,3,b3d5,d1d5,1,0,b3d5,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,6,0MbPR,3,h7h8,a1e1,1,0,h7h8,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,7,15Ato,4,f6f5,a1g1,1,0,f6f5,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,8,1EtuE,4,f5g4,e2b2,1,0,f5g4,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,1,ladder2-4,1,h5h1,h5h1,1,1,h5h1,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,2,kSGWg,1,g3g7,g3g7,1,1,g3g7,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,3,ZxSAC,2,h5g4 g4g7,h5g4 g4g7,1,1,h5g4 g4g7,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,4,9A10G,2,e4d5 g6f5,e4d5 g6f5,1,1,e4d5 g6f5,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,5,0jlig,3,d6b6,c8c2,1,0,d6b6,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,6,01aGQ,3,e4e7,e4e7,1,1,e4e7,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,7,0jpa8,4,g4h3,g4c8,1,0,g4h3,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,8,1KBLC,4,d3d2,e4e2,1,0,d3d2,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,1,ladder2-3,1,h4h8,h4h8,1,1,h4h8,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,2,c7nym,1,e5d7,e5d7,1,1,e5d7,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,3,3NJLr,2,h6g6 h2h7,h6g6 h2h7,1,1,h6g6 h2h7,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,4,WMVtZ,2,h4g3 g3h2,b8b7 c7c6,1,0,h4g3,0
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,5,0nSnt,3,e3b6,d8b6,1,0,e3b6,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,6,0gkhq,3,g1g4,g1g7,1,0,g1g4,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,7,0VS55,4,c7e5,c7f7,1,0,c7e5,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,8,10vzK,4,a8b8,a7a6,1,0,a8b8,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,1,ladder2-6,1,f4f1,f4f1,1,1,f4f1,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,2,gLyga,1,f2g3,f2g3,1,1,f2g3,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,3,7oICo,2,e4g5 g5f7,e4g5 d3e5,1,0,e4g5 g5f7,0
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,4,ZxSAC,2,h5h3 d4e6,h5g4 g4g7,1,0,h5h3,0
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,5,16DqQ,3,g3g6,d6e7,1,0,g3g6,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,6,0Fcc9,3,c5d6,c5d6,1,1,c5d6,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,7,15TFy,4,h3h4,h6g5,1,0,h3h4,1
+mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,8,0LKzU,4,f5f6,g5e4,1,0,f5f6,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,1,ladder2-1,1,a2a8,a2a8,1,1,a2a8,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,2,90esT,1,c6d8,c6d8,1,1,c6d8,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,3,Hsw4O,2,g3b8 b8f8,g3b8 b8g3,1,0,g3b8 b8f8,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,4,f7NfX,2,d5d4 e2a2,e6c6 e2a2,1,0,d5d4,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,5,0YS0f,3,e7b4,e8a8,1,0,e7b4,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,6,0IxiY,3,c4b5,c4f7,1,0,c4b5,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,7,0wE7b,4,d6h2,d8f6,1,0,d6h2,1
+mix-03,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,8,1Wi86,4,f5c8,h5h6,1,0,f5c8,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,1,ladder2-5,1,f4f8,f4f8,1,1,f4f8,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,2,90vW2,1,h1h3,h1h3,1,1,h1h3,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,3,WMVtZ,2,b6a7 h4g3,b8b7 c7c6,1,0,b6a7,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,4,7oICo,2,e4g5 g5f7,e4g5 d3e5,1,0,e4g5 g5f7,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,5,1MRew,3,d2e1,d2d3,1,0,d2e1,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,6,19aqJ,3,f6d8,d3c4,1,0,f6d8,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,7,0DdVI,4,e3e6,g4d1,1,0,e3e6,1
+mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,8,0FRVw,4,d4e6,f1g1,1,0,d4e6,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,3,V0Iw7,2,f7f5 d8d7,b4b2 d8d7,1,0,f7f5,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,4,xA6Db,2,b5c5 e2f3,b5c5 d4f3,1,0,b5c5 e2f3,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,5,15paP,3,b4c3,b4c3,1,1,b4c3,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,6,1Pvqf,3,d3d7,d3e2,1,0,d3d7,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,7,1XxqD,4,e6b3,b2b4,1,0,e6b3,1
+mix-04,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,8,1H4aU,4,f2f8,e5e6,1,0,f2f8,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,1,ladder2-3,1,h4h8,h4h8,1,1,h4h8,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,2,c7nym,1,e5d7,e5d7,1,1,e5d7,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,3,3NJLr,2,h6g6 h2h7,h6g6 h2h7,1,1,h6g6 h2h7,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,4,WMVtZ,2,b6a7 d7c6,b8b7 c7c6,1,0,b6a7,0
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,5,0nSnt,3,e3b6,d8b6,1,0,e3b6,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,6,0gkhq,3,d3b3,g1g7,1,0,d3b3,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,7,0VS55,4,f6g6,c7f7,1,0,f6g6,1
+mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,8,10vzK,4,d8b8,a7a6,1,0,d8b8,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,1,ladder2-7,1,c3c8,c3c8,1,1,c3c8,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,2,WMlHx,1,c7d8,c7d8,1,1,c7d8,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,3,9A10G,2,e4d5 e3f3,e4d5 g6f5,1,0,e4d5 e3f3,0
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,4,Hsw4O,2,g3b8 b8c7,g3b8 b8g3,1,0,g3b8 b8c7,0
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,5,11ea6,3,g7g6,h3b3,1,0,g7g6,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,6,1YE7O,3,c5f2,c5f2,1,1,c5f2,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,7,1aNRI,4,f2f4,d3g3,1,0,f2f4,1
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,8,06Sro,4,g4f3,e3e2,1,0,g4f3,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,1,ladder2-2,1,b7b1,b7b1,1,1,b7b1,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,2,UAyvA,1,g4g8,g4g8,1,1,g4g8,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,3,f7NfX,2,d5d4 e6a2,e6c6 e2a2,1,0,d5d4,0
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,4,V0Iw7,2,b4b2 d8d7,b4b2 d8d7,1,1,b4b2 d8d7,0
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,5,10Ksv,3,b3d5,d1d5,1,0,b3d5,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,6,0MbPR,3,h7h8,a1e1,1,0,h7h8,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,7,15Ato,4,a1g1,a1g1,1,1,a1g1,1
+mix-08,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,8,1EtuE,4,f5g4,e2b2,1,0,f5g4,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,1,ladder2-4,1,h5h1,h5h1,1,1,h5h1,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,2,kSGWg,1,g3g7,g3g7,1,1,g3g7,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,3,ZxSAC,2,h5g4 g4g7,h5g4 g4g7,1,1,h5g4 g4g7,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,4,9A10G,2,e4d5 g6f5,e4d5 g6f5,1,1,e4d5 g6f5,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,5,0jlig,3,d6d3,c8c2,1,0,d6d3,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,6,01aGQ,3,e4e7,e4e7,1,1,e4e7,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,7,0jpa8,4,g4f3,g4c8,1,0,g4f3,1
+mix-02,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,low,1,8,1KBLC,4,d3d2,e4e2,1,0,d3d2,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,1,ladder2-4,1,h5h1,h5h1,1,1,h5h1,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,2,kSGWg,1,g3g7,g3g7,1,1,g3g7,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,3,ZxSAC,2,d4c5 c5e6,h5g4 g4g7,1,0,d4c5,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,4,9A10G,2,e6g7 g6g7,e4d5 g6f5,1,0,e6g7,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,5,0jlig,3,e4e6,c8c2,1,0,e4e6,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,6,01aGQ,3,e4h4,e4e7,1,0,e4h4,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,7,0jpa8,4,c4e3,g4c8,1,0,c4e3,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,8,1KBLC,4,b1d2,e4e2,1,0,b1d2,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,1,ladder2-5,1,d7d8,f4f8,1,0,d7d8,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,2,90vW2,1,h1h3,h1h3,1,1,h1h3,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,3,WMVtZ,2,d3f5 e8f8,b8b7 c7c6,1,0,d3f5,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,4,7oICo,2,e4g5 d6d4,e4g5 d3e5,1,0,e4g5 d6d4,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,5,1MRew,3,f5h5,d2d3,1,0,f5h5,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,6,19aqJ,3,c3a5,d3c4,1,0,c3a5,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,7,0DdVI,4,e3c5,g4d1,1,0,e3c5,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,8,0FRVw,4,f7e7,f1g1,1,0,f7e7,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,1,ladder2-3,1,h4h8,h4h8,1,1,h4h8,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,2,c7nym,1,e5d7,e5d7,1,1,e5d7,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,3,3NJLr,2,h6g6 h2h7,h6g6 h2h7,1,1,h6g6 h2h7,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,4,WMVtZ,2,f5f4 g4h2,b8b7 c7c6,1,0,f5f4,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,5,0nSnt,3,d7b5,d8b6,1,0,d7b5,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,6,0gkhq,3,d3f5,g1g7,1,0,d3f5,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,7,0VS55,4,f6f7,c7f7,1,0,f6f7,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,8,10vzK,4,e4e5,a7a6,1,0,e4e5,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,1,ladder2-1,1,a2a8,a2a8,1,1,a2a8,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,2,90esT,1,c6d8,c6d8,1,1,c6d8,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,3,Hsw4O,2,d3d1 f3f6,g3b8 b8g3,1,0,d3d1,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,4,f7NfX,2,c3c4 e3e2,e6c6 e2a2,1,0,c3c4,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,5,0YS0f,3,b2b6,e8a8,1,0,b2b6,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,6,0IxiY,3,d1d5,c4f7,1,0,d1d5,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,7,0wE7b,4,g7g6,d8f6,1,0,g7g6,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,8,1Wi86,4,e5g7,h5h6,1,0,e5g7,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,3,V0Iw7,2,f4f3 Qb4b5,b4b2 d8d7,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,4,xA6Db,2,e5f3 g2f3,b5c5 d4f3,1,0,e5f3,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,5,15paP,3,c3e4,b4c3,1,0,c3e4,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,6,1Pvqf,3,d3f3,d3e2,1,0,d3f3,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,7,1XxqD,4,d4d8,b2b4,1,0,d4d8,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,1,8,1H4aU,4,e5f6,e5e6,1,0,e5f6,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,3,V0Iw7,2,b4b2 b2a1,b4b2 d8d7,1,0,b4b2 b2a1,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,4,xA6Db,2,f5f3 c4d2,b5c5 d4f3,1,0,f5f3,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,5,15paP,3,c3d5,b4c3,1,0,c3d5,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,6,1Pvqf,3,c6e8,d3e2,1,0,c6e8,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,7,1XxqD,4,f4f7,b2b4,1,0,f4f7,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,8,1H4aU,4,f5f6,e5e6,1,0,f5f6,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,1,ladder2-6,1,f4f1,f4f1,1,1,f4f1,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,2,gLyga,1,f2g3,f2g3,1,1,f2g3,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,3,7oICo,2,h5h6 g3g6,e4g5 d3e5,1,0,h5h6,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,4,ZxSAC,2,e5e6 d4e6,h5g4 g4g7,1,0,e5e6,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,5,16DqQ,3,g6g4,d6e7,1,0,g6g4,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,6,0Fcc9,3,a3a7,c5d6,1,0,a3a7,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,7,15TFy,4,d8e8,h6g5,1,0,d8e8,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,2,8,0LKzU,4,d5e6,g5e4,1,0,d5e6,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,1,ladder2-2,1,b7b1,b7b1,1,1,b7b1,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,2,UAyvA,1,g4g8,g4g8,1,1,g4g8,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,3,f7NfX,2,c3c4 e4f5,e6c6 e2a2,1,0,c3c4,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,4,V0Iw7,2,c3c4 e4f5,b4b2 d8d7,1,0,c3c4,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,5,10Ksv,3,d1d4,d1d5,1,0,d1d4,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,6,0MbPR,3,e5c7,a1e1,1,0,e5c7,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,7,15Ato,4,b5d5,a1g1,1,0,b5d5,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,8,1EtuE,4,f4g6,e2b2,1,0,f4g6,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,1,ladder2-7,1,c3c8,c3c8,1,1,c3c8,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,2,WMlHx,1,c7f7,c7d8,1,0,c7f7,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,3,9A10G,2,e3e7 e7e8,e4d5 g6f5,1,0,e3e7,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,4,Hsw4O,2,g4g5,g3b8 b8g3,0,0,,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,5,11ea6,3,g3h3,h3b3,1,0,g3h3,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,6,1YE7O,3,c6d4,c5f2,1,0,c6d4,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,7,1aNRI,4,a1a3,d3g3,1,0,a1a3,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,3,8,06Sro,4,d4f5,e3e2,1,0,d4f5,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,4,1,ladder2-7,1,c3c8,c3c8,1,1,c3c8,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,4,2,WMlHx,1,c7f7,c7d8,1,0,c7f7,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,4,3,9A10G,2,e3e7 e7f6,e4d5 g6f5,1,0,e3e7,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,4,4,Hsw4O,2,g3f3 f3f7,g3b8 b8g3,1,0,g3f3,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,4,5,11ea6,3,h3f5,h3b3,1,0,h3f5,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,4,6,1YE7O,3,g5f7,c5f2,1,0,g5f7,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,4,7,1aNRI,4,f2e4,d3g3,1,0,f2e4,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,high,4,8,06Sro,4,g4f5,e3e2,1,0,g4f5,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,1,ladder2-1,1,a2a8,a2a8,1,1,a2a8,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,2,90esT,1,c6d8,c6d8,1,1,c6d8,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,3,Hsw4O,2,f3f8 g3e5,g3b8 b8g3,1,0,f3f8,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,4,f7NfX,2,e4b4,e6c6 e2a2,0,0,,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,5,0YS0f,3,b2b7,e8a8,1,0,b2b7,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,6,0IxiY,3,c3f6,c4f7,1,0,c3f6,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,7,0wE7b,4,c6e5,d8f6,1,0,c6e5,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,8,1Wi86,4,e5g7,h5h6,1,0,e5g7,0
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,1,ladder2-4,1,h5h1,h5h1,1,1,h5h1,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,2,kSGWg,1,g3g7,g3g7,1,1,g3g7,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,3,ZxSAC,2,f1b5 d4e6,h5g4 g4g7,1,0,f1b5,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,4,9A10G,2,e6g7 e6g7,e4d5 g6f5,1,0,e6g7,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,5,0jlig,3,f4g5,c8c2,1,0,f4g5,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,6,01aGQ,3,e4e8,e4e7,1,0,e4e8,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,7,0jpa8,4,c5e3,g4c8,1,0,c5e3,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,8,1KBLC,4,c3e1,e4e2,1,0,c3e1,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,1,ladder2-5,1,f4f8,f4f8,1,1,f4f8,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,2,90vW2,1,h1h3,h1h3,1,1,h1h3,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,3,WMVtZ,2,e8e1 g8g1,b8b7 c7c6,1,0,e8e1,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,4,7oICo,2,g5f3 f3h3,e4g5 d3e5,1,0,g5f3,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,5,1MRew,3,g4f2,d2d3,1,0,g4f2,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,6,19aqJ,3,c3h8,d3c4,1,0,c3h8,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,7,0DdVI,4,e3e1,g4d1,1,0,e3e1,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,8,0FRVw,4,c1c8,f1g1,1,0,c1c8,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,3,V0Iw7,2,b4b2 e4f5 b2b6,b4b2 d8d7,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,4,xA6Db,2,f3e5 f3f3+ e5f3,b5c5 d4f3,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,5,15paP,3,d5f6,b4c3,1,0,d5f6,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,6,1Pvqf,3,e3g5,d3e2,1,0,e3g5,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,7,1XxqD,4,d4d7,b2b4,1,0,d4d7,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,8,1H4aU,4,g5g1+,e5e6,1,0,g5g1,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,1,ladder2-3,1,h4h8,h4h8,1,1,h4h8,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,2,c7nym,1,e5d7,e5d7,1,1,e5d7,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,3,3NJLr,2,h6g6 f7g6 qh2xg6,h6g6 h2h7,0,0,,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,4,WMVtZ,2,e7d5 b8d7 g5f7,b8b7 c7c6,0,0,,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,5,0nSnt,3,c3d1,d8b6,1,0,c3d1,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,6,0gkhq,3,c3a5,g1g7,1,0,c3a5,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,7,0VS55,4,f6h5,c7f7,1,0,f6h5,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,8,10vzK,4,a7a8,a7a6,1,0,a7a8,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,3,V0Iw7,2,b4b2 e4f5 b2a1,b4b2 d8d7,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,4,xA6Db,2,b5e8 d7d5,b5c5 d4f3,1,0,b5e8,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,5,15paP,3,c6d4,b4c3,1,0,c6d4,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,6,1Pvqf,3,e5g3,d3e2,1,0,e5g3,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,7,1XxqD,4,d4d5,b2b4,1,0,d4d5,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,2,8,1H4aU,4,e5f6,e5e6,1,0,e5f6,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,1,ladder2-1,1,a2a8,a2a8,1,1,a2a8,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,2,90esT,1,c6d8,c6d8,1,1,c6d8,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,3,Hsw4O,2,f5f6 g3g7,g3b8 b8g3,1,0,f5f6,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,4,f7NfX,2,g3g5 e3e1,e6c6 e2a2,1,0,g3g5,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,5,0YS0f,3,e3c5,e8a8,1,0,e3c5,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,6,0IxiY,3,f1c4,c4f7,1,0,f1c4,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,7,0wE7b,4,a8a7,d8f6,1,0,a8a7,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,8,1Wi86,4,f5e4,h5h6,1,0,f5e4,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,1,ladder2-3,1,h4h8,h4h8,1,1,h4h8,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,2,c7nym,1,e5d7,e5d7,1,1,e5d7,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,3,3NJLr,2,h6g6 h2h7,h6g6 h2h7,1,1,h6g6 h2h7,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,4,WMVtZ,2,g5f7 f3f7,b8b7 c7c6,1,0,g5f7,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,5,0nSnt,3,e3c5,d8b6,1,0,e3c5,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,6,0gkhq,3,d3f3,g1g7,1,0,d3f3,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,7,0VS55,4,f6h7,c7f7,1,0,f6h7,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,8,10vzK,4,c4g8,a7a6,1,0,c4g8,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,3,V0Iw7,2,b4e4 e4f5 f5g6,b4b2 d8d7,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,4,xA6Db,2,b5f3 f3h7 e6e5,b5c5 d4f3,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,5,15paP,3,c3e2,b4c3,1,0,c3e2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,6,1Pvqf,3,f7f6,d3e2,1,0,f7f6,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,7,1XxqD,4,d4d6,b2b4,1,0,d4d6,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,3,8,1H4aU,4,e3g5,e5e6,1,0,e3g5,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,5,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,5,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,5,3,V0Iw7,2,e4e5 e5f6,b4b2 d8d7,1,0,e4e5,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,5,4,xA6Db,2,b5c4 b4c3,b5c5 d4f3,1,0,b5c4,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,5,5,15paP,3,c3e2,b4c3,1,0,c3e2,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,5,6,1Pvqf,3,e3g5,d3e2,1,0,e3g5,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,5,7,1XxqD,4,d4d5,b2b4,1,0,d4d5,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,5,8,1H4aU,4,g5g7,e5e6,1,0,g5g7,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,1,ladder2-2,1,b7b1,b7b1,1,1,b7b1,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,2,UAyvA,1,h6f8,g4g8,1,0,h6f8,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,3,f7NfX,2,d3b5 c3c4,e6c6 e2a2,1,0,d3b5,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,4,V0Iw7,2,e4f5 c3c4,b4b2 d8d7,1,0,e4f5,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,5,10Ksv,3,h4h7,d1d5,1,0,h4h7,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,6,0MbPR,3,h7g8,a1e1,1,0,h7g8,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,7,15Ato,4,b5b7,a1g1,1,0,b5b7,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,8,1EtuE,4,c5b7,e2b2,1,0,c5b7,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,1,ladder2-6,1,f4f1,f4f1,1,1,f4f1,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,2,gLyga,1,d1d5,f2g3,1,0,d1d5,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,3,7oICo,2,e4e6 h7h8,e4g5 d3e5,1,0,e4e6,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,4,ZxSAC,2,f5f6 d7d8,h5g4 g4g7,1,0,f5f6,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,5,16DqQ,3,e5f6,d6e7,1,0,e5f6,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,6,0Fcc9,3,c3e4,c5d6,1,0,c3e4,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,7,15TFy,4,c3e4,h6g5,1,0,c3e4,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,1,8,0LKzU,4,h4h7,g5e4,1,0,h4h7,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,4,1,ladder2-7,1,c3c8,c3c8,1,1,c3c8,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,4,2,WMlHx,1,c7d8,c7d8,1,1,c7d8,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,4,3,9A10G,2,e4c6,e4d5 g6f5,0,0,,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,4,4,Hsw4O,2,f3h3,g3b8 b8g3,0,0,,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,4,5,11ea6,3,h3g2,h3b3,1,0,h3g2,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,4,6,1YE7O,3,d3g3,c5f2,1,0,d3g3,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,4,7,1aNRI,4,e5f4,d3g3,1,0,e5f4,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,4,8,06Sro,4,f4g3,e3e2,1,0,f4g3,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,10,1,ladder2-7,1,c3c8,c3c8,1,1,c3c8,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,10,2,WMlHx,1,c7d8,c7d8,1,1,c7d8,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,10,3,9A10G,2,e3e7 g6f6,e4d5 g6f5,1,0,e3e7,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,10,4,Hsw4O,2,f3f6 g3g6,g3b8 b8g3,1,0,f3f6,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,10,5,11ea6,3,h3f3,h3b3,1,0,h3f3,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,10,6,1YE7O,3,c4d5,c5f2,1,0,c4d5,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,10,7,1aNRI,4,c3e3,d3g3,1,0,c3e3,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,medium,10,8,06Sro,4,g4f3,e3e2,1,0,g4f3,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,1,ladder2-4,1,h5h1,h5h1,1,1,h5h1,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,2,kSGWg,1,g3g7,g3g7,1,1,g3g7,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,3,ZxSAC,2,f5h5 f5f7,h5g4 g4g7,1,0,f5h5,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,4,9A10G,2,e4h7 f6f8,e4d5 g6f5,1,0,e4h7,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,5,0jlig,3,f2g2,c8c2,1,0,f2g2,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,6,01aGQ,3,e4e8,e4e7,1,0,e4e8,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,7,0jpa8,4,c4e5,g4c8,1,0,c4e5,1
+mix-02,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,8,1KBLC,4,c2e4,e4e2,1,0,c2e4,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,1,ladder2-5,1,f4f8,f4f8,1,1,f4f8,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,2,90vW2,1,f4h3,h1h3,1,0,f4h3,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,3,WMVtZ,2,d3f3 h3g2,b8b7 c7c6,1,0,d3f3,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,4,7oICo,2,h5h7 h5h7,e4g5 d3e5,1,0,h5h7,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,5,1MRew,3,h5h3,d2d3,1,0,h5h3,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,6,19aqJ,3,f6g7,d3c4,1,0,f6g7,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,7,0DdVI,4,e3e6,g4d1,1,0,e3e6,1
+mix-01,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,8,0FRVw,4,f1f3,f1g1,1,0,f1f3,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,1,ladder2-3,1,h4h8,h4h8,1,1,h4h8,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,2,c7nym,1,e5d7,e5d7,1,1,e5d7,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,3,3NJLr,2,h6h7 h7h8+,h6g6 h2h7,1,0,h6h7,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,4,WMVtZ,2,c3d5,b8b7 c7c6,0,0,,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,5,0nSnt,3,c1b3,d8b6,1,0,c1b3,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,6,0gkhq,3,d3xa6,g1g7,0,0,,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,7,0VS55,4,c7c8,c7f7,1,0,c7c8,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,8,10vzK,4,a7xc7,a7a6,0,0,,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,1,ladder2-1,1,a2a8,a2a8,1,1,a2a8,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,2,90esT,1,d1e7,c6d8,1,0,d1e7,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,3,Hsw4O,2,g3h6,g3b8 b8g3,0,0,,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,4,f7NfX,2,f3e3,e6c6 e2a2,0,0,,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,5,0YS0f,3,b2d2,e8a8,1,0,b2d2,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,6,0IxiY,3,d1e4,c4f7,1,0,d1e4,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,7,0wE7b,4,c3c6,d8f6,1,0,c3c6,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,8,1Wi86,4,f5g7,h5h6,1,0,f5g7,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,1,ladder2-3,1,a7a8,h4h8,1,0,a7a8,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,2,c7nym,1,e5g6,e5d7,1,0,e5g6,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,3,3NJLr,2,h2h7 g2g4,h6g6 h2h7,1,0,h2h7,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,4,WMVtZ,2,a7a8q,b8b7 c7c6,0,0,,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,5,0nSnt,3,c1b2,d8b6,1,0,c1b2,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,6,0gkhq,3,d3f5,g1g7,1,0,d3f5,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,7,0VS55,4,c7c8,c7f7,1,0,c7c8,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,8,10vzK,4,a7b8q,a7a6,1,0,a7b8q,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,1,ladder2-3,1,h4h8,h4h8,1,1,h4h8,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,2,c7nym,1,e5d7,e5d7,1,1,e5d7,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,3,3NJLr,2,h6g6 f7g6 h2h7,h6g6 h2h7,0,0,,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,4,WMVtZ,2,g5f3 d3f3 d1h5,b8b7 c7c6,0,0,,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,5,0nSnt,3,d1c2,d8b6,1,0,d1c2,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,6,0gkhq,3,d3f3,g1g7,1,0,d3f3,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,7,0VS55,4,h6f6,c7f7,1,0,h6f6,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,8,10vzK,4,c4e2,a7a6,1,0,c4e2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,2,gCDgx,1,c2c3,c2f2,1,0,c2c3,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,3,V0Iw7,2,d3e5,b4b2 d8d7,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,4,xA6Db,2,e4f6,b5c5 d4f3,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,5,15paP,3,c3e4,b4c3,1,0,c3e4,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,6,1Pvqf,3,e7e8,d3e2,1,0,e7e8,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,7,1XxqD,4,d4d8,b2b4,1,0,d4d8,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,8,1H4aU,4,e5e8,e5e6,1,0,e5e8,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,1,ladder2-1,1,a2a8,a2a8,1,1,a2a8,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,2,90esT,1,c6d4,c6d8,1,0,c6d4,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,3,Hsw4O,2,b3c4 b3c4,g3b8 b8g3,1,0,b3c4,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,4,f7NfX,2,b4d4,e6c6 e2a2,0,0,,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,5,0YS0f,3,b4d4,e8a8,1,0,b4d4,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,6,0IxiY,3,d1e5,c4f7,1,0,d1e5,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,7,0wE7b,4,c3b4,d8f6,1,0,c3b4,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,8,1Wi86,4,h5g6,h5h6,1,0,h5g6,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,1,ladder2-1,1,a1a8,a2a8,1,0,a1a8,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,2,90esT,1,c6d8,c6d8,1,1,c6d8,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,3,Hsw4O,2,g3h4 f3f4,g3b8 b8g3,1,0,g3h4,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,4,f7NfX,2,d4d3,e6c6 e2a2,0,0,,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,5,0YS0f,3,a2a4,e8a8,1,0,a2a4,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,6,0IxiY,3,f1e1,c4f7,1,0,f1e1,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,7,0wE7b,4,c3e5,d8f6,1,0,c3e5,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,8,1Wi86,4,f5h5,h5h6,1,0,f5h5,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,3,V0Iw7,2,a5c4 d? invalid,b4b2 d8d7,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,4,xA6Db,2,f3e5 f5h7? invalid,b5c5 d4f3,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,5,15paP,3,c6e5 e5c4? invalid,b4c3,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,6,1Pvqf,3,e5g6? invalid,d3e2,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,7,1XxqD,4,d4d1? invalid,b2b4,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,8,1H4aU,4,e5g6? invalid,e5e6,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,3,V0Iw7,2,a5b3 b4d2,b4b2 d8d7,1,0,a5b3,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,4,xA6Db,2,d4f5 e7f? ,b5c5 d4f3,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,5,15paP,3,e3c5,b4c3,1,0,e3c5,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,6,1Pvqf,3,e3c5,d3e2,1,0,e3c5,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,7,1XxqD,4,d4d6,b2b4,1,0,d4d6,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,8,1H4aU,4,e3c5,e5e6,1,0,e3c5,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,3,V0Iw7,2,b4b2 b2c2,b4b2 d8d7,1,0,b4b2 b2c2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,4,xA6Db,2,e5f3,b5c5 d4f3,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,5,15paP,3,c3e2,b4c3,1,0,c3e2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,6,1Pvqf,3,d3f3,d3e2,1,0,d3f3,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,7,1XxqD,4,f5e6? no f4f5,b2b4,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,8,1H4aU,4,?,e5e6,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,8,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,8,2,gCDgx,1,c2c3,c2f2,1,0,c2c3,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,8,3,V0Iw7,2,c6b4,b4b2 d8d7,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,8,4,xA6Db,2,b5c4,b5c5 d4f3,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,8,5,15paP,3,e5c6,b4c3,1,0,e5c6,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,8,6,1Pvqf,3,e3f2,d3e2,1,0,e3f2,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,8,7,1XxqD,4,e6c8,b2b4,1,0,e6c8,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,8,8,1H4aU,4,g5g7,e5e6,1,0,g5g7,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,10,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,10,2,gCDgx,1,c2c3,c2f2,1,0,c2c3,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,10,3,V0Iw7,2,d3e5,b4b2 d8d7,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,10,4,xA6Db,2,d4f3,b5c5 d4f3,0,0,,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,10,5,15paP,3,c3c4,b4c3,1,0,c3c4,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,10,6,1Pvqf,3,e3c5,d3e2,1,0,e3c5,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,10,7,1XxqD,4,d4d5,b2b4,1,0,d4d5,0
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,10,8,1H4aU,4,f2f4,e5e6,1,0,f2f4,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,1,ladder2-1,1,a2a8,a2a8,1,1,a2a8,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,2,90esT,1,c6d8,c6d8,1,1,c6d8,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,3,Hsw4O,2,f5f6 g3g7,g3b8 b8g3,1,0,f5f6,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,4,f7NfX,2,e6b6 g6c2,e6c6 e2a2,1,0,e6b6,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,5,0YS0f,3,e2e4,e8a8,1,0,e2e4,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,6,0IxiY,3,d1e5? no — b1e4? not legal → final: h2h3? → choose e1e2? → answer f1e1? → pick f1d3? — resolved: f1e1? — FINAL h? use: f1e1,c4f7,0,0,,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,7,0wE7b,4,h6g7,d8f6,1,0,h6g7,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,5,8,1Wi86,4,f5f6,h5h6,1,0,f5f6,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,1,ladder2-6,1,f4f1,f4f1,1,1,f4f1,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,2,gLyga,1,d1d5,f2g3,1,0,d1d5,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,3,7oICo,2,h5h7 h5e5,e4g5 d3e5,1,0,h5h7,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,4,ZxSAC,2,f5h5,h5g4 g4g7,0,0,,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,5,16DqQ,3,h3g3,d6e7,1,0,h3g3,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,6,0Fcc9,3,d5d6,c5d6,1,0,d5d6,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,7,15TFy,4,g3g6,h6g5,1,0,g3g6,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,8,0LKzU,4,h4f6,g5e4,1,0,h4f6,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,1,ladder2-6,1,f4f1,f4f1,1,1,f4f1,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,2,gLyga,1,f2g3,f2g3,1,1,f2g3,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,3,7oICo,2,e4g5 g5e6,e4g5 d3e5,1,0,e4g5 g5e6,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,4,ZxSAC,2,d4e6 e6g7,h5g4 g4g7,1,0,d4e6,0
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,5,16DqQ,3,f3f7,d6e7,1,0,f3f7,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,6,0Fcc9,3,e3a3,c5d6,1,0,e3a3,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,7,15TFy,4,g3g5,h6g5,1,0,g3g5,1
+mix-06,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,4,8,0LKzU,4,h4h7,g5e4,1,0,h4h7,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,1,ladder2-7,1,c3c8,c3c8,1,1,c3c8,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,2,WMlHx,1,c7f7,c7d8,1,0,c7f7,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,3,9A10G,2,e4c2 g6e8,e4d5 g6f5,1,0,e4c2,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,4,Hsw4O,2,g3h3,g3b8 b8g3,0,0,,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,5,11ea6,3,f7f6+ Qxf6??,h3b3,0,0,,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,6,1YE7O,3,Qxd4+,c5f2,0,0,,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,7,1aNRI,4,Qxd4+,d3g3,0,0,,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,8,06Sro,4,d4d8#,e3e2,1,0,d4d8,0
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,1,ladder2-1,1,h7h8,a2a8,1,0,h7h8,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,2,90esT,1,c5d7,c6d8,1,0,c5d7,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,3,Hsw4O,2,f5f6 g3g7,g3b8 b8g3,1,0,f5f6,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,4,f7NfX,2,e2a2 a5a4,e6c6 e2a2,1,0,e2a2,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,5,0YS0f,3,e6e4,e8a8,1,0,e6e4,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,6,0IxiY,3,d1e5,c4f7,1,0,d1e5,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,7,0wE7b,4,a8a6,d8f6,1,0,a8a6,1
+mix-03,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,8,1Wi86,4,f5e6,h5h6,1,0,f5e6,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,1,ladder2-7,1,c6c8,c3c8,1,0,c6c8,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,2,WMlHx,1,c7f7,c7d8,1,0,c7f7,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,3,9A10G,2,f6f7 g7f8,e4d5 g6f5,1,0,f6f7,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,4,Hsw4O,2,g3f3 f8f8,g3b8 b8g3,1,0,g3f3,0
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,5,11ea6,3,g7h7,h3b3,1,0,g7h7,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,6,1YE7O,3,c4c5,c5f2,1,0,c4c5,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,7,1aNRI,4,b3b4,d3g3,1,0,b3b4,1
+mix-07,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,2,8,06Sro,4,d2g2,e3e2,1,0,d2g2,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,1,ladder2-3,1,a7a8,h4h8,1,0,a7a8,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,2,c7nym,1,b4f8,e5d7,1,0,b4f8,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,3,3NJLr,2,h6h8 e2g3,h6g6 h2h7,1,0,h6h8,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,4,WMVtZ,2,g7f3 c3d6,b8b7 c7c6,1,0,g7f3,0
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,5,0nSnt,3,c1c5,d8b6,1,0,c1c5,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,6,0gkhq,3,c4d6,g1g7,1,0,c4d6,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,7,0VS55,4,c7d8,c7f7,1,0,c7d8,1
+mix-05,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,7,8,10vzK,4,c6d8,a7a6,1,0,c6d8,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,12,1,ladder2-8,1,d5d1,d5d1,1,1,d5d1,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,12,2,gCDgx,1,c2f2,c2f2,1,1,c2f2,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,12,3,V0Iw7,2,c3c4 c4f7,b4b2 d8d7,1,0,c3c4,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,12,4,xA6Db,2,d4f3 e2f3,b5c5 d4f3,1,0,d4f3,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,12,5,15paP,3,e3g5,b4c3,1,0,e3g5,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,12,6,1Pvqf,3,f7e7,d3e2,1,0,f7e7,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,12,7,1XxqD,4,d4d5,b2b4,1,0,d4d5,1
+mix-04,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,12,8,1H4aU,4,e5g4,e5e6,1,0,e5g4,1
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,1,ladder2-2,1,h2h1,b7b1,1,0,h2h1,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,2,UAyvA,1,h6g8,g4g8,1,0,h6g8,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,3,f7NfX,2,e2d2 d2a2,e6c6 e2a2,1,0,e2d2,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,4,V0Iw7,2,c6d4,b4b2 d8d7,0,0,,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,5,10Ksv,3,h4h7,d1d5,1,0,h4h7,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,6,0MbPR,3,h7g8,a1e1,1,0,h7g8,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,7,15Ato,4,b5b7,a1g1,1,0,b5b7,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,1,8,1EtuE,4,c5d7,e2b2,1,0,c5d7,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,1,ladder2-2,1,b7b1,b7b1,1,1,b7b1,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,2,UAyvA,1,h6g7,g4g8,1,0,h6g7,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,3,f7NfX,2,b6b2 b2b5? no—see final,e6c6 e2a2,0,0,,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,4,V0Iw7,2,e6e2? no—see final,b4b2 d8d7,0,0,,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,5,10Ksv,3,h4h7,d1d5,1,0,h4h7,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,6,0MbPR,3,h7h8,a1e1,1,0,h7h8,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,7,15Ato,4,f6g6,a1g1,1,0,f6g6,0
+mix-08,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,low,3,8,1EtuE,4,a2a4? no—see final,e2b2,0,0,,0
+mix-08,z-ai/glm-5.3-flash,glm-5.3-flash,low,8,1,ladder2-2,1,b7b1,b7b1,1,1,b7b1,1
+mix-08,z-ai/glm-5.3-flash,glm-5.3-flash,low,8,2,UAyvA,1,f5g4,g4g8,1,0,f5g4,1
+mix-08,z-ai/glm-5.3-flash,glm-5.3-flash,low,8,3,f7NfX,2,g3d6 d6d3,e6c6 e2a2,1,0,g3d6,0
+mix-08,z-ai/glm-5.3-flash,glm-5.3-flash,low,8,4,V0Iw7,2,d8h4 h4h1,b4b2 d8d7,1,0,d8h4,0
+mix-08,z-ai/glm-5.3-flash,glm-5.3-flash,low,8,5,10Ksv,3,h5f6,d1d5,1,0,h5f6,1
+mix-08,z-ai/glm-5.3-flash,glm-5.3-flash,low,8,6,0MbPR,3,f5g6,a1e1,1,0,f5g6,1
+mix-08,z-ai/glm-5.3-flash,glm-5.3-flash,low,8,7,15Ato,4,f6g6,a1g1,1,0,f6g6,1
+mix-08,z-ai/glm-5.3-flash,glm-5.3-flash,low,8,8,1EtuE,4,f5e4,e2b2,1,0,f5e4,1

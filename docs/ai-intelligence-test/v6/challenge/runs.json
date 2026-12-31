@@ -540,6 +540,20 @@
     "tool_calls": 0
   },
   {
+    "sheet": "mix-07",
+    "protocol": "independent-v1",
+    "prompt_sha256": "455cca3ff7e9f41a4ff1a9dc3b83e5bc218b0244137b8c42871bb3064d207ee6",
+    "cli": "dsh",
+    "version": "0.2.2-rc.1",
+    "route": "Ant Digital",
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "seconds": 1672.3,
+    "usage": {},
+    "reply": "[\"c3c8\",\"c7d8\",\"e4d5 g6e8\",\"g3b8 b8g3\",\"g7g6\",\"c5f2\",\"d3g3\",\"d2e1\"]",
+    "tool_calls": 0
+  },
+  {
     "sheet": "mix-01",
     "protocol": "independent-v1",
     "prompt_sha256": "d6004d12480562456a5de95fbd2eec4633e49125f5ec5976f1806df7e547da71",

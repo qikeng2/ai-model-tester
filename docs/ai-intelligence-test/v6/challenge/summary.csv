@@ -26,6 +26,7 @@ mix-06,gpt-6.2-astra,gpt-6.2-astra,high,1,1,1,4,8228
 mix-05,gpt-6.2-astra,gpt-6.2-astra,high,1,1,1,5,10870
 mix-07,gpt-6.2-astra,gpt-6.2-astra,high,1,1,1,4,9110
 mix-08,gpt-6.2-astra,gpt-6.2-astra,high,1,1,1,7,11550
+mix-07,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,high,1,1,0,5,
 mix-01,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,1,1,1,50
 mix-06,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,1,1,0,50
 mix-05,deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214,off,1,1,1,0,

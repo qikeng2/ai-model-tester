@@ -17,6 +17,9 @@ bank = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(bank)
 FLASH = bank.FLASH
 GLM = "z-ai/glm-5.3-flash"
+CLI_GLM = "glm-5.3-flash"
+GLM_EFFORTS = ("high", "medium", "low")
+BUDGETS = {"2K": 2048, "8K": 8192, "16K": 16384, "default": None}
 MODES = [
     ("gpt-6.3-astra", "high"),
     ("gpt-6.3-astra", "low"),
@@ -25,12 +28,14 @@ MODES = [
     (GLM, "8K"),
     (GLM, "2K"),
     (GLM, "default"),
+    *[(GLM, effort) for effort in GLM_EFFORTS],
 ]
 NAMES = {
     "gpt-6.3-astra": "GPT-6.3 Astra",
     "gpt-6.2-astra": "GPT-6.2 Astra",
     FLASH: "DeepSeek V4.1 Flash",
     GLM: "GLM 5.3 Flash",
+    CLI_GLM: "GLM 5.3 Flash",
 }
 
 
@@ -123,6 +128,51 @@ def make_sheets(selected):
     for j in range(2):
         add(f"level4-0{j + 1}", level4[j * 8 : j * 8 + 8])
     return result
+
+
+def format_result(reply, positions):
+    if reply is None:
+        return "no_final_reply"
+    rows, complete = score(reply, positions)
+    if complete:
+        return "complete"
+    if not rows:
+        try:
+            json.loads(reply)
+        except ValueError:
+            return "invalid_json"
+        return "array_shape"
+    if all(
+        r["slot"] in (3, 4)
+        and bank.UCI.fullmatch(re.sub(r"[+#]$", "", r["answer"].lower().strip()))
+        for r in rows
+        if not r["complete"]
+    ):
+        return "missing_second_move"
+    return "other_move_format"
+
+
+def verify_format_trial(runs, effort):
+    trial = read(ROOT / f"format-{effort}.json")
+    assert trial["model"] == GLM and trial["reasoning_effort"] == effort
+    assert trial["thinking_token_budget"] == 8192 and not trial["used_in_rankings"]
+    boards = all_boards()
+    sheets = read(ROOT / "prompts.json")[:8]
+    assert len(trial["paired"]) == len(sheets) == 8
+    original = {}
+    for r in runs:
+        if r["model"] == GLM and r["effort"] == effort:
+            original.setdefault(r["sheet"], r["reply"])
+    for s, pair in zip(sheets, trial["paired"]):
+        assert pair["sheet"] == s["sheet"]
+        assert pair["base_sha256"] == prompt_id(s["prompt"])
+        assert pair["variant_sha256"] == prompt_id(s["prompt"] + trial["suffix"])
+        assert all(pair["variant_sha256"] != r["prompt_sha256"] for r in runs)
+        positions = [boards[k] for k in s["ids"]]
+        assert pair["base_format"] == format_result(original.get(s["sheet"]), positions)
+        assert pair["variant_format"] == format_result(pair.get("reply"), positions)
+        if "reply" not in pair:
+            assert sum(e["sheet"] == s["sheet"] for e in trial["unscored"]) == 3
 
 
 def screening(calibration, screens, runs, legal=False):
@@ -229,21 +279,27 @@ def rebuild(
         assert s["prompt"] == prompt(sheets[s["sheet"]])
     hashes = {p["sheet"]: prompt_id(p["prompt"]) for p in prompts}
     selected, valid, counts = {}, set(), Counter()
+
+    def group(r):
+        model = GLM if r["model"] == CLI_GLM else r["model"]
+        return model, r["effort"]
+
     complete_sheets = {
-        ((r["model"], r["effort"]), r["sheet"])
-        for r in runs
-        if score(r["reply"], sheets[r["sheet"]])[1]
+        (group(r), r["sheet"]) for r in runs if score(r["reply"], sheets[r["sheet"]])[1]
     }
     ranked = [
         m for m in modes if all((m, s["sheet"]) in complete_sheets for s in mixed)
     ]
+    final_study = selected_ids is not None and not challenge
+    if final_study:
+        assert all(r["model"] != GLM or r["effort"] in GLM_EFFORTS for r in runs)
     if require_check:
         assert ranked[:3] == MODES[:3]
-        if selected_ids is not None and not challenge:
-            assert (FLASH, "off") in ranked and (GLM, "8K") in ranked
+        if final_study:
+            assert (FLASH, "off") in ranked
     attempts, summary = [], []
     for r in runs:
-        mode = r["model"], r["effort"]
+        mode = group(r)
         sheet = r["sheet"]
         assert mode in modes and sheet in sheets
         assert r["seconds"] > 0 and r["tool_calls"] == 0
@@ -251,13 +307,25 @@ def rebuild(
         assert r["prompt_sha256"] == hashes[sheet]
         assert r["protocol"] == "independent-v1"
         if dsh:
-            assert (r["cli"], r["version"], r["route"]) == (
-                "dsh",
-                "0.2.2-rc.1",
-                "Ant Digital",
-            )
+            assert (r["cli"], r["version"]) == ("dsh", "0.2.2-rc.1")
+            if r.get("supplement"):
+                assert final_study and "route" not in r
+                assert r["effort"] in ("high", "low")
+                assert not (r["effort"] == "high" and sheet in ("mix-01", "mix-07"))
+            else:
+                assert r["route"] == "Ant Digital"
+        elif r["model"] == CLI_GLM:
+            assert final_study and r["cli"] == "claude" and r["version"] == "2.1.346"
+            assert (sheet, r["effort"], r["attempt"]) == ("mix-08", "low", 2)
+            assert r["thinking"] == "adaptive"
+            assert r["max_output_tokens"] == 16384 and "route" not in r
         elif r["model"] == GLM:
-            budget = {"2K": 2048, "8K": 8192, "default": None}[r["effort"]]
+            if r["effort"] in GLM_EFFORTS:
+                assert r["reasoning_effort"] == r["effort"]
+                budget = 8192
+            else:
+                assert "reasoning_effort" not in r
+                budget = BUDGETS[r["effort"]]
             assert r.get("thinking_token_budget") == budget
             if budget:
                 assert r["usage"].get("reasoning_output_tokens", 0) <= budget
@@ -275,7 +343,7 @@ def rebuild(
         requested = r.get("requested_model", r["model"])
         assert requested == r["model"]
         key = mode, sheet
-        counts[requested, mode, sheet] += 1
+        counts[mode, sheet] += 1
         slots, complete = score(r["reply"], sheets[sheet])
         use = (
             complete
@@ -287,10 +355,10 @@ def rebuild(
             valid.add(key)
         meta = {
             "sheet": sheet,
-            "model": r["model"],
+            "model": mode[0],
             "requested_model": requested,
             "effort": r["effort"],
-            "attempt": counts[requested, mode, sheet],
+            "attempt": counts[mode, sheet],
         }
         summary.append(
             dict(
@@ -326,6 +394,24 @@ def rebuild(
         "models": [{"model": NAMES[m], "effort": e} for m, e in ranked],
         "puzzles": puzzles,
     }
+    if final_study:
+        # Show the individual sheet scores separately. They never enter the
+        # comparison, even if a draw happens to use only boards we measured.
+        site["incomplete"] = []
+        for m, e in modes:
+            if (m, e) in ranked or (m == GLM and e not in GLM_EFFORTS):
+                continue
+            scores = {}
+            for row in summary:
+                if (row["model"], row["effort"]) == (m, e) and row["valid_sheet"]:
+                    scores.setdefault(row["sheet"], row["score"])
+            site["incomplete"].append(
+                {
+                    "model": NAMES[m],
+                    "effort": e,
+                    "scores": [scores.get(s["sheet"]) for s in mixed],
+                }
+            )
     return site, attempts, summary
 
 
@@ -458,12 +544,53 @@ def main():
         if a == b
     }
     assert same == {"mix-05", "mix-06", "mix-07", "mix-08", "check-01", "level4-02"}
-    assert [r for r in read(ROOT / "runs.json") if r["sheet"] in same] == [
-        r for r in challenge_runs if r["sheet"] in same
-    ]
-    site, attempts, summary = rebuild(
-        read(ROOT / "prompts.json"), read(ROOT / "runs.json"), selected_ids=chosen
+    runs = read(ROOT / "runs.json")
+    trials = read(ROOT / "glm-cli.json")
+    prompts = {p["sheet"]: p for p in read(ROOT / "prompts.json")}
+    included = trials["included_in_runs"]
+    boards = all_boards()
+    for row in trials["runs"]:
+        assert row["model"] == CLI_GLM and row["effort"] in GLM_EFFORTS
+        assert row["cli"] == "claude" and row["tool_calls"] == 0
+        assert row["prompt_sha256"] == prompt_id(prompts[row["sheet"]]["prompt"])
+    patch = [r for r in trials["runs"] if all(r[k] == v for k, v in included.items())]
+    assert len(patch) == 1 and patch == [r for r in runs if r["model"] == CLI_GLM]
+    positions = [boards[k] for k in prompts["mix-08"]["ids"]]
+    assert score(patch[0]["reply"], positions)[1]
+    earlier = [r for r in runs if r["model"] == GLM]
+    assert not any(
+        score(r["reply"], positions)[1]
+        for r in earlier
+        if r["effort"] == "low" and r["sheet"] == "mix-08"
     )
+    for effort in ("high", "low"):
+        verify_format_trial(earlier, effort)
+    budgets = read(ROOT / "budget-trials.json")
+    for r in budgets["runs"]:
+        assert r["model"] == GLM and r["effort"] in BUDGETS
+    rebuild(
+        read(ROOT / "prompts.json"),
+        budgets["runs"],
+        modes=[(GLM, effort) for effort in BUDGETS],
+        selected_ids=chosen,
+        require_check=False,
+        challenge=True,
+    )
+    unchanged = [
+        r for r in runs if r["model"] not in (GLM, CLI_GLM) and not r.get("supplement")
+    ] + budgets["runs"]
+    assert [
+        r for r in unchanged if r["sheet"] in same and r["effort"] not in ("2K", "16K")
+    ] == [r for r in challenge_runs if r["sheet"] in same]
+    site, attempts, summary = rebuild(
+        read(ROOT / "prompts.json"), runs, selected_ids=chosen
+    )
+    evidence = runs + read(ROOT / "unscored-requests.json")
+    for row in site["incomplete"]:
+        assert any(
+            NAMES[r["model"]] == row["model"] and r["effort"] == row["effort"]
+            for r in evidence
+        )
     for name, rows in (
         ("attempts.csv", attempts),
         ("summary.csv", summary),
@@ -481,7 +608,7 @@ def main():
             a for a in attempts if a["selected"] and (a["model"], a["effort"]) == mode
         ]
         if not picked:
-            assert mode[0] in (GLM, FLASH)
+            assert mode[0] in (GLM, CLI_GLM, FLASH)
             if any((s["model"], s["effort"]) == mode for s in summary):
                 print(*mode, "incomplete, unranked")
             continue

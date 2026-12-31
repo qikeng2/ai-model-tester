@@ -50,6 +50,12 @@
   {
     "model": "deepseek-v4.1-flash-1214",
     "effort": "high",
+    "sheet": "mix-01",
+    "status": "TRANSPORT"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
     "sheet": "mix-05",
     "status": "QUOTA"
   },
@@ -63,6 +69,12 @@
     "model": "deepseek-v4.1-flash-1214",
     "effort": "high",
     "sheet": "mix-06",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "sheet": "mix-08",
     "status": "QUOTA"
   },
   {
@@ -98,8 +110,20 @@
   {
     "model": "deepseek-v4.1-flash-1214",
     "effort": "low",
+    "sheet": "mix-05",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
     "sheet": "mix-06",
     "status": "MALFORMED_RESPONSE"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-07",
+    "status": "QUOTA"
   },
   {
     "model": "deepseek-v4.1-flash-1214",

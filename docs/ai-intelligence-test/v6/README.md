@@ -24,7 +24,7 @@ We screened 80 Level 4 positions using GPT-6.3 Astra High. For the 16 original m
 
 We sorted the [screening table](screening.csv) by solve fraction, then by more observations, higher Lichess rating and puzzle ID. We initially took the lowest 16, pairing the first with the last and continuing inward. On that [challenge set](challenge/prompts.json), GPT-6.3 Astra High scored 1/16 in mixed sessions and 2/16 on the Level 4 sheets. The [recorded replies](challenge/runs.json) and [answer table](challenge/attempts.csv) show how close this was to zero.
 
-For the final set we kept the first 12 in that ranking and added the four candidates with three solves in four screening observations. This gives strong models a chance to distinguish themselves. We did not use Low or Off results for selection. We reran the four changed mixed sheets and the one changed Level 4 sheet. Four mixed sheets and two checks were identical, so we retained those exact runs. The two comparisons overlap. The [challenge summary](challenge/summary.csv) includes every completed reply for that selection. No screening answer supplies a leaderboard cell. The [screening prompts](screen-prompts.json) and [screening replies](screen-runs.json) remain separate.
+For the final set we kept the first 12 in that ranking and added the four candidates with three solves in four screening observations. This gives strong models a chance to distinguish themselves. We did not use Low or Off results for selection. We reran the four changed mixed sheets and the one changed Level 4 sheet. Four mixed sheets and two checks were identical, so we retained all available Codex and DeepSeek replies on those prompts. We tested each named GLM effort on all eight final mixed sheets. The two comparisons overlap. The [challenge summary](challenge/summary.csv) includes every completed reply for that selection. No screening answer supplies a leaderboard cell. The [screening prompts](screen-prompts.json) and [screening replies](screen-runs.json) remain separate.
 
 Selection used the same model we later measured. The study measures performance on a deliberately difficult set. The sample is too small to estimate every model's overall chess ability or guarantee a difficulty ceiling for future runs.
 
@@ -37,8 +37,12 @@ The L1 sheets column counts the eight mixed sheets on which a model solved at le
 | GPT-6.3 Astra | high | 16/16 | 8/8 | 8/9 | 11/16 | 5/16 | 40/57 | 5.778 | 2.971% |
 | GPT-6.3 Astra | low | 16/16 | 8/8 | 6/9 | 11/16 | 1/16 | 34/57 | 4.833 | 0.000% |
 | GPT-6.2 Astra | high | 16/16 | 8/8 | 7/9 | 10/16 | 2/16 | 35/57 | 5.056 | 0.182% |
+| DeepSeek V4.1 Flash | high | 16/16 | 8/8 | 6/9 | 4/16 | 1/16 | 27/57 | 3.958 | 0.000% |
+| DeepSeek V4.1 Flash | low | 16/16 | 8/8 | 3/9 | 4/16 | 1/16 | 24/57 | 3.292 | 0.000% |
 | DeepSeek V4.1 Flash | off | 2/16 | 2/8 | 0/9 | 1/16 | 0/16 | 3/57 | 0.375 | 0.000% |
-| GLM 5.3 Flash | 8K | 15/16 | 8/8 | 1/9 | 2/16 | 0/16 | 18/57 | 2.347 | 0.000% |
+| GLM 5.3 Flash | high | 14/16 | 8/8 | 1/9 | 0/16 | 0/16 | 15/57 | 1.972 | 0.000% |
+| GLM 5.3 Flash | medium | 14/16 | 8/8 | 1/9 | 0/16 | 0/16 | 15/57 | 1.972 | 0.000% |
+| GLM 5.3 Flash | low | 8/16 | 5/8 | 0/9 | 0/16 | 0/16 | 8/57 | 1.000 | 0.000% |
 
 Each mixed sheet contains two puzzles per level. The eight sheets cover 57 distinct positions in 64 slots per setting. We keep the first complete reply in the requested format for each sheet, including its wrong answers. When a position appears more than once we take the lowest sheet number. The [attempt table](attempts.csv) marks those rows with `selected=1`. A wrong first move ends the comparison on that puzzle. The raw reply preserves any second move. As on the website, case and trailing check or mate markers do not affect scoring. Each point requires an exact match with the recorded UCI solution. Level 2 requires both moves. Alternative lines receive no engine evaluation.
 
@@ -48,16 +52,52 @@ The last two columns replay the selected moves over 33,177,600 possible initial 
 
 The table counts replies from the eight mixed prompts. We requested eight strings in a JSON array with two moves in slots 3 and 4 and one move elsewhere. We repeated incomplete or malformed replies with the same prompt and no answer feedback. We kept the first complete answer even if it scored zero. The totals exclude the three independent High checks and requests that never produced a final reply.
 
-| Requested model | Effort | Replies | Complete on first reply | Complete after retries | Sheets in rankings |
+| Model group | Effort | Replies | Complete on first reply | Complete after retries | Sheets in rankings |
 | --- | --- | ---: | ---: | ---: | ---: |
 | gpt-6.3-astra | high | 8 | 8/8 | 8/8 | 8/8 |
 | gpt-6.3-astra | low | 8 | 8/8 | 8/8 | 8/8 |
 | gpt-6.2-astra | high | 8 | 8/8 | 8/8 | 8/8 |
-| deepseek-v4.1-flash-1214 | high | 1 | 1/8 | 1/8 | 0/8 |
+| deepseek-v4.1-flash-1214 | high | 8 | 8/8 | 8/8 | 8/8 |
 | deepseek-v4.1-flash-1214 | off | 11 | 5/8 | 8/8 | 8/8 |
-| z-ai/glm-5.3-flash | 8K | 16 | 4/8 | 8/8 | 8/8 |
+| deepseek-v4.1-flash-1214 | low | 8 | 8/8 | 8/8 | 8/8 |
+| z-ai/glm-5.3-flash | high | 16 | 3/8 | 8/8 | 8/8 |
+| z-ai/glm-5.3-flash | medium | 25 | 4/8 | 8/8 | 8/8 |
+| z-ai/glm-5.3-flash | low | 43 | 1/8 | 8/8 | 8/8 |
 
 A setting needs eight complete sheets to enter the comparison. An incomplete reply earns no sheet score. Scores therefore measure chess accuracy conditional on following the requested format. See the sheet scores for format failures and the original replies for missing moves.
+
+## Output format check
+
+We tested a prompt variant on GLM 5.3 Flash [Low](format-low.json) and [High](format-high.json). We appended a JSON template and a move-count reminder after the last board of each mixed prompt. We kept the eight boards, rules, effort and reasoning budget the same within each pair. We used the original chat API for this comparison. The variant supplies no ranking data.
+
+We compared the first final reply for each version on sheets where both produced a reply. We retried requests without a final reply up to twice for the variant. We kept every malformed final reply. A wrong chess move in the required format counts as complete here.
+
+| Effort | Prompt | Complete | Missing second move only | Invalid JSON | Wrong array shape | Other move format |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| low | Original | 1/8 | 2 | 2 | 1 | 2 |
+| low | Template | 4/8 | 2 | 1 | 0 | 1 |
+| high | Original | 3/8 | 0 | 4 | 0 | 1 |
+| high | Template | 6/8 | 2 | 0 | 0 | 0 |
+
+The second move column counts sheets whose only issue was a missing follow-up on puzzle 3, puzzle 4 or both. The array shape column counts valid JSON that did not contain exactly eight strings. The remaining format errors include invalid UCI moves and extra text inside move strings.
+
+We ran the Low comparison first, then checked the same template on High. The variant ran later than the originals. One pair per set and setting cannot isolate wording from normal variation. See the first matching reply for each set and effort in [runs.json](runs.json) and append the exact suffix in the trial file to the matching [prompt](prompts.json) to reconstruct the comparison.
+
+## GLM thinking settings
+
+The three GLM groups use the first complete response per sheet. We obtained all 16 High and Medium sets and seven Low sets from the chat API. After 12 requests without a complete reply on Low set 8, we used Claude Code CLI 2.1.346 to request glm-5.3-flash at Low on that same prompt. The CLI sent no tools and used adaptive thinking with up to 16,384 output tokens. Its first attempt could not be verified. The second produced a complete single-turn answer. It is the only CLI reply in the GLM rankings.
+
+The [CLI trials](glm-cli.json) include that same reply, other final replies and requests without a verified answer. We stopped those trials before covering all eight sets at each effort. Their results do not replace complete chat replies. The model group in the CSVs combines the two GLM IDs. The requested_model column and the raw runs give the ID used for each request. The change in client and reasoning settings limits comparisons.
+
+On the chat API we requested `reasoning_effort` values `low`, `medium` and `high` on the same eight prompts. We set `thinking_token_budget` to 8192 per prompt on that API. The labels record the requested settings. They do not measure the reasoning a model performed. The usage values below include format failures and cover only that API.
+
+| Requested effort | Replies reporting reasoning tokens | Minimum | Maximum | At the cap |
+| --- | ---: | ---: | ---: | ---: |
+| high | 16 | 8192 | 8192 | 16 |
+| medium | 25 | 8190 | 8192 | 24 |
+| low | 42 | 0 | 8192 | 37 |
+
+The [separate budget trials](budget-trials.json) omitted the named effort. The earlier [8K results](https://github.com/qikeng2/ai-model-tester/tree/8c1fddc8da7428ed6eaafa1606961f28f5bb12c5/docs/ai-intelligence-test/v6) remain available. We stopped the 2K and 16K trials when we switched to comparing named settings. These trials supply no scores for the new GLM rows.
 
 ## Independent checks
 
@@ -75,11 +115,11 @@ The format check for these fixed runs requires the JSON requested by the prompt.
 
 ## How to reproduce
 
-- Run each [prompt](prompts.json) in a fresh session and an empty working directory. All retained final replies came from runs with no recorded tool calls. We kept 55 final replies, including 11 that failed the format check.
+- Run each [prompt](prompts.json) in a fresh session and an empty working directory. All retained final replies came from runs with no recorded tool calls. We kept 138 final replies, including 63 that failed the format check.
 - We ran the final prompts in fresh sessions. Each run record contains the SHA-256 digest of the exact UTF-8 user prompt with LF line breaks and no trailing newline. The website generates those same prompts for the same ordered puzzle IDs. Random draws can combine positions from several sheets. The providers and system instructions differ across clients.
 - We used Codex CLI 0.180.0 with the [same isolation options](../README.md#reproduction-details) for the GPT settings. Each invocation received one prompt over standard input, with web search, memory reads, subagents and project documentation disabled.
-- DeepSeek Harness 0.2.2-rc.1 used [Ant Digital's overlay](../follow-up/dsh-ant.yml) and model ID deepseek-v4.1-flash-1214. We requested High, Low and Off. Only Off completed all eight sheets. The provider returned HTTP 402 on the thinking runs. Incomplete configurations have no rank. We excluded the official endpoint and every earlier trial from this leaderboard.
-- GLM 5.3 Flash used NEAR AI Cloud's /v1/chat/completions endpoint with the explicit ID z-ai/glm-5.3-flash. We sent one user message and supplied no tools. 8K sets thinking_token_budget to 8192. In the calibration files, 2K means 2048 and default means the field was omitted. We kept the Responses API trials separate from the ranked chat completions.
+- We requested deepseek-v4.1-flash-1214 at High, Low and Off in DeepSeek Harness 0.2.2-rc.1. After quota errors, we kept the completed sets and retried the missing ones with a second connection. Those measurements carry the flag `supplement`. Both connections requested the same model ID and used the same prompts. The service change limits comparisons across settings.
+- We requested z-ai/glm-5.3-flash through the chat completions API. We sent one user message and supplied no tools. Each named run records both parameters. In budget trials, 2K, 8K and 16K mean 2048, 8192 and 16384 respectively. Default means the field was omitted. We kept the Responses API trials separate from the ranked chat completions.
 - Sessions overlapped. Durations cannot support a latency comparison. An empty usage object means the session returned a final answer without token counts.
 - From this folder run `python -B verify.py` with Python 3.10 or newer. The script checks the source records and reconstructs the prompts, scores, leaderboard and mixed draw distribution. Add `--legal` with chess 1.11.2 installed to replay all 128 Lichess solution lines. To compare a website build, add `--check-site PATH_TO_INTELLIGENCE_CHALLENGE_JSON`.
 
