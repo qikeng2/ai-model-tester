@@ -16,6 +16,7 @@ spec = importlib.util.spec_from_file_location("bank", BANK / "verify.py")
 bank = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(bank)
 FLASH = bank.FLASH
+GROK = "grok-web"
 GLM = "z-ai/glm-5.3-flash"
 CLI_GLM = "glm-5.3-flash"
 GLM_EFFORTS = ("high", "medium", "low")
@@ -29,6 +30,7 @@ MODES = [
     (GLM, "2K"),
     (GLM, "default"),
     *[(GLM, effort) for effort in GLM_EFFORTS],
+    (GROK, "expert"),
 ]
 NAMES = {
     "gpt-6.3-astra": "GPT-6.3 Astra",
@@ -36,6 +38,7 @@ NAMES = {
     FLASH: "DeepSeek V4.1 Flash",
     GLM: "GLM 5.3 Flash",
     CLI_GLM: "GLM 5.3 Flash",
+    GROK: "Grok",
 }
 
 
@@ -397,10 +400,19 @@ def rebuild(
         mode = group(r)
         sheet = r["sheet"]
         assert mode in modes and sheet in sheets
-        assert r["seconds"] > 0 and r["tool_calls"] == 0
         dsh = r["model"] == FLASH
-        assert r["prompt_sha256"] == hashes[sheet]
-        assert r["protocol"] == "independent-v1"
+        web = r["model"] == GROK
+        if web:
+            assert final_study and sheet.startswith("mix-")
+            assert r["client"] == "Grok web" and r["private_chat"] is True
+            assert r["visible_tool_activity"] is False
+            assert r["protocol"] == "independent-v2"
+            assert r["prompt_sha256"] == prompt_id(site_prompt(sheets[sheet]))
+            assert r["effort"] == "expert" and r["usage"] == {}
+        else:
+            assert r["seconds"] > 0 and r["tool_calls"] == 0
+            assert r["prompt_sha256"] == hashes[sheet]
+            assert r["protocol"] == "independent-v1"
         if dsh:
             assert (r["cli"], r["version"]) == ("dsh", "0.2.2-rc.1")
             if r.get("supplement"):
@@ -426,14 +438,14 @@ def rebuild(
                 assert r["usage"].get("reasoning_output_tokens", 0) <= budget
             assert r["cli"] == "HTTPS" and r["route"] == "NEAR AI Cloud"
             assert r["requested_model"] == GLM and r["version"] == "v1/chat/completions"
-        else:
+        elif not web:
             assert (r["cli"], r["version"], r["route"]) == (
                 "codex",
                 "0.180.0",
                 "Codex CLI",
             )
         tokens = r["usage"].get("outputTokens" if dsh else "output_tokens", "")
-        assert (r["usage"] == {} and (dsh or r["model"] == GLM)) or tokens > 0
+        assert (r["usage"] == {} and (web or dsh or r["model"] == GLM)) or tokens > 0
         assert sheet.startswith("mix-") or mode == MODES[0]
         requested = r.get("requested_model", r["model"])
         assert requested == r["model"]
@@ -674,7 +686,9 @@ def main():
         challenge=True,
     )
     unchanged = [
-        r for r in runs if r["model"] not in (GLM, CLI_GLM) and not r.get("supplement")
+        r
+        for r in runs
+        if r["model"] not in (GLM, CLI_GLM, GROK) and not r.get("supplement")
     ] + budgets["runs"]
     assert [
         r for r in unchanged if r["sheet"] in same and r["effort"] not in ("2K", "16K")
@@ -683,9 +697,21 @@ def main():
         read(ROOT / "prompts.json"), runs, selected_ids=chosen
     )
     evidence = runs + read(ROOT / "unscored-requests.json")
+    web = [r for r in runs if r["model"] == GROK]
+    assert [r["sheet"] for r in web] == list(prompts)[:8]
+    assert {"model": NAMES[GROK], "effort": "expert"} in site["models"]
+    build = [r for r in evidence if r.get("mode") == "Build Beta"]
+    assert len(build) == 1 and build[0]["status"] == "NO_FINAL_REPLY"
+    assert "reply" not in build[0] and "score" not in build[0]
+    assert build[0]["prompt_sha256"] == web[0]["prompt_sha256"]
+    retry = [r for r in evidence if r.get("mode") == "Expert"]
+    assert len(retry) == 1 and retry[0]["sheet"] == "mix-08"
+    assert retry[0]["status"] == "NO_FINAL_REPLY" and "score" not in retry[0]
+    assert retry[0]["prompt_sha256"] == web[-1]["prompt_sha256"]
     for row in site["incomplete"]:
         assert any(
-            NAMES[r["model"]] == row["model"] and r["effort"] == row["effort"]
+            NAMES.get(r.get("model")) == row["model"]
+            and r.get("effort") == row["effort"]
             for r in evidence
         )
     for name, rows in (

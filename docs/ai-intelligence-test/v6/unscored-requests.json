@@ -283,5 +283,24 @@
     "effort": "low",
     "status": "STREAM_CLOSED",
     "supplement": true
+  },
+  {
+    "sheet": "mix-01",
+    "protocol": "independent-v2",
+    "prompt_sha256": "3a8d9bfb7b48e20125f4a530a30a7c903fb8e29a4a40d8b0cc076a97877a5f5c",
+    "client": "Grok web",
+    "mode": "Build Beta",
+    "status": "NO_FINAL_REPLY",
+    "message": "Something went wrong"
+  },
+  {
+    "sheet": "mix-08",
+    "protocol": "independent-v2",
+    "prompt_sha256": "4a940faead6b0c23445ea79ad6bea41ce68e0811c0d531e815b8ae7f285de349",
+    "client": "Grok web",
+    "mode": "Expert",
+    "private_chat": true,
+    "status": "NO_FINAL_REPLY",
+    "message": "Something went wrong"
   }
 ]
