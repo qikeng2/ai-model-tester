@@ -82,6 +82,10 @@ def prompt(positions, version="current"):
     lines = bank.prompt(positions).splitlines()
     if version == "original":
         return "\n".join(lines)
+    # The candidate sheets always had a best-move puzzle. The live Level 1
+    # and Level 2 draws omit that rule when it does not apply.
+    if version == "current" and all(p["level"] < 3 for p in positions):
+        lines = [line for line in lines if not line.startswith("For best move,")]
     instructions = [
         "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.",
         "Treat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.",
