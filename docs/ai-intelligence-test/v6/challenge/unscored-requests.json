@@ -1,0 +1,57 @@
+[
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "sheet": "mix-01",
+    "status": "MAX_TOKENS"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "sheet": "mix-05",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "sheet": "mix-05",
+    "status": "MALFORMED_RESPONSE"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-02",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-03",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-02",
+    "status": "STREAM_CLOSED"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-03",
+    "status": "MALFORMED_RESPONSE"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-06",
+    "status": "QUOTA"
+  },
+  {
+    "effort": "8K",
+    "sheet": "mix-02",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 1,
+    "status": "stream_error"
+  }
+]

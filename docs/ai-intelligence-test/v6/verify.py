@@ -1,0 +1,504 @@
+"""Rebuild and check the 57-position leaderboard from recorded final replies."""
+
+import argparse
+import csv
+import hashlib
+import importlib.util
+import json
+import re
+from collections import Counter
+from itertools import combinations
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+BANK = ROOT.parent / "challenge-bank"
+spec = importlib.util.spec_from_file_location("bank", BANK / "verify.py")
+bank = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(bank)
+FLASH = bank.FLASH
+GLM = "z-ai/glm-5.3-flash"
+MODES = [
+    ("gpt-6.3-astra", "high"),
+    ("gpt-6.3-astra", "low"),
+    ("gpt-6.2-astra", "high"),
+    *[(FLASH, effort) for effort in ("high", "low", "off")],
+    (GLM, "8K"),
+    (GLM, "2K"),
+    (GLM, "default"),
+]
+NAMES = {
+    "gpt-6.3-astra": "GPT-6.3 Astra",
+    "gpt-6.2-astra": "GPT-6.2 Astra",
+    FLASH: "DeepSeek V4.1 Flash",
+    GLM: "GLM 5.3 Flash",
+}
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def score(reply, positions):
+    try:
+        raw = json.loads(reply)
+    except ValueError:
+        return [], False
+    if (
+        not isinstance(raw, list)
+        or len(raw) != 8
+        or not all(isinstance(a, str) for a in raw)
+    ):
+        return [], False
+    rows = []
+    for i, (p, answer) in enumerate(zip(positions, raw), 1):
+        expected = p["line"][::2]
+        moves = [re.sub(r"[+#]$", "", m) for m in answer.strip().lower().split()]
+        valid = len(moves) == len(expected) and all(
+            bank.UCI.fullmatch(m) for m in moves
+        )
+        # The comparison stops after the first incorrect move.
+        scored = moves if moves and moves[0] == expected[0] else moves[:1]
+        rows.append(
+            {
+                "slot": i,
+                "puzzle_id": p["id"],
+                "level": p["level"],
+                "answer": answer,
+                "target": " ".join(expected),
+                "complete": int(valid),
+                "correct": int(moves == expected),
+                "scored_moves": " ".join(scored) if valid else "",
+            }
+        )
+    return rows, all(r["complete"] for r in rows)
+
+
+def prompt(positions, version="current"):
+    lines = bank.prompt(positions).splitlines()
+    if version == "original":
+        return "\n".join(lines)
+    instructions = [
+        "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.",
+        "Treat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.",
+        "Do not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.",
+    ]
+    if version == "intermediate":
+        instructions.pop(1)
+        instructions[0] = (
+            "Solve all 8 chess puzzles in one reply using only your own reasoning and the positions below."
+        )
+    counts = ", ".join("2" if p["level"] == 2 else "1" for p in positions)
+    move_counts = (
+        f"In puzzle order, the eight strings must contain {counts} moves respectively. "
+        "Do not include explanations, labels or Markdown."
+    )
+    return "\n".join(instructions + lines[1:-8] + [move_counts] + lines[-8:])
+
+
+def prompt_id(text):
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def all_boards():
+    return {**bank.read("boards.json"), **read(ROOT / "extra-boards.json")}
+
+
+def make_sheets(selected):
+    boards = all_boards()
+    source = [s for s in bank.read("prompts.json") if s["sheet"].startswith("mix-")]
+    result = []
+
+    def add(name, ids):
+        result.append(
+            {"sheet": name, "ids": ids, "prompt": prompt([boards[p] for p in ids])}
+        )
+
+    for i, s in enumerate(source):
+        add(s["sheet"], s["ids"][:6] + [selected[i], selected[-1 - i]])
+    add(
+        "check-01",
+        [result[i]["ids"][j] for j, i in enumerate((0, 2, 4, 6, 1, 3, 5, 7))],
+    )
+    level4 = [pid for s in result[:8] for pid in s["ids"][6:]]
+    for j in range(2):
+        add(f"level4-0{j + 1}", level4[j * 8 : j * 8 + 8])
+    return result
+
+
+def screening(calibration, screens, runs, legal=False):
+    boards = all_boards()
+    extra = read(ROOT / "extra-boards.json")
+    assert len(extra) == 32 and len(boards) == 153
+    assert len({b["fen"].split()[0] for b in boards.values()}) == 153
+    for pid, b in extra.items():
+        src = b["source"]
+        assert b["level"] == 4 and src["PuzzleId"] == b["id"] == pid
+        moves = src["Moves"].split()
+        assert (
+            int(src["Rating"]) >= 2620 and len(moves) >= 6 and b["line"] == [moves[1]]
+        )
+        assert int(src["Popularity"]) >= 90 and int(src["NbPlays"]) >= 80
+        assert int(src["RatingDeviation"]) < 95 and "mate" not in src["Themes"].split()
+        if legal:
+            import chess
+
+            board = chess.Board(src["FEN"])
+            assert board.is_valid()
+            board.push_uci(moves[0])
+            assert board.fen() == b["fen"] and not board.is_check()
+            assert len(board.piece_map()) >= 12 and board.legal_moves.count() >= 26
+            move = chess.Move.from_uci(moves[1])
+            assert not board.is_capture(move) and not board.gives_check(move)
+            for m in moves[1:]:
+                board.push_uci(m)
+
+    votes = {p: [] for p, b in boards.items() if b["level"] == 4}
+    assert len(votes) == 80
+    old, _, _ = bank.rebuild(legal)
+    for a in old:
+        if a["puzzle_id"] in votes and (a["model"], a["effort"]) == MODES[0]:
+            votes[a["puzzle_id"]].append(int(a["exact_match"]))
+    for a in calibration:
+        if (a["model"], a["effort"]) != MODES[0] or a["level"] != 4:
+            continue
+        if a["selected"] or a["sheet"].startswith("level4-"):
+            votes[a["puzzle_id"]].append(a["correct"])
+    assert len(screens) == len({s["sheet"] for s in screens}) == 12
+    seen = set()
+    for s in screens:
+        group = [boards[pid] for pid in s["ids"]]
+        assert len(group) == len(set(s["ids"])) == 8 and s["prompt"] == prompt(group)
+        for r in runs:
+            if s["sheet"] != r["sheet"]:
+                continue
+            assert r["prompt_sha256"] == prompt_id(s["prompt"]) and r["tool_calls"] == 0
+            assert r["model"] == bank.GPT and r["cli"] == "codex"
+            slots, complete = score(r["reply"], group)
+            if r["effort"] != "high" or not complete or s["sheet"] in seen:
+                continue
+            seen.add(s["sheet"])
+            for a in slots:
+                votes[a["puzzle_id"]].append(a["correct"])
+    assert len(seen) == 12 and Counter(map(len, votes.values())) == {2: 64, 4: 16}
+
+    # Keep all screening observations. Never use test-set scores for selection.
+    def priority(pid):
+        v = votes[pid]
+        return sum(v) / len(v), -len(v), -int(boards[pid]["source"]["Rating"]), pid
+
+    order = sorted(votes, key=priority)
+    return [
+        {
+            "puzzle_id": p,
+            "rating": boards[p]["source"]["Rating"],
+            "solved": sum(votes[p]),
+            "attempts": len(votes[p]),
+            "challenge": int(i < 16),
+            "selected": int(i < 12 or (len(votes[p]) == 4 and sum(votes[p]) == 3)),
+        }
+        for i, p in enumerate(order)
+    ]
+
+
+def rebuild(
+    prompts, runs, modes=MODES, require_check=True, selected_ids=None, challenge=False
+):
+    boards = all_boards()
+    mixed = [s for s in bank.read("prompts.json") if s["sheet"].startswith("mix-")]
+    if selected_ids is not None:
+        assert prompts == make_sheets(selected_ids)
+        mixed = prompts[:8]
+    assert len(prompts) == 11
+    assert [(s["sheet"], s["ids"]) for s in prompts[:8]] == [
+        (s["sheet"], s["ids"]) for s in mixed
+    ]
+    ids = list(dict.fromkeys(pid for s in mixed for pid in s["ids"]))
+    assert Counter(boards[i]["level"] for i in ids) == {1: 16, 2: 9, 3: 16, 4: 16}
+    assert prompts[8]["sheet"] == "check-01"
+    assert prompts[8]["ids"] == [
+        mixed[i]["ids"][j] for j, i in enumerate((0, 2, 4, 6, 1, 3, 5, 7))
+    ]
+    level4 = [i for i in ids if boards[i]["level"] == 4]
+    for j, extra in enumerate(prompts[9:]):
+        assert (
+            extra["sheet"] == f"level4-0{j + 1}"
+            and extra["ids"] == level4[j * 8 : j * 8 + 8]
+        )
+    sheets = {p["sheet"]: [boards[i] for i in p["ids"]] for p in prompts}
+    for s in prompts:
+        assert s["prompt"] == prompt(sheets[s["sheet"]])
+    hashes = {p["sheet"]: prompt_id(p["prompt"]) for p in prompts}
+    selected, valid, counts = {}, set(), Counter()
+    complete_sheets = {
+        ((r["model"], r["effort"]), r["sheet"])
+        for r in runs
+        if score(r["reply"], sheets[r["sheet"]])[1]
+    }
+    ranked = [
+        m for m in modes if all((m, s["sheet"]) in complete_sheets for s in mixed)
+    ]
+    if require_check:
+        assert ranked[:3] == MODES[:3]
+        if selected_ids is not None and not challenge:
+            assert (FLASH, "off") in ranked and (GLM, "8K") in ranked
+    attempts, summary = [], []
+    for r in runs:
+        mode = r["model"], r["effort"]
+        sheet = r["sheet"]
+        assert mode in modes and sheet in sheets
+        assert r["seconds"] > 0 and r["tool_calls"] == 0
+        dsh = r["model"] == FLASH
+        assert r["prompt_sha256"] == hashes[sheet]
+        assert r["protocol"] == "independent-v1"
+        if dsh:
+            assert (r["cli"], r["version"], r["route"]) == (
+                "dsh",
+                "0.2.2-rc.1",
+                "Ant Digital",
+            )
+        elif r["model"] == GLM:
+            budget = {"2K": 2048, "8K": 8192, "default": None}[r["effort"]]
+            assert r.get("thinking_token_budget") == budget
+            if budget:
+                assert r["usage"].get("reasoning_output_tokens", 0) <= budget
+            assert r["cli"] == "HTTPS" and r["route"] == "NEAR AI Cloud"
+            assert r["requested_model"] == GLM and r["version"] == "v1/chat/completions"
+        else:
+            assert (r["cli"], r["version"], r["route"]) == (
+                "codex",
+                "0.180.0",
+                "Codex CLI",
+            )
+        tokens = r["usage"].get("outputTokens" if dsh else "output_tokens", "")
+        assert (r["usage"] == {} and (dsh or r["model"] == GLM)) or tokens > 0
+        assert sheet.startswith("mix-") or mode == MODES[0]
+        requested = r.get("requested_model", r["model"])
+        assert requested == r["model"]
+        key = mode, sheet
+        counts[requested, mode, sheet] += 1
+        slots, complete = score(r["reply"], sheets[sheet])
+        use = (
+            complete
+            and mode in ranked
+            and key not in valid
+            and sheet.startswith("mix-")
+        )
+        if complete and mode in ranked:
+            valid.add(key)
+        meta = {
+            "sheet": sheet,
+            "model": r["model"],
+            "requested_model": requested,
+            "effort": r["effort"],
+            "attempt": counts[requested, mode, sheet],
+        }
+        summary.append(
+            dict(
+                **meta,
+                valid_sheet=int(complete),
+                used_sheet=int(use),
+                score=sum(x["correct"] for x in slots) if complete else "",
+                output_tokens=tokens,
+            )
+        )
+        for a in slots:
+            row = dict(**meta, **a, selected=0)
+            attempts.append(row)
+            if use:
+                pick = mode, a["puzzle_id"]
+                if pick not in selected or sheet < selected[pick]["sheet"]:
+                    selected[pick] = row
+    required = {(mode, s["sheet"]) for mode in ranked for s in mixed}
+    if require_check:
+        required.update((MODES[0], p["sheet"]) for p in prompts[8:])
+    else:
+        valid = {k for k in valid if k[1].startswith("mix-")}
+    assert valid == required, (required - valid, valid - required)
+    assert len(selected) == 57 * len(ranked)
+    for row in selected.values():
+        row["selected"] = 1
+    puzzles = []
+    for pid in ids:
+        p = {k: boards[pid][k] for k in ("id", "level", "theme", "fen", "line")}
+        p["moves"] = [selected[mode, pid]["scored_moves"] for mode in ranked]
+        puzzles.append(p)
+    site = {
+        "models": [{"model": NAMES[m], "effort": e} for m, e in ranked],
+        "puzzles": puzzles,
+    }
+    return site, attempts, summary
+
+
+def replay(site):
+    """Count unique sets under the initial mixed draw, with no prior draw history."""
+    rows = []
+    groups = [
+        ([p for p in site["puzzles"] if p["theme"] == name], 1)
+        for name in ("Ladder mate", "Mate in 1")
+    ] + [
+        ([p for p in site["puzzles"] if p["level"] == level], 2) for level in (2, 3, 4)
+    ]
+    assert [len(pool) for pool, _ in groups] == [8, 8, 9, 16, 16]
+    for index, setting in enumerate(site["models"]):
+        scores = Counter({0: 1})
+        for pool, n in groups:
+            partial = Counter(
+                sum(p["moves"][index] == " ".join(p["line"][::2]) for p in combo)
+                for combo in combinations(pool, n)
+            )
+            result = Counter()
+            for subtotal, count in scores.items():
+                for points, ways in partial.items():
+                    result[subtotal + points] += count * ways
+            scores = result
+        total = sum(scores.values())
+        assert total == 33177600
+        for score in range(9):
+            rows.append(
+                dict(
+                    **setting,
+                    score=score,
+                    sets=scores[score],
+                    total=total,
+                    proportion=f"{scores[score] / total:.8f}",
+                )
+            )
+    return rows
+
+
+def check_excluded():
+    archive = read(ROOT / "excluded-ant.json")
+    assert archive["model"] == bank.FLASH and archive["route"] == "Ant Digital"
+    assert archive["in_leaderboard"] is False
+    original = [
+        r
+        for r in bank.read("runs.json")
+        if r["model"] == bank.FLASH and r["sheet"].startswith("mix-")
+    ]
+    assert archive["replies"][:8] == original
+    assert len(archive["replies"]) == 18 and len(archive["stopped"]) == 9
+    keys = Counter()
+    for r in archive["replies"]:
+        assert (r["model"], r["route"], r["cli"]) == (
+            bank.FLASH,
+            archive["route"],
+            "dsh",
+        )
+        assert r["tool_calls"] == 0 and isinstance(r["reply"], str)
+        keys[r["sheet"], r["effort"]] += 1
+    for r in archive["stopped"]:
+        assert r["status"] == "cancelled" and "reply" not in r
+        keys[r["sheet"], r["effort"]] += 1
+    expected = Counter(
+        (f"mix-{i:02d}", e) for i in range(1, 9) for e in ("off", "low", "high")
+    )
+    expected["mix-03", "off"] += 3
+    assert expected == keys
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--check-site", type=Path)
+    parser.add_argument("--legal", action="store_true")
+    args = parser.parse_args()
+    bank.rebuild(args.legal)
+    check_excluded()
+    current = read(ROOT / "calibration/prompts.json")
+    boards = bank.read("boards.json")
+    for name in ("original", "intermediate"):
+        pilot = read(ROOT / (name + ".json"))
+        assert len(pilot["prompts"]) == len(current)
+        for old, new in zip(pilot["prompts"], current):
+            assert old["sheet"] == new["sheet"] and old["ids"] == new["ids"]
+            assert old["prompt"] == prompt([boards[i] for i in old["ids"]], name)
+            assert old["prompt"] != new["prompt"]
+        for r in pilot["runs"]:
+            assert r["tool_calls"] == 0 and "protocol" not in r
+    picker = (BANK / "picker.html").read_text(encoding="utf8")
+    for line in current[-1]["prompt"].splitlines()[:-8]:
+        assert line in picker
+    _, calibration, base_summary = rebuild(
+        current, read(ROOT / "calibration/runs.json")
+    )
+    for name, rows in (("attempts", calibration), ("summary", base_summary)):
+        with (ROOT / "calibration" / (name + ".csv")).open(
+            encoding="utf-8", newline=""
+        ) as f:
+            assert list(csv.DictReader(f)) == [
+                {k: str(v) for k, v in row.items()} for row in rows
+            ], name
+    ranking = screening(
+        calibration,
+        read(ROOT / "screen-prompts.json"),
+        read(ROOT / "screen-runs.json"),
+        args.legal,
+    )
+    with (ROOT / "screening.csv").open(encoding="utf-8", newline="") as f:
+        assert list(csv.DictReader(f)) == [
+            {k: str(v) for k, v in row.items()} for row in ranking
+        ]
+    chosen = [r["puzzle_id"] for r in ranking if r["selected"]]
+    hard = [r["puzzle_id"] for r in ranking if r["challenge"]]
+    assert len(chosen) == len(hard) == 16 and len(set(chosen) & set(hard)) == 12
+    challenge_prompts = read(ROOT / "challenge/prompts.json")
+    challenge_runs = read(ROOT / "challenge/runs.json")
+    _, extra_attempts, extra_summary = rebuild(
+        challenge_prompts, challenge_runs, selected_ids=hard, challenge=True
+    )
+    for name, rows in (("attempts", extra_attempts), ("summary", extra_summary)):
+        with (ROOT / "challenge" / (name + ".csv")).open(
+            encoding="utf-8", newline=""
+        ) as f:
+            assert list(csv.DictReader(f)) == [
+                {k: str(v) for k, v in row.items()} for row in rows
+            ], name
+    same = {
+        a["sheet"]
+        for a, b in zip(challenge_prompts, read(ROOT / "prompts.json"))
+        if a == b
+    }
+    assert same == {"mix-05", "mix-06", "mix-07", "mix-08", "check-01", "level4-02"}
+    assert [r for r in read(ROOT / "runs.json") if r["sheet"] in same] == [
+        r for r in challenge_runs if r["sheet"] in same
+    ]
+    site, attempts, summary = rebuild(
+        read(ROOT / "prompts.json"), read(ROOT / "runs.json"), selected_ids=chosen
+    )
+    for name, rows in (
+        ("attempts.csv", attempts),
+        ("summary.csv", summary),
+        ("mixed-replay.csv", replay(site)),
+    ):
+        with (ROOT / name).open(encoding="utf-8", newline="") as f:
+            assert list(csv.DictReader(f)) == [
+                {k: str(v) for k, v in row.items()} for row in rows
+            ], name
+    assert site == read(ROOT / "leaderboard.json")
+    if args.check_site:
+        assert read(args.check_site) == site
+    for mode in MODES:
+        picked = [
+            a for a in attempts if a["selected"] and (a["model"], a["effort"]) == mode
+        ]
+        if not picked:
+            assert mode[0] in (GLM, FLASH)
+            if any((s["model"], s["effort"]) == mode for s in summary):
+                print(*mode, "incomplete, unranked")
+            continue
+        hits = [
+            sum(a["correct"] for a in picked if a["level"] == l) for l in range(1, 5)
+        ]
+        print(*mode, hits, sum(hits), "/ 57")
+    print(
+        "Verified",
+        len(summary),
+        "replies and",
+        sum(a["selected"] for a in attempts),
+        "selected moves.",
+    )
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Run without -O so checks are enabled.")
+    main()

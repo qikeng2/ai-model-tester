@@ -1,5 +1,7 @@
 # Eight chess puzzles in one reply
 
+[Current 57-position study](v6/README.md) · The results below cover the previous 37-position test.
+
 December 30, 2026 · [AI Model Tester](https://aimodeltester.com/ai-intelligence-test) · [Earlier studies](archive.md)
 
 GPT-6.3 Astra High solved **36 of 37 positions** in Codex, including all eight on the Level 4 sheet. On the same boards, GPT-6.3 Astra Low solved **23** and GPT-6.2 Astra High solved **28**. These are results from five fixed prompts per setting. Each prompt asked for eight answers in a single reply.

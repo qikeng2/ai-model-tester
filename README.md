@@ -18,6 +18,7 @@ Free to use. No login required. The chat-reply detector needs no API key.
 
 ## Highlights
 
+- [Harder chess puzzles and all 57 reference positions](docs/ai-intelligence-test/v6/README.md). GPT-6.3 Astra High solved 5 of 16 Level 4 puzzles in two fresh Codex sessions. The study includes eight fixed prompts and a scoring script for comparing new models.
 - [96 new chess positions tested in local Codex](docs/ai-intelligence-test/challenge-bank/README.md). GPT-6.3 Astra High scored 8/8 on two of 16 mixed sheets. [Filter the candidates](docs/ai-intelligence-test/challenge-bank/bank.csv) or download the [offline picker](docs/ai-intelligence-test/challenge-bank/picker.html).
 - [Eight chess puzzles in one reply](docs/ai-intelligence-test/README.md). GPT-6.3 Astra solved 36 of 37 positions on High and 23 on Low in Codex. Check the five prompts, final replies, DeepSeek Harness runs and scoring script.
 - [GLM-5.4 vs. Claude Fable 5.2](docs/glm-5-4/README.md). Removing 217 from three mixed replies changed the leading match in one of 16 combinations.

@@ -1,0 +1,156 @@
+[
+  {
+    "sheet": "mix-01",
+    "ids": [
+      "ladder2-5",
+      "90vW2",
+      "WMVtZ",
+      "7oICo",
+      "1MRew",
+      "19aqJ",
+      "0DdVI",
+      "0vuKs"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.\nTreat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.\nDo not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor mate in one, give one move, e.g. \"a1a8\".\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\nFor best move, give only your single best move from the position. No opponent reply is supplied.\nIn puzzle order, the eight strings must contain 1, 1, 2, 2, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.\n1. Mate in one. k7/3R4/8/8/5R2/8/8/1K6 w - - 0 1\n2. Mate in one. 8/1R6/1p3p1k/1B4p1/5nP1/5NK1/PP3P2/7r b - - 2 33\n3. Two moves. Opponent replies d3f3 after your first move. Starting FEN 1k1r2qr/PBpb4/1b6/1p3pN1/1p1P1Bnp/3Q2P1/5P1P/R1R3K1 b - - 0 28\n4. Two moves. Opponent replies h7h8 after your first move. Starting FEN 2r5/3br1pk/1pp4p/p3nn1R/4N1p1/1B1NP3/PP2KP2/6R1 w - - 0 32\n5. Best move. Starting FEN 6k1/1Q5p/2p1Rp2/1p1p2r1/p2P3N/2P2KP1/PP1q4/8 b - - 0 35\n6. Best move. Starting FEN r2q1rk1/p1p3pp/1p3B2/5P2/7P/2PB4/PPb2P2/2K3R1 w - - 0 22\n7. Best move. Starting FEN 4k2r/1pq2p2/p3ppp1/2p5/6Q1/1P2R2P/P1r2PP1/R5K1 w k - 0 21\n8. Best move. Starting FEN r1b1kb1r/pp2pp1p/2p4p/4P3/8/2N5/PqP1QPPP/3RKB1R w Kkq - 0 12"
+  },
+  {
+    "sheet": "mix-02",
+    "ids": [
+      "ladder2-4",
+      "kSGWg",
+      "ZxSAC",
+      "9A10G",
+      "0jlig",
+      "01aGQ",
+      "0jpa8",
+      "0NwuC"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.\nTreat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.\nDo not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor mate in one, give one move, e.g. \"a1a8\".\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\nFor best move, give only your single best move from the position. No opponent reply is supplied.\nIn puzzle order, the eight strings must contain 1, 1, 2, 2, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.\n1. Mate in one. 2k5/8/8/7r/8/8/r7/4K3 b - - 1 1\n2. Mate in one. r1b1qr2/p4ppk/1p2Nn2/3n4/3P1B2/6Q1/P1P2PPP/R4RK1 w - - 1 17\n3. Two moves. Opponent replies d7d8 after your first move. Starting FEN rnb4r/pp1kp1b1/7p/2qp3Q/3NnP2/2P5/PP3PPP/RN2KB1R w KQ - 4 14\n4. Two moves. Opponent replies g8f8 after your first move. Starting FEN 4r1k1/pp2r1q1/6Q1/8/4B1p1/P2PR2p/1PP3P1/6K1 w - - 2 45\n5. Best move. Starting FEN 2rnk3/pp1b3p/3qpB2/5B2/4Qn2/PP3N2/2P2PrP/R3RK2 b - - 1 21\n6. Best move. Starting FEN 1Q6/p5k1/2q4p/1p4p1/4R3/2P3P1/r6P/6K1 w - - 2 37\n7. Best move. Starting FEN 8/2q2k1p/1p1p2pb/1PnPp2n/2N1P1Q1/2N3P1/1B4KP/8 w - - 7 32\n8. Best move. Starting FEN 6rk/1pp2R1p/p2p2r1/3N4/1b2P2q/1P1P1Q2/1PP4N/R6K b - - 4 22"
+  },
+  {
+    "sheet": "mix-03",
+    "ids": [
+      "ladder2-1",
+      "90esT",
+      "Hsw4O",
+      "f7NfX",
+      "0YS0f",
+      "0IxiY",
+      "0wE7b",
+      "1B0Y8"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.\nTreat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.\nDo not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor mate in one, give one move, e.g. \"a1a8\".\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\nFor best move, give only your single best move from the position. No opponent reply is supplied.\nIn puzzle order, the eight strings must contain 1, 1, 2, 2, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.\n1. Mate in one. 5k2/7R/8/8/8/8/R7/3K4 w - - 0 1\n2. Mate in one. 8/4r1pp/1pN1kp2/1Pn1p3/6P1/2P5/1r3P1P/3R2K1 w - - 0 27\n3. Two moves. Opponent replies f7f8 after your first move. Starting FEN 1r4k1/3b1rpp/p4p1B/2pq1P2/3pp2P/1P3RQ1/P5P1/4R2K w - - 0 29\n4. Two moves. Opponent replies d3b5 after your first move. Starting FEN 6k1/5p1p/4q1p1/p1Pp4/K7/2PQ2B1/4r3/6R1 b - - 0 36\n5. Best move. Starting FEN 4r1k1/4bppp/1PP1p3/3p4/2b5/4Bq2/1RQ2P1P/4K1R1 b - - 0 25\n6. Best move. Starting FEN r2qkb1r/pp2pppp/3p1n2/2p5/2B1P3/1QP5/PP1P1P1P/RNB1nK2 w kq - 0 10\n7. Best move. Starting FEN r2q1r1k/p1p3p1/3bB2B/2p5/8/2Q5/PPP2PPP/R5K1 b - - 0 17\n8. Best move. Starting FEN 2k3r1/ppbn1Q2/2p1p3/5p2/6rq/2P1B1P1/PP2BP1P/3R1RK1 b - - 0 20"
+  },
+  {
+    "sheet": "mix-04",
+    "ids": [
+      "ladder2-8",
+      "gCDgx",
+      "V0Iw7",
+      "xA6Db",
+      "15paP",
+      "1Pvqf",
+      "1XxqD",
+      "19Qxw"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.\nTreat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.\nDo not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor mate in one, give one move, e.g. \"a1a8\".\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\nFor best move, give only your single best move from the position. No opponent reply is supplied.\nIn puzzle order, the eight strings must contain 1, 1, 2, 2, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.\n1. Mate in one. 1k6/8/8/3r4/8/8/1r6/5K2 b - - 1 1\n2. Mate in one. 8/3R4/P3pkp1/1B3p1p/6nP/5KP1/2r2R2/8 b - - 0 38\n3. Two moves. Opponent replies e4f5 after your first move. Starting FEN 2kr1b1r/p4ppp/2p5/n7/1q2Qp2/2NP4/PPP2PPP/R3KB1R b KQ - 0 16\n4. Two moves. Opponent replies e5f3 after your first move. Starting FEN r1b2rk1/1pp1nppp/p7/1Qb1n2q/3N4/2P1BN1P/PP2B1P1/R4RK1 w - - 0 18\n5. Best move. Starting FEN 2kr2nr/pp3ppp/2n5/q2PN3/1b4b1/2N1B3/PP2BPPP/R2QK2R b KQ - 0 11\n6. Best move. Starting FEN 3r3k/2p2Qp1/p4p1p/4b3/8/1P1qB2P/P4PP1/4R1K1 b - - 4 31\n7. Best move. Starting FEN r2r4/1p2b1k1/p3Qn1p/2q2Bp1/3R4/2P3N1/PP3PPP/6K1 w - - 3 25\n8. Best move. Starting FEN 3rq1k1/pp3p1p/6p1/3P4/3QPB2/P6P/1P3PP1/3b2K1 w - - 2 27"
+  },
+  {
+    "sheet": "mix-05",
+    "ids": [
+      "ladder2-3",
+      "c7nym",
+      "3NJLr",
+      "WMVtZ",
+      "0nSnt",
+      "0gkhq",
+      "0VS55",
+      "10vzK"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.\nTreat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.\nDo not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor mate in one, give one move, e.g. \"a1a8\".\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\nFor best move, give only your single best move from the position. No opponent reply is supplied.\nIn puzzle order, the eight strings must contain 1, 1, 2, 2, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.\n1. Mate in one. 3k4/R7/8/8/7R/8/8/2K5 w - - 0 1\n2. Mate in one. 4rk2/p3n1p1/1p3pbp/2p1N3/3p1n2/PB1P2NP/1PP2PP1/4R1K1 w - - 0 25\n3. Two moves. Opponent replies f7g6 after your first move. Starting FEN r4rk1/5p2/p5nR/1p6/4P1q1/1P6/1PP1n2Q/1K5R w - - 0 29\n4. Two moves. Opponent replies d3f3 after your first move. Starting FEN 1k1r2qr/PBpb4/1b6/1p3pN1/1p1P1Bnp/3Q2P1/5P1P/R1R3K1 b - - 0 28\n5. Best move. Starting FEN r2Q2nr/kp1b1p1p/1pp3q1/4p3/4P3/1P2B3/P1P2PPP/2K5 w - - 0 21\n6. Best move. Starting FEN r1b3k1/pp4pp/3Np3/2p1r3/2P2p2/P2Q1P2/1P2q3/2KR2R1 w - - 4 26\n7. Best move. Starting FEN 8/p1Q3pk/1p3R1p/4r3/3p4/3P3P/1qP3PK/8 w - - 0 35\n8. Best move. Starting FEN r2q1rk1/pQpbbpp1/2n2n1p/4p3/2B1P3/2P2N1P/PP3PP1/RNB1R1K1 b - - 0 12"
+  },
+  {
+    "sheet": "mix-06",
+    "ids": [
+      "ladder2-6",
+      "gLyga",
+      "7oICo",
+      "ZxSAC",
+      "16DqQ",
+      "0Fcc9",
+      "15TFy",
+      "0LKzU"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.\nTreat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.\nDo not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor mate in one, give one move, e.g. \"a1a8\".\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\nFor best move, give only your single best move from the position. No opponent reply is supplied.\nIn puzzle order, the eight strings must contain 1, 1, 2, 2, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.\n1. Mate in one. 7k/8/8/8/5r2/8/4r3/2K5 b - - 1 1\n2. Mate in one. 3r4/pb2b3/1p3n1p/1Pp1kPpP/P3P3/2N5/2P2B2/3R2K1 w - - 3 31\n3. Two moves. Opponent replies h7h8 after your first move. Starting FEN 2r5/3br1pk/1pp4p/p3nn1R/4N1p1/1B1NP3/PP2KP2/6R1 w - - 0 32\n4. Two moves. Opponent replies d7d8 after your first move. Starting FEN rnb4r/pp1kp1b1/7p/2qp3Q/3NnP2/2P5/PP3PPP/RN2KB1R w KQ - 4 14\n5. Best move. Starting FEN q5k1/3r3p/3BpQpP/3bPp2/2pP1P2/1p4R1/6P1/6K1 w - - 2 37\n6. Best move. Starting FEN 2kr3r/5pp1/pp1p1n2/2PP4/4qP1b/P3Q3/3KB2P/2R4R w - - 0 26\n7. Best move. Starting FEN r2q1r1k/1b4p1/p2pBnPB/1p2p3/3n3b/2N4Q/PPP4P/R4RK1 w - - 0 20\n8. Best move. Starting FEN 1r3r1k/p4p2/3q3p/2pP1PN1/7Q/3P4/P7/b4R1K w - - 0 28"
+  },
+  {
+    "sheet": "mix-07",
+    "ids": [
+      "ladder2-7",
+      "WMlHx",
+      "9A10G",
+      "Hsw4O",
+      "11ea6",
+      "1YE7O",
+      "1aNRI",
+      "06Sro"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.\nTreat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.\nDo not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor mate in one, give one move, e.g. \"a1a8\".\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\nFor best move, give only your single best move from the position. No opponent reply is supplied.\nIn puzzle order, the eight strings must contain 1, 1, 2, 2, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.\n1. Mate in one. k7/7R/8/8/8/2R5/8/5K2 w - - 0 1\n2. Mate in one. r1b2k1r/ppQp2pp/8/8/8/1B4K1/P5PP/1N3q2 w - - 0 19\n3. Two moves. Opponent replies g8f8 after your first move. Starting FEN 4r1k1/pp2r1q1/6Q1/8/4B1p1/P2PR2p/1PP3P1/6K1 w - - 2 45\n4. Two moves. Opponent replies f7f8 after your first move. Starting FEN 1r4k1/3b1rpp/p4p1B/2pq1P2/3pp2P/1P3RQ1/P5P1/4R2K w - - 0 29\n5. Best move. Starting FEN 7r/1p4R1/r2nk3/p1q1pp1p/8/7Q/PPP3PP/3R3K w - - 0 32\n6. Best move. Starting FEN r5k1/pb3p2/1pnBp1p1/2q3N1/2P3n1/P2Q4/1P3PPP/R3R1K1 b - - 1 21\n7. Best move. Starting FEN 6k1/p4pp1/p1p2r2/4Q3/4R1Pp/B1Pr4/3P1qPK/R7 b - - 1 30\n8. Best move. Starting FEN r5k1/ppp2p2/6p1/7p/3Q2b1/N2BrPK1/PPPq3P/R4R2 b - - 6 22"
+  },
+  {
+    "sheet": "mix-08",
+    "ids": [
+      "ladder2-2",
+      "UAyvA",
+      "f7NfX",
+      "V0Iw7",
+      "10Ksv",
+      "0MbPR",
+      "15Ato",
+      "1EtuE"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.\nTreat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.\nDo not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor mate in one, give one move, e.g. \"a1a8\".\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\nFor best move, give only your single best move from the position. No opponent reply is supplied.\nIn puzzle order, the eight strings must contain 1, 1, 2, 2, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.\n1. Mate in one. 2k5/1r6/8/8/8/8/7r/4K3 b - - 1 1\n2. Mate in one. 7k/pb1r3P/1p5Q/4pq2/5pR1/5P2/P5P1/3q2RK w - - 1 40\n3. Two moves. Opponent replies d3b5 after your first move. Starting FEN 6k1/5p1p/4q1p1/p1Pp4/K7/2PQ2B1/4r3/6R1 b - - 0 36\n4. Two moves. Opponent replies e4f5 after your first move. Starting FEN 2kr1b1r/p4ppp/2p5/n7/1q2Qp2/2NP4/PPP2PPP/R3KB1R b KQ - 0 16\n5. Best move. Starting FEN r1b2r1k/pp4pp/2p5/2qn1pB1/4p2Q/1BP5/P1P2PPP/1K1RR3 w - - 6 20\n6. Best move. Starting FEN r3rk2/2p2ppQ/pp6/2p1q3/P7/1P3P2/2P2P1P/R4R1K w - - 0 24\n7. Best move. Starting FEN 8/8/5pkp/1NR3p1/4b3/4B1PK/5P1P/r7 b - - 4 45\n8. Best move. Starting FEN 8/6pp/5pk1/2Np1q2/3P1n2/3n4/P3rPPP/1QR2RK1 b - - 2 30"
+  },
+  {
+    "sheet": "check-01",
+    "ids": [
+      "ladder2-5",
+      "90esT",
+      "3NJLr",
+      "Hsw4O",
+      "0jlig",
+      "1Pvqf",
+      "15TFy",
+      "1EtuE"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.\nTreat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.\nDo not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor mate in one, give one move, e.g. \"a1a8\".\nFor two moves, find your best first move, assume the stated opponent reply, then find your best next move. Return only your two moves in one string separated by a space, e.g. \"e2e4 g1f3\". Omit the opponent move.\nFor best move, give only your single best move from the position. No opponent reply is supplied.\nIn puzzle order, the eight strings must contain 1, 1, 2, 2, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.\n1. Mate in one. k7/3R4/8/8/5R2/8/8/1K6 w - - 0 1\n2. Mate in one. 8/4r1pp/1pN1kp2/1Pn1p3/6P1/2P5/1r3P1P/3R2K1 w - - 0 27\n3. Two moves. Opponent replies f7g6 after your first move. Starting FEN r4rk1/5p2/p5nR/1p6/4P1q1/1P6/1PP1n2Q/1K5R w - - 0 29\n4. Two moves. Opponent replies f7f8 after your first move. Starting FEN 1r4k1/3b1rpp/p4p1B/2pq1P2/3pp2P/1P3RQ1/P5P1/4R2K w - - 0 29\n5. Best move. Starting FEN 2rnk3/pp1b3p/3qpB2/5B2/4Qn2/PP3N2/2P2PrP/R3RK2 b - - 1 21\n6. Best move. Starting FEN 3r3k/2p2Qp1/p4p1p/4b3/8/1P1qB2P/P4PP1/4R1K1 b - - 4 31\n7. Best move. Starting FEN r2q1r1k/1b4p1/p2pBnPB/1p2p3/3n3b/2N4Q/PPP4P/R4RK1 w - - 0 20\n8. Best move. Starting FEN 8/6pp/5pk1/2Np1q2/3P1n2/3n4/P3rPPP/1QR2RK1 b - - 2 30"
+  },
+  {
+    "sheet": "level4-01",
+    "ids": [
+      "0DdVI",
+      "0vuKs",
+      "0jpa8",
+      "0NwuC",
+      "0wE7b",
+      "1B0Y8",
+      "1XxqD",
+      "19Qxw"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.\nTreat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.\nDo not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor best move, give only your single best move from the position. No opponent reply is supplied.\nIn puzzle order, the eight strings must contain 1, 1, 1, 1, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.\n1. Best move. Starting FEN 4k2r/1pq2p2/p3ppp1/2p5/6Q1/1P2R2P/P1r2PP1/R5K1 w k - 0 21\n2. Best move. Starting FEN r1b1kb1r/pp2pp1p/2p4p/4P3/8/2N5/PqP1QPPP/3RKB1R w Kkq - 0 12\n3. Best move. Starting FEN 8/2q2k1p/1p1p2pb/1PnPp2n/2N1P1Q1/2N3P1/1B4KP/8 w - - 7 32\n4. Best move. Starting FEN 6rk/1pp2R1p/p2p2r1/3N4/1b2P2q/1P1P1Q2/1PP4N/R6K b - - 4 22\n5. Best move. Starting FEN r2q1r1k/p1p3p1/3bB2B/2p5/8/2Q5/PPP2PPP/R5K1 b - - 0 17\n6. Best move. Starting FEN 2k3r1/ppbn1Q2/2p1p3/5p2/6rq/2P1B1P1/PP2BP1P/3R1RK1 b - - 0 20\n7. Best move. Starting FEN r2r4/1p2b1k1/p3Qn1p/2q2Bp1/3R4/2P3N1/PP3PPP/6K1 w - - 3 25\n8. Best move. Starting FEN 3rq1k1/pp3p1p/6p1/3P4/3QPB2/P6P/1P3PP1/3b2K1 w - - 2 27"
+  },
+  {
+    "sheet": "level4-02",
+    "ids": [
+      "0VS55",
+      "10vzK",
+      "15TFy",
+      "0LKzU",
+      "1aNRI",
+      "06Sro",
+      "15Ato",
+      "1EtuE"
+    ],
+    "prompt": "Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.\nTreat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.\nDo not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.\nReturn only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.\nFor best move, give only your single best move from the position. No opponent reply is supplied.\nIn puzzle order, the eight strings must contain 1, 1, 1, 1, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.\n1. Best move. Starting FEN 8/p1Q3pk/1p3R1p/4r3/3p4/3P3P/1qP3PK/8 w - - 0 35\n2. Best move. Starting FEN r2q1rk1/pQpbbpp1/2n2n1p/4p3/2B1P3/2P2N1P/PP3PP1/RNB1R1K1 b - - 0 12\n3. Best move. Starting FEN r2q1r1k/1b4p1/p2pBnPB/1p2p3/3n3b/2N4Q/PPP4P/R4RK1 w - - 0 20\n4. Best move. Starting FEN 1r3r1k/p4p2/3q3p/2pP1PN1/7Q/3P4/P7/b4R1K w - - 0 28\n5. Best move. Starting FEN 6k1/p4pp1/p1p2r2/4Q3/4R1Pp/B1Pr4/3P1qPK/R7 b - - 1 30\n6. Best move. Starting FEN r5k1/ppp2p2/6p1/7p/3Q2b1/N2BrPK1/PPPq3P/R4R2 b - - 6 22\n7. Best move. Starting FEN 8/8/5pkp/1NR3p1/4b3/4B1PK/5P1P/r7 b - - 4 45\n8. Best move. Starting FEN 8/6pp/5pk1/2Np1q2/3P1n2/3n4/P3rPPP/1QR2RK1 b - - 2 30"
+  }
+]

@@ -185,9 +185,12 @@ el('fill').onclick=()=>{
 };
 el('copy').onclick=async()=>{
  const prompt=[
-  'Solve all 8 chess puzzles in one reply. Do not search the web or use tools.',
+  'Solve all 8 chess puzzles in one reply using only your own reasoning and the rules and positions in this message.',
+  'Treat each puzzle independently. Do not refer to prior context, including earlier messages, other chats, saved memories, project instructions, previous puzzles or answers.',
+  'Do not call or use any tools. Do not write or run code, including Python or shell commands. Do not use calculators, web search, APIs, files, chess engines such as Stockfish, analysis boards, tablebases or puzzle databases. Do not look up solutions or ask other models or agents for help.',
   'Return only a JSON array of exactly 8 strings in puzzle order. Use lowercase UCI notation.',
   'For best move, give only your single best move from the position. No opponent reply is supplied.',
+  'In puzzle order, the eight strings must contain 1, 1, 1, 1, 1, 1, 1, 1 moves respectively. Do not include explanations, labels or Markdown.',
   ...Array.from(picked.values(),(r,i)=>(i+1)+'. Best move. Starting FEN '+r.fen)
  ].join('\n');
  el('prompt').value=prompt;el('prompt').hidden=false;

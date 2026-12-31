@@ -1,0 +1,241 @@
+[
+  {
+    "model": "deepseek-flash",
+    "effort": "off",
+    "sheet": "mix-01",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-flash",
+    "effort": "off",
+    "sheet": "mix-01",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-flash",
+    "effort": "off",
+    "sheet": "mix-01",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-flash",
+    "effort": "off",
+    "sheet": "mix-01",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-flash",
+    "effort": "off",
+    "sheet": "mix-01",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-flash",
+    "effort": "off",
+    "sheet": "mix-01",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-flash",
+    "effort": "off",
+    "sheet": "mix-01",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-flash",
+    "effort": "off",
+    "sheet": "mix-01",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "sheet": "mix-05",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "sheet": "mix-05",
+    "status": "MALFORMED_RESPONSE"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "high",
+    "sheet": "mix-06",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-01",
+    "status": "STREAM_CLOSED"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-02",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-06",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-08",
+    "status": "QUOTA"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-02",
+    "status": "MALFORMED_RESPONSE"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-06",
+    "status": "MALFORMED_RESPONSE"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-08",
+    "status": "MALFORMED_RESPONSE"
+  },
+  {
+    "model": "deepseek-v4.1-flash-1214",
+    "effort": "low",
+    "sheet": "mix-01",
+    "status": "QUOTA"
+  },
+  {
+    "effort": "default",
+    "sheet": "mix-01",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 1,
+    "status": "stream_error"
+  },
+  {
+    "effort": "default",
+    "sheet": "mix-02",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 1,
+    "status": "stream_error"
+  },
+  {
+    "effort": "default",
+    "sheet": "mix-03",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 1,
+    "status": "unfinished"
+  },
+  {
+    "effort": "default",
+    "sheet": "mix-04",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 1,
+    "status": "stream_error"
+  },
+  {
+    "effort": "default",
+    "sheet": "mix-05",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 1,
+    "status": "stream_error"
+  },
+  {
+    "effort": "default",
+    "sheet": "mix-06",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 1,
+    "status": "stream_error"
+  },
+  {
+    "effort": "default",
+    "sheet": "mix-07",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 1,
+    "status": "stream_error"
+  },
+  {
+    "effort": "default",
+    "sheet": "mix-08",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 1,
+    "status": "stream_error"
+  },
+  {
+    "effort": "2K",
+    "sheet": "mix-02",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 4,
+    "status": "stream_error"
+  },
+  {
+    "effort": "8K",
+    "sheet": "mix-02",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 4,
+    "status": "stream_error"
+  },
+  {
+    "effort": "8K",
+    "sheet": "mix-08",
+    "model": "z-ai/glm-5.3-flash",
+    "attempt": 1,
+    "status": "stream_error"
+  },
+  {
+    "model": "z-ai/glm-5.3-flash",
+    "route": "NEAR AI Cloud v1/responses",
+    "sheet": "mix-01",
+    "status": "NO_COMPLETE_RESPONSE"
+  },
+  {
+    "model": "z-ai/glm-5.3-flash",
+    "route": "NEAR AI Cloud v1/responses",
+    "sheet": "mix-02",
+    "status": "NO_COMPLETE_RESPONSE"
+  },
+  {
+    "model": "z-ai/glm-5.3-flash",
+    "route": "NEAR AI Cloud v1/responses",
+    "sheet": "mix-03",
+    "status": "NO_COMPLETE_RESPONSE"
+  },
+  {
+    "model": "z-ai/glm-5.3-flash",
+    "route": "NEAR AI Cloud v1/responses",
+    "sheet": "mix-04",
+    "status": "NO_COMPLETE_RESPONSE"
+  },
+  {
+    "model": "z-ai/glm-5.3-flash",
+    "route": "NEAR AI Cloud v1/responses",
+    "sheet": "mix-05",
+    "status": "NO_COMPLETE_RESPONSE"
+  },
+  {
+    "model": "z-ai/glm-5.3-flash",
+    "route": "NEAR AI Cloud v1/responses",
+    "sheet": "mix-06",
+    "status": "NO_COMPLETE_RESPONSE"
+  },
+  {
+    "model": "z-ai/glm-5.3-flash",
+    "route": "NEAR AI Cloud v1/responses",
+    "sheet": "mix-07",
+    "status": "NO_COMPLETE_RESPONSE"
+  },
+  {
+    "model": "z-ai/glm-5.3-flash",
+    "route": "NEAR AI Cloud v1/responses",
+    "sheet": "mix-08",
+    "status": "NO_COMPLETE_RESPONSE"
+  }
+]

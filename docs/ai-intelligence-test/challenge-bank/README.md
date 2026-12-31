@@ -4,11 +4,11 @@
 
 On 16 mixed sheets, **GPT-6.3 Astra High averaged 6.375/8 and scored 8/8 on 2 sheets** in local Codex. Eight sheets changed the order and grouping of the first eight. The model missed **7 of the 32 new mixed-sheet positions on both attempts**. Another 11 changed score. The other 64 candidates each have one High observation on a reserve sheet.
 
-The [earlier experiment](../follow-up/README.md) saw nine perfect sheets out of ten. The new experiment changes the positions, the instructions for Levels 3 and 4, and the mix of levels. The difference cannot be attributed to any one change. This bank is separate from the website draw.
+The [earlier experiment](../follow-up/README.md) saw nine perfect sheets out of ten. The new experiment changes the positions, the instructions for Levels 3 and 4, and the mix of levels. The difference cannot be attributed to any one change. The [57-position website test](../v6/README.md) keeps the 16 Level 3 positions from the original mixed sheets. A [separate Level 4 selection](../v6/screening.csv) covers the 48 Level 4 positions here and 32 more from the same Lichess sample. The offline picker now uses the current rules against tools and prior context. The recorded prompts in this folder preserve the wording used for the earlier measurements.
 
 ## How to choose a replacement
 
-Download [picker.html](picker.html) using GitHub?s **Download raw file** button and open the file locally. This offline tool has Chinese controls. It filters by level, Codex outcomes, puzzle ID or theme. Select eight boards to copy a prompt with no answers or export the chosen rows with the answer key as JSON. The prompt asks for a single best move on each board. The tool does not send prompts to a model or change the website.
+Download [picker.html](picker.html) using the **Download raw file** button on GitHub and open the file locally. This offline tool has Chinese controls. It filters by level, Codex outcomes, puzzle ID or theme. Select eight boards to copy a prompt with no answers or export the chosen rows with the answer key as JSON. The prompt asks for a single best move on each board. The tool does not send prompts to a model or change the website.
 
 1. Open [bank.csv](bank.csv) and filter `level` to 3 or 4. Each row includes the starting FEN, the accepted first move, the actual High answers, sheet IDs, the rest of the Lichess solution and a link to the original position.
 2. Filter `high_attempts` to 2 and `high_misses` to 2 to find candidates missed twice. A single miss on a reserve sheet is weaker evidence. Look at the full [answer table](attempts.csv) to compare other efforts on the mixed sheets.
