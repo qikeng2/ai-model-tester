@@ -101,7 +101,7 @@ The [separate budget trials](budget-trials.json) omitted the named effort. The e
 
 ## Independent checks
 
-With the current prompt, GPT-6.3 Astra High scored 6, 7, 6, 5, 6, 5, 6, 6 out of eight on the eight final mixed sheets. It earned 8/8 on 0 of them.
+With the recorded prompts, GPT-6.3 Astra High scored 6, 7, 6, 5, 6, 5, 6, 6 out of eight on the eight final mixed sheets. It earned 8/8 on 0 of them.
 
 The mixed sheets from the earlier candidate study produced 12/16 at Level 3 and 10/16 at Level 4 for GPT-6.3 Astra High. In the [regrouped run](../challenge-bank/summary.csv) these became 11/16 and 6/16. Across both rounds, 2 of 16 mixed sheets were perfect. The two rounds reused the same 32 hard positions.
 
@@ -116,7 +116,7 @@ The format check for these fixed runs requires the JSON requested by the prompt.
 ## How to reproduce
 
 - Run each [prompt](prompts.json) in a fresh session and an empty working directory. All retained final replies came from runs with no recorded tool calls. We kept 138 final replies, including 63 that failed the format check.
-- We ran the final prompts in fresh sessions. Each run record contains the SHA-256 digest of the exact UTF-8 user prompt with LF line breaks and no trailing newline. The website generates those same prompts for the same ordered puzzle IDs. Random draws can combine positions from several sheets. The providers and system instructions differ across clients.
+- We ran the final prompts in fresh sessions. Each run record contains the SHA-256 digest of the exact UTF-8 user prompt with LF line breaks and no trailing newline. The website later shortened the opening sentence to “Solve all 8 chess puzzles in one reply.” The recorded prompts and scores are unchanged. Random draws can combine positions from several sheets. The providers and system instructions differ across clients.
 - We used Codex CLI 0.180.0 with the [same isolation options](../README.md#reproduction-details) for the GPT settings. Each invocation received one prompt over standard input, with web search, memory reads, subagents and project documentation disabled.
 - We requested deepseek-v4.1-flash-1214 at High, Low and Off in DeepSeek Harness 0.2.2-rc.1. After quota errors, we kept the completed sets and retried the missing ones with a second connection. Those measurements carry the flag `supplement`. Both connections requested the same model ID and used the same prompts. The service change limits comparisons across settings.
 - We requested z-ai/glm-5.3-flash through the chat completions API. We sent one user message and supplied no tools. Each named run records both parameters. In budget trials, 2K, 8K and 16K mean 2048, 8192 and 16384 respectively. Default means the field was omitted. We kept the Responses API trials separate from the ranked chat completions.
