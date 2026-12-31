@@ -4,7 +4,7 @@ December 31, 2026 · [Try the test](https://aimodeltester.com/ai-intelligence-te
 
 **GPT-6.3 Astra High solved 5 of 16 Level 4 positions in two fresh Codex sessions.** It scored 4/8 and 1/8 on disjoint sheets made entirely of Level 4 puzzles. On a new mixed sheet it scored 4/8. These three checks are separate from the leaderboard.
 
-[Exact prompts](prompts.json) · [Final replies and token usage](runs.json) · [Sheet scores](summary.csv) · [Individual answers](attempts.csv) · [Website data](leaderboard.json) · [Mixed draw distribution](mixed-replay.csv)
+[Original prompts](prompts.json) · [Opus prompts](opus-prompts.json) · [Final replies and token usage](runs.json) · [Sheet scores](summary.csv) · [Individual answers](attempts.csv) · [Website data](leaderboard.json) · [Mixed draw distribution](mixed-replay.csv)
 
 ## What changed
 
@@ -107,9 +107,19 @@ The mixed sheets from the earlier candidate study produced 12/16 at Level 3 and 
 
 For the new checks, we built a mixed sheet by taking slot 1 from sheet 1, slot 2 from sheet 3, then slots 3 to 8 from sheets 5, 7, 2, 4, 6 and 8 respectively. For the two Level 4 sheets we split all 16 positions in their original order. These three checks do not enter the displayed rankings. See the [sheet scores](summary.csv).
 
+## Claude Opus 5.6 follow-up
+
+The [eight prompts](opus-prompts.json) match the current website. Only the opening sentence differs from the original mixed prompts. We used Claude Code CLI 2.1.346 with adaptive thinking, a single turn, an empty tool list and fresh sessions. We checked the requested model, effort and exact user message before each request. High and Low refer to the requested effort. Output limits apply to the entire response.
+
+The first seven attempts on fixed sheets yielded no complete replies. Four High connections closed before a final reply. Three Low requests ended with the stop reason MAX_TOKENS. The last Low request allowed 128,000 output tokens and reported 99,506.
+
+We ran a [shorter prompt](opus-short.json) with no other benchmark request in progress. High returned a complete array in 929.7 seconds and reported 101,780 output tokens. It solved **1/8**. Its first moves on puzzles 3, 4, 7 and 8 were illegal. Run the verifier with `--legal` to check those moves against the starting positions. This trial uses a different combination of positions. The change in wording and puzzle selection prevents us from isolating the effect of concurrency. The result stays separate from the rankings.
+
+The [request log](opus-requests.json) records each attempt separately. The concurrent_requests field indicates whether another request from this study overlapped the run. MAX_TOKENS records the stop reason returned by the service. Reported usage can fall below the requested output limit. STREAM_CLOSED means the connection ended before we received a final reply. The token counts are the service's reported usage, which can be incomplete after a disconnect. Neither event earns a score. A setting needs a complete reply for every sheet to enter the rankings.
+
 ## Compare a new model
 
-Run `python -B evaluate.py --prompts`. Send each mixed prompt in a fresh chat. Store the replies in a JSON object with keys `mix-01` through `mix-08`. Each value can be the answer array or its JSON string. Run `python -B evaluate.py replies.json` to see each sheet, the Level 1 check and the four scores on distinct positions. Keep these eight sheets fixed across models.
+Run `python -B evaluate.py --site-prompts` for the current opening sentence. Use `--prompts` to reproduce the earlier wording. Send each mixed prompt in a fresh chat. Store the replies in a JSON object with keys `mix-01` through `mix-08`. Each value can be the answer array or its JSON string. Run `python -B evaluate.py replies.json` to see each sheet, the Level 1 check and the four scores on distinct positions. Keep these eight sheets fixed across models.
 
 The format check for these fixed runs requires the JSON requested by the prompt. We do not compare individual puzzle scores from malformed sheets. The website also allows people to paste one move string per line.
 

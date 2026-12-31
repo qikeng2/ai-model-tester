@@ -48,12 +48,20 @@ def main():
         nargs="?",
         help="JSON object mapping mix-01 through mix-08 to answer arrays",
     )
-    parser.add_argument(
-        "--prompts", action="store_true", help="Print all eight frozen prompts"
+    versions = parser.add_mutually_exclusive_group()
+    versions.add_argument(
+        "--prompts", action="store_true", help="Print the original eight mixed prompts"
+    )
+    versions.add_argument(
+        "--site-prompts",
+        action="store_true",
+        help="Print the eight prompts used for Opus",
     )
     args = parser.parse_args()
-    prompts = read(ROOT / "prompts.json")
-    if args.prompts:
+    prompts = read(
+        ROOT / ("opus-prompts.json" if args.site_prompts else "prompts.json")
+    )
+    if args.prompts or args.site_prompts:
         for s in prompts[:8]:
             print(s["sheet"], s["prompt"], "", sep="\n")
         return

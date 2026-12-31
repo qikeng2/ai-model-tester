@@ -104,6 +104,97 @@ def prompt(positions, version="current"):
     return "\n".join(instructions + lines[1:-8] + [move_counts] + lines[-8:])
 
 
+def check_short_prompt(legal):
+    experiment = read(ROOT / "opus-short.json")
+    assert experiment["in_leaderboard"] is False
+    boards = all_boards()
+    for s in experiment["trials"]:
+        ps = [boards[i] for i in s["ids"]]
+        assert len(set(s["ids"])) == 8
+        assert [p["level"] for p in ps] == [1, 1, 2, 2, 3, 3, 4, 4]
+        questions = [x for x in s["prompt"].splitlines() if re.match(r"^\d\.", x)]
+        assert len(questions) == len(ps)
+        for i, (line, p) in enumerate(zip(questions, ps), 1):
+            assert line.startswith(f"{i}. ") and line.endswith(p["fen"])
+            if p["level"] == 2:
+                assert f"replies {p['line'][1]} " in line
+        for r in s["runs"]:
+            assert r["sheet"] == s["sheet"] and r["protocol"] == "short-v1"
+            assert r["prompt_sha256"] == prompt_id(s["prompt"])
+            assert r["cli"] == "claude" and r["model"] == "claude-opus-5-6"
+            assert r["tool_calls"] == 0 and r["concurrent_requests"] is False
+            assert r["effort"] in ("high", "low") and r["thinking"] == "adaptive"
+            assert r["status"] in (
+                "STREAM_CLOSED",
+                "MAX_TOKENS",
+                "NO_VERIFIED_REPLY",
+                "FINAL_REPLY",
+            )
+            if r["status"] == "FINAL_REPLY":
+                assert r["returned_model"] == r["model"]
+                rows, complete = score(r["reply"], ps)
+                if complete:
+                    assert r["correct"] == [a["correct"] for a in rows]
+                    assert r["score"] == sum(r["correct"])
+                    if legal:
+                        import chess
+
+                        illegal = [
+                            a["slot"]
+                            for p, a in zip(ps, rows)
+                            if chess.Move.from_uci(a["answer"].split()[0])
+                            not in chess.Board(p["fen"]).legal_moves
+                        ]
+                        assert r["illegal_first_move_slots"] == illegal
+                    print("Short prompt", r["effort"], r["score"], "/ 8")
+                    continue
+            else:
+                assert "reply" not in r
+            assert "score" not in r and "correct" not in r
+
+
+def site_prompt(positions):
+    _, rest = prompt(positions).split("\n", 1)
+    return "Solve all 8 chess puzzles in one reply.\n" + rest
+
+
+def check_opus():
+    boards = all_boards()
+    prompts = read(ROOT / "opus-prompts.json")
+    assert prompts == [
+        {**p, "prompt": site_prompt([boards[k] for k in p["ids"]])}
+        for p in read(ROOT / "prompts.json")[:8]
+    ]
+    prompts = {p["sheet"]: p for p in prompts}
+    attempts = Counter()
+    complete = set()
+    for r in read(ROOT / "opus-requests.json"):
+        sheet, effort = r["sheet"], r["effort"]
+        assert effort in ("high", "low") and (sheet, effort) not in complete
+        attempts[sheet, effort] += 1
+        assert r["attempt"] == attempts[sheet, effort]
+        assert r["model"] == "claude-opus-5-6"
+        assert r["cli"] == "claude" and r["version"] == "2.1.346"
+        assert r["protocol"] == "independent-v2" and r["thinking"] == "adaptive"
+        assert r["tool_calls"] == 0 and r["seconds"] > 0
+        assert r["prompt_sha256"] == prompt_id(prompts[sheet]["prompt"])
+        if "returned_model" in r:
+            assert r["returned_model"] == r["model"]
+        tokens = r["usage"]["output_tokens"]
+        assert 0 <= tokens <= r["max_output_tokens"]
+        if r["status"] == "FINAL_REPLY":
+            assert r["returned_model"] == r["model"] and tokens > 0
+            positions = [boards[k] for k in prompts[sheet]["ids"]]
+            if score(r["reply"], positions)[1]:
+                complete.add((sheet, effort))
+        else:
+            assert "reply" not in r
+            assert r["status"] in ("MAX_TOKENS", "STREAM_CLOSED", "NO_VERIFIED_REPLY")
+            if r["status"] == "MAX_TOKENS":
+                assert tokens > 0
+    print("Opus CLI requests", sum(attempts.values()), "complete sheets", len(complete))
+
+
 def prompt_id(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
@@ -493,6 +584,8 @@ def main():
     args = parser.parse_args()
     bank.rebuild(args.legal)
     check_excluded()
+    check_opus()
+    check_short_prompt(args.legal)
     current = read(ROOT / "calibration/prompts.json")
     boards = bank.read("boards.json")
     for name in ("original", "intermediate"):
